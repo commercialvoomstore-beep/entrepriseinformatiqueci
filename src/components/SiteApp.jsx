@@ -1266,22 +1266,22 @@ export default function App() {
           setIsSending(true);
           const { firstName, lastName, company, email, subject, message } = formData;
           try {
-            const res = await fetch('https://api.web3forms.com/submit', {
+            const res = await fetch('https://formsubmit.co/ajax/contact@entrepriseinformatique.ci', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
               body: JSON.stringify({
-                access_key: 'e2513add-7e7f-4b9c-854e-5f6290ef5823',
-                subject: `[Site web] ${subject}`,
-                from_name: 'Site Entreprise informatique',
-                name: `${firstName} ${lastName}`,
-                email,
-                entreprise: company,
-                besoin: subject,
-                message
+                _subject: `[Site web] ${subject}`,
+                _template: 'table',
+                _captcha: 'false',
+                Nom: `${firstName} ${lastName}`,
+                Email: email,
+                Entreprise: company,
+                Besoin: subject,
+                Message: message
               })
             });
             const data = await res.json();
-            if (data.success) {
+            if (res.ok && (data.success === true || data.success === 'true')) {
               setIsSubmitted(true);
             } else {
               setErrorMsg(data.message || "L'envoi a échoué. Merci de réessayer.");
@@ -1292,6 +1292,7 @@ export default function App() {
             setIsSending(false);
           }
         };
+
 
         if (isSubmitted) {
           return (
