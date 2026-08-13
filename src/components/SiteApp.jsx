@@ -6,6 +6,7 @@ import {
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
+import logoAsset from '../assets/logo-entrepriseinformatique.jpg.asset.json';
 
 export const services = [
   { 
@@ -1243,6 +1244,34 @@ export default function App() {
       const ContactForm = () => {
         const [isSubmitted, setIsSubmitted] = useState(false);
         const defaultSubject = searchParams.get('subject') || "Demande d'information générale";
+        const [formData, setFormData] = useState({
+          firstName: '',
+          lastName: '',
+          company: '',
+          email: '',
+          subject: defaultSubject,
+          message: ''
+        });
+
+        const handleChange = (field, value) => {
+          setFormData(prev => ({ ...prev, [field]: value }));
+        };
+
+        const handleSubmit = (e) => {
+          e.preventDefault();
+          const { firstName, lastName, company, email, subject, message } = formData;
+          const body = [
+            `Nom : ${firstName} ${lastName}`,
+            `Entreprise : ${company}`,
+            `Email : ${email}`,
+            '',
+            'Message :',
+            message
+          ].join('\n');
+          const mailtoUrl = `mailto:contact@entrepriseinformatique.ci?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          window.open(mailtoUrl, '_blank');
+          setIsSubmitted(true);
+        };
 
         if (isSubmitted) {
           return (
@@ -1250,36 +1279,38 @@ export default function App() {
               <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6">
                 <CheckCircle2 className="w-10 h-10 text-green-600" />
               </div>
-              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Message envoyé !</h3>
-              <p className="text-slate-600 mb-8 text-base sm:text-lg">Notre équipe vous recontactera rapidement depuis Angré Star 14, Abidjan pour discuter de votre infrastructure.</p>
+              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Votre message est prêt !</h3>
+              <p className="text-slate-600 mb-8 text-base sm:text-lg">
+                Votre client email s'est ouvert avec votre demande. Il vous suffit de l'envoyer. Vous pouvez aussi écrire directement à <a href="mailto:contact@entrepriseinformatique.ci" className="text-red-600 font-bold hover:underline">contact@entrepriseinformatique.ci</a>.
+              </p>
               <Button onClick={() => setCurrentPath('/')} variant="outline">Retour à l'accueil</Button>
             </div>
           );
         }
 
         return (
-          <form className="space-y-6" onSubmit={(e) => { e.preventDefault(); setIsSubmitted(true); }}>
+          <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label className="text-sm font-semibold text-slate-900">Prénom</label>
-                <input type="text" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Jean" required />
+                <input type="text" value={formData.firstName} onChange={(e) => handleChange('firstName', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Jean" required />
               </div>
               <div className="space-y-2">
                 <label className="text-sm font-semibold text-slate-900">Nom</label>
-                <input type="text" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Dupont" required />
+                <input type="text" value={formData.lastName} onChange={(e) => handleChange('lastName', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Dupont" required />
               </div>
             </div>
             <div className="space-y-2">
               <label className="text-sm font-semibold text-slate-900">Entreprise</label>
-              <input type="text" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Nom de votre société" required />
+              <input type="text" value={formData.company} onChange={(e) => handleChange('company', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Nom de votre société" required />
             </div>
             <div className="space-y-2">
               <label className="text-sm font-semibold text-slate-900">Email professionnel</label>
-              <input type="email" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="jean@entreprise.ci" required />
+              <input type="email" value={formData.email} onChange={(e) => handleChange('email', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="jean@entreprise.ci" required />
             </div>
             <div className="space-y-2">
               <label className="text-sm font-semibold text-slate-900">Besoin spécifique</label>
-              <select className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white cursor-pointer" defaultValue={defaultSubject}>
+              <select value={formData.subject} onChange={(e) => handleChange('subject', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white cursor-pointer">
                 <option value="Demande d'Audit Informatique Gratuit" className="font-bold">⭐ Demande d'Audit Informatique Gratuit</option>
                 <option disabled>--- Nos Abonnements ---</option>
                 <option value="Pack Essentiel">Devis pour Pack Essentiel</option>
@@ -1294,9 +1325,12 @@ export default function App() {
             </div>
             <div className="space-y-2">
               <label className="text-sm font-semibold text-slate-900">Message</label>
-              <textarea rows={4} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white resize-none" placeholder="Décrivez votre projet..." required></textarea>
+              <textarea rows={4} value={formData.message} onChange={(e) => handleChange('message', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white resize-none" placeholder="Décrivez votre projet..." required></textarea>
             </div>
             <Button variant="primary" type="submit" className="w-full py-4 text-base sm:text-lg">Envoyer la demande</Button>
+            <p className="text-xs text-slate-500 text-center">
+              En cliquant, votre client email s'ouvrira avec votre demande prête à être envoyée à <a href="mailto:contact@entrepriseinformatique.ci" className="text-red-600 hover:underline">contact@entrepriseinformatique.ci</a>.
+            </p>
           </form>
         );
       };
@@ -1316,7 +1350,7 @@ export default function App() {
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Mail className="w-5 h-5 text-red-600" /></div>
-                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base">contact@entrepriseinformatique.ci</p></div>
+                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base"><a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-red-600 transition-colors">contact@entrepriseinformatique.ci</a></p></div>
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Phone className="w-5 h-5 text-red-600" /></div>
@@ -1568,9 +1602,13 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-between h-20">
             <div className="flex items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
-              <div className="bg-red-600 p-2.5 rounded-xl mr-3 shadow-lg shadow-red-600/30 group-hover:scale-105 transition-transform duration-300">
-                <Server className="w-6 h-6 text-white" />
-              </div>
+              <img
+                src={logoAsset.url}
+                alt="Entreprise informatique"
+                className="h-10 sm:h-12 w-auto mr-3 rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300"
+                width="120"
+                height="80"
+              />
               <span className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
@@ -1637,9 +1675,13 @@ export default function App() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
             <div className="space-y-6">
               <div className="flex items-center">
-                <div className="bg-red-600 p-2 rounded-xl mr-3 shadow-lg shadow-red-600/20">
-                  <Server className="w-5 h-5 text-white" />
-                </div>
+                <img
+                  src={logoAsset.url}
+                  alt="Entreprise informatique"
+                  className="h-10 w-auto mr-3 rounded-lg shadow-sm"
+                  width="100"
+                  height="66"
+                />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
               <p className="text-sm text-slate-400 leading-relaxed font-medium">
@@ -1668,7 +1710,7 @@ export default function App() {
               <ul className="space-y-4 text-sm text-slate-400 font-medium">
                 <li className="flex items-start"><MapPin className="w-5 h-5 mr-3 text-red-600 shrink-0 mt-0.5" /> Angré Star 14, Abidjan, Côte d'Ivoire</li>
                 <li className="flex items-center"><Phone className="w-5 h-5 mr-3 text-red-600 shrink-0" /> +225 05 01 65 7777</li>
-                <li className="flex items-center"><Mail className="w-5 h-5 mr-3 text-red-600 shrink-0" /> contact@entrepriseinformatique.ci</li>
+                <li className="flex items-center"><Mail className="w-5 h-5 mr-3 text-red-600 shrink-0" /> <a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-white transition-colors">contact@entrepriseinformatique.ci</a></li>
               </ul>
             </div>
           </div>
