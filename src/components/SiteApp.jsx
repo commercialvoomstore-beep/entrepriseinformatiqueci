@@ -730,47 +730,47 @@ const PricingSection = ({ navigate }) => {
           <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto">Externalisez votre informatique avec un budget maîtrisé, sans surprises. Découvrez nos forfaits d'infogérance mensuels.</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-center">
-          <FadeIn delay={100} className="bg-slate-800 border border-slate-700 rounded-3xl p-8 shadow-xl">
-            <h3 className="text-2xl font-bold mb-2">Pack Essentiel</h3>
-            <p className="text-slate-400 text-sm mb-6 h-10">Idéal pour les TPE nécessitant une assistance basique.</p>
-            <div className="text-4xl font-extrabold mb-8">Sur devis<span className="text-lg text-slate-500 font-medium">/mois</span></div>
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+          <FadeIn delay={100} className="bg-slate-800 border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col h-full">
+            <h3 className="text-xl sm:text-2xl font-bold mb-2">Pack Essentiel</h3>
+            <p className="text-slate-400 text-sm mb-4 flex-1">Idéal pour les TPE nécessitant une assistance basique.</p>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 min-h-[3rem] flex items-end">Sur devis<span className="text-lg text-slate-500 font-medium">/mois</span></div>
             <ul className="space-y-4 mb-8 text-slate-300">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Support technique à distance (Helpdesk)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Monitoring proactif des serveurs</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Antivirus de base et mises à jour</li>
               <li className="flex items-start opacity-50"><X className="w-5 h-5 text-slate-500 mr-3 shrink-0 mt-0.5" /> Interventions sur site incluses</li>
             </ul>
-            <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700" onClick={() => navigate('/contact?subject=Pack Essentiel')}>Demander un devis</Button>
+            <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700 mt-auto" onClick={() => navigate('/contact?subject=Pack Essentiel')}>Demander un devis</Button>
           </FadeIn>
 
-          <FadeIn delay={200} className="bg-red-600 border border-red-500 rounded-3xl p-8 shadow-2xl transform md:-translate-y-4 relative">
+          <FadeIn delay={200} className="bg-red-600 border border-red-500 rounded-3xl p-6 sm:p-8 shadow-2xl transform md:-translate-y-4 relative flex flex-col h-full">
             <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white text-red-600 font-black text-xs uppercase tracking-widest py-1.5 px-4 rounded-full shadow-md">
               Le plus choisi
             </div>
-            <h3 className="text-2xl font-bold mb-2 text-white">Pack Sérénité</h3>
-            <p className="text-red-100 text-sm mb-6 h-10">Pour les PME cherchant une couverture complète et sécurisée.</p>
-            <div className="text-4xl font-extrabold mb-8 text-white">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
+            <h3 className="text-xl sm:text-2xl font-bold mb-2 text-white">Pack Sérénité</h3>
+            <p className="text-red-100 text-sm mb-4 flex-1">Pour les PME cherchant une couverture complète et sécurisée.</p>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 text-white min-h-[3rem] flex items-end">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
             <ul className="space-y-4 mb-8 text-white font-medium">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Support illimité (Distance & Sur site)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Sauvegardes Cloud externalisées</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Cybersécurité avancée (EDR)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Maintenance préventive mensuelle</li>
             </ul>
-            <Button variant="white" className="w-full" onClick={() => navigate('/contact?subject=Pack Sérénité')}>Demander un devis</Button>
+            <Button variant="white" className="w-full mt-auto" onClick={() => navigate('/contact?subject=Pack Sérénité')}>Demander un devis</Button>
           </FadeIn>
 
-          <FadeIn delay={300} className="bg-slate-800 border border-slate-700 rounded-3xl p-8 shadow-xl">
-            <h3 className="text-2xl font-bold mb-2">Pack Premium</h3>
-            <p className="text-slate-400 text-sm mb-6 h-10">DSI externalisée pour structures complexes et grands comptes.</p>
-            <div className="text-4xl font-extrabold mb-8">Sur-mesure</div>
+          <FadeIn delay={300} className="bg-slate-800 border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col h-full">
+            <h3 className="text-xl sm:text-2xl font-bold mb-2">Pack Premium</h3>
+            <p className="text-slate-400 text-sm mb-4 flex-1">DSI externalisée pour structures complexes et grands comptes.</p>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 min-h-[3rem] flex items-end">Sur-mesure</div>
             <ul className="space-y-4 mb-8 text-slate-300">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Tout le Pack Sérénité inclus</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Plan de Continuité d'Activité (PCA/PRA)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Astreinte technique 24/7</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Ingénieur dédié & pilotage de projets IT</li>
             </ul>
-            <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700" onClick={() => navigate('/contact?subject=Pack Premium')}>Nous consulter</Button>
+            <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700 mt-auto" onClick={() => navigate('/contact?subject=Pack Premium')}>Nous consulter</Button>
           </FadeIn>
         </div>
       </div>
