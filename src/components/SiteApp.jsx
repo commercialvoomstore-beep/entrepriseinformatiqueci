@@ -1631,7 +1631,7 @@ export default function App() {
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
             <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
-                src={logoAsset.url}
+                src={logoAsset}
                 alt="Entreprise informatique"
                 className="h-9 sm:h-11 lg:h-12 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
                 width="120"
