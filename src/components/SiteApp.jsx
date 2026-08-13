@@ -6,7 +6,7 @@ import {
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
-import logoAsset from '../assets/logo-entrepriseinformatique.jpg.asset.json';
+import logoAsset from '../assets/ei.png';
 
 export const services = [
   { 
