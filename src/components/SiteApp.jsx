@@ -674,7 +674,7 @@ const HeroSlider = ({ navigate }) => {
   };
 
   return (
-    <div className="relative bg-slate-900 pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex items-center">
+    <div className="relative bg-slate-900 pt-16 pb-16 sm:pt-24 sm:pb-20 lg:pt-40 lg:pb-32 overflow-hidden min-h-[auto] sm:min-h-[80vh] lg:min-h-[90vh] flex items-center">
       {slides.map((slide, index) => (
         <div 
           key={index}
