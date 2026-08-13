@@ -6,6 +6,7 @@ import {
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
+import logoAsset from '../assets/logo-entrepriseinformatique.jpg.asset.json';
 
 export const services = [
   { 
@@ -1568,9 +1569,13 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-between h-20">
             <div className="flex items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
-              <div className="bg-red-600 p-2.5 rounded-xl mr-3 shadow-lg shadow-red-600/30 group-hover:scale-105 transition-transform duration-300">
-                <Server className="w-6 h-6 text-white" />
-              </div>
+              <img
+                src={logoAsset.url}
+                alt="Entreprise informatique"
+                className="h-10 sm:h-12 w-auto mr-3 rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300"
+                width="120"
+                height="80"
+              />
               <span className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
@@ -1637,9 +1642,13 @@ export default function App() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
             <div className="space-y-6">
               <div className="flex items-center">
-                <div className="bg-red-600 p-2 rounded-xl mr-3 shadow-lg shadow-red-600/20">
-                  <Server className="w-5 h-5 text-white" />
-                </div>
+                <img
+                  src={logoAsset.url}
+                  alt="Entreprise informatique"
+                  className="h-10 w-auto mr-3 rounded-lg shadow-sm"
+                  width="100"
+                  height="66"
+                />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
               <p className="text-sm text-slate-400 leading-relaxed font-medium">
