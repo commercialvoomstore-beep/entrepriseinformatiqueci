@@ -1347,10 +1347,16 @@ export default function App() {
               <label className="text-sm font-semibold text-slate-900">Message</label>
               <textarea rows={4} value={formData.message} onChange={(e) => handleChange('message', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white resize-none" placeholder="Décrivez votre projet..." required></textarea>
             </div>
-            <Button variant="primary" type="submit" className="w-full py-4 text-base sm:text-lg">Envoyer la demande</Button>
+            {errorMsg && (
+              <p className="text-sm text-red-600 bg-red-50 border border-red-200 rounded-xl px-4 py-3">{errorMsg}</p>
+            )}
+            <Button variant="primary" type="submit" disabled={isSending} className="w-full py-4 text-base sm:text-lg">
+              {isSending ? 'Envoi en cours...' : 'Envoyer la demande'}
+            </Button>
             <p className="text-xs text-slate-500 text-center">
-              En cliquant, votre client email s'ouvrira avec votre demande prête à être envoyée à <a href="mailto:contact@entrepriseinformatique.ci" className="text-red-600 hover:underline">contact@entrepriseinformatique.ci</a>.
+              Votre message est envoyé directement à <a href="mailto:contact@entrepriseinformatique.ci" className="text-red-600 hover:underline">contact@entrepriseinformatique.ci</a>. Réponse sous 24h ouvrées.
             </p>
+
           </form>
         );
       };
