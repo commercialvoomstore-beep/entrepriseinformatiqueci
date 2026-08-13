@@ -1628,16 +1628,16 @@ export default function App() {
       `}</style>
       <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-between h-20">
-            <div className="flex items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
+            <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
                 src={logoAsset.url}
                 alt="Entreprise informatique"
-                className="h-10 sm:h-12 w-auto mr-3 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
+                className="h-9 sm:h-11 lg:h-12 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
                 width="120"
                 height="80"
               />
-              <span className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="truncate text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
