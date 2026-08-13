@@ -1378,7 +1378,7 @@ export default function App() {
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Mail className="w-5 h-5 text-red-600" /></div>
-                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base"><a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-red-600 transition-colors">contact@entrepriseinformatique.ci</a></p></div>
+                  <div className="min-w-0"><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base break-all"><a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-red-600 transition-colors">contact@entrepriseinformatique.ci</a></p></div>
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Phone className="w-5 h-5 text-red-600" /></div>
@@ -1738,7 +1738,7 @@ export default function App() {
               <ul className="space-y-4 text-sm text-slate-400 font-medium">
                 <li className="flex items-start"><MapPin className="w-5 h-5 mr-3 text-red-600 shrink-0 mt-0.5" /> Angré Star 14, Abidjan, Côte d'Ivoire</li>
                 <li className="flex items-center"><Phone className="w-5 h-5 mr-3 text-red-600 shrink-0" /> +225 05 01 65 7777</li>
-                <li className="flex items-center"><Mail className="w-5 h-5 mr-3 text-red-600 shrink-0" /> <a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-white transition-colors">contact@entrepriseinformatique.ci</a></li>
+                <li className="flex items-start"><Mail className="w-5 h-5 mr-3 mt-0.5 text-red-600 shrink-0" /> <a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-white transition-colors break-all">contact@entrepriseinformatique.ci</a></li>
               </ul>
             </div>
           </div>
