@@ -6,7 +6,7 @@ import {
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
-import logoAsset from '../assets/logo-entrepriseinformatique.jpg.asset.json';
+import logoEi from '../assets/ei.png';
 
 export const services = [
   { 
@@ -1631,7 +1631,7 @@ export default function App() {
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
             <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
-                src={logoAsset.url}
+                src={logoEi}
                 alt="Entreprise informatique"
                 className="h-9 sm:h-11 lg:h-12 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
                 width="120"
@@ -1704,7 +1704,7 @@ export default function App() {
             <div className="space-y-6">
               <div className="flex items-center">
                 <img
-                  src={logoAsset.url}
+                  src={logoEi}
                   alt="Entreprise informatique"
                   className="h-10 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
                   width="100"
