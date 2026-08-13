@@ -732,9 +732,9 @@ const PricingSection = ({ navigate }) => {
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
           <FadeIn delay={100} className="bg-slate-800 border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col h-full">
-            <h3 className="text-xl sm:text-2xl font-bold mb-2">Pack Essentiel</h3>
-            <p className="text-slate-400 text-sm mb-4 flex-1">Idéal pour les TPE nécessitant une assistance basique.</p>
-            <div className="text-3xl sm:text-4xl font-extrabold mb-6 min-h-[3rem] md:min-h-[5rem] flex items-end">Sur devis<span className="text-lg text-slate-500 font-medium">/mois</span></div>
+            <h3 className="text-xl sm:text-2xl font-bold mb-2 min-h-[3rem] sm:min-h-[4rem] flex items-end">Pack Essentiel</h3>
+            <p className="text-slate-400 text-sm mb-4 min-h-[3rem] sm:min-h-[4rem] flex items-end">Idéal pour les TPE nécessitant une assistance basique.</p>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 h-[3rem] sm:h-[5rem] flex items-center">Sur devis<span className="text-lg text-slate-500 font-medium">/mois</span></div>
             <ul className="space-y-4 mb-8 text-slate-300">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Support technique à distance (Helpdesk)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Monitoring proactif des serveurs</li>
@@ -744,13 +744,13 @@ const PricingSection = ({ navigate }) => {
             <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700 mt-auto" onClick={() => navigate('/contact?subject=Pack Essentiel')}>Demander un devis</Button>
           </FadeIn>
 
-          <FadeIn delay={200} className="bg-red-600 border border-red-500 rounded-3xl p-6 sm:p-8 shadow-2xl transform md:-translate-y-4 relative flex flex-col h-full">
+          <FadeIn delay={200} className="bg-red-600 border border-red-500 rounded-3xl p-6 sm:p-8 shadow-2xl relative flex flex-col h-full">
             <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white text-red-600 font-black text-xs uppercase tracking-widest py-1.5 px-4 rounded-full shadow-md">
               Le plus choisi
             </div>
-            <h3 className="text-xl sm:text-2xl font-bold mb-2 text-white">Pack Sérénité</h3>
-            <p className="text-red-100 text-sm mb-4 flex-1">Pour les PME cherchant une couverture complète et sécurisée.</p>
-            <div className="text-3xl sm:text-4xl font-extrabold mb-6 text-white min-h-[3rem] md:min-h-[5rem] flex items-end">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
+            <h3 className="text-xl sm:text-2xl font-bold mb-2 text-white min-h-[3rem] sm:min-h-[4rem] flex items-end">Pack Sérénité</h3>
+            <p className="text-red-100 text-sm mb-4 min-h-[3rem] sm:min-h-[4rem] flex items-end">Pour les PME cherchant une couverture complète et sécurisée.</p>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 text-white h-[3rem] sm:h-[5rem] flex items-center">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
             <ul className="space-y-4 mb-8 text-white font-medium">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Support illimité (Distance & Sur site)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Sauvegardes Cloud externalisées</li>
@@ -761,9 +761,9 @@ const PricingSection = ({ navigate }) => {
           </FadeIn>
 
           <FadeIn delay={300} className="bg-slate-800 border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col h-full">
-            <h3 className="text-xl sm:text-2xl font-bold mb-2">Pack Premium</h3>
-            <p className="text-slate-400 text-sm mb-4 flex-1">DSI externalisée pour structures complexes et grands comptes.</p>
-            <div className="text-3xl sm:text-4xl font-extrabold mb-6 min-h-[3rem] md:min-h-[5rem] flex items-end">Sur-mesure</div>
+            <h3 className="text-xl sm:text-2xl font-bold mb-2 min-h-[3rem] sm:min-h-[4rem] flex items-end">Pack Premium</h3>
+            <p className="text-slate-400 text-sm mb-4 min-h-[3rem] sm:min-h-[4rem] flex items-end">DSI externalisée pour structures complexes et grands comptes.</p>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 h-[3rem] sm:h-[5rem] flex items-center">Sur-mesure</div>
             <ul className="space-y-4 mb-8 text-slate-300">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Tout le Pack Sérénité inclus</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Plan de Continuité d'Activité (PCA/PRA)</li>
