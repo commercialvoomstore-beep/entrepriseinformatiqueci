@@ -674,7 +674,7 @@ const HeroSlider = ({ navigate }) => {
   };
 
   return (
-    <div className="relative bg-slate-900 pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex items-center">
+    <div className="relative bg-slate-900 pt-16 pb-16 sm:pt-24 sm:pb-20 lg:pt-40 lg:pb-32 overflow-hidden min-h-[auto] sm:min-h-[80vh] lg:min-h-[90vh] flex items-center">
       {slides.map((slide, index) => (
         <div 
           key={index}
@@ -690,18 +690,18 @@ const HeroSlider = ({ navigate }) => {
       <div className="w-full px-4 sm:px-6 lg:px-16 relative z-10">
         <div className="w-full max-w-none">
           <FadeIn>
-            <div className="inline-flex items-center space-x-2 bg-slate-800/85 backdrop-blur-sm rounded-full px-4 py-2 mb-8 border border-slate-700">
-              <span className="flex h-2 w-2 rounded-full bg-red-500 animate-pulse"></span>
-              <span className="text-slate-200 text-sm font-medium">{slides[currentSlide].tag}</span>
+            <div className="inline-flex max-w-full items-center gap-2 bg-slate-800/85 backdrop-blur-sm rounded-full px-3 sm:px-4 py-2 mb-6 sm:mb-8 border border-slate-700">
+              <span className="flex h-2 w-2 shrink-0 rounded-full bg-red-500 animate-pulse"></span>
+              <span className="min-w-0 text-slate-200 text-xs sm:text-sm font-medium">{slides[currentSlide].tag}</span>
             </div>
-            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold text-white mb-6 tracking-tight leading-tight drop-shadow-lg transition-all duration-500">
+            <h1 className="text-[2rem] leading-[1.15] sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold text-white mb-4 sm:mb-6 tracking-tight sm:leading-tight drop-shadow-lg transition-all duration-500 [overflow-wrap:anywhere]">
               {slides[currentSlide].title} <br className="hidden md:block"/>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-red-600">{slides[currentSlide].highlight}</span>
             </h1>
-            <p className="text-lg sm:text-xl md:text-2xl text-slate-300 mb-10 leading-relaxed text-shadow-sm max-w-none">
+            <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-slate-300 mb-8 sm:mb-10 leading-relaxed text-shadow-sm max-w-3xl lg:max-w-none">
               {slides[currentSlide].desc}
             </p>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-6">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 lg:gap-6">
               <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
                 <Search className="w-5 h-5 mr-2" /> Demander un Audit Gratuit
               </Button>
@@ -1378,7 +1378,7 @@ export default function App() {
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Mail className="w-5 h-5 text-red-600" /></div>
-                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base"><a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-red-600 transition-colors">contact@entrepriseinformatique.ci</a></p></div>
+                  <div className="min-w-0"><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base break-all"><a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-red-600 transition-colors">contact@entrepriseinformatique.ci</a></p></div>
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Phone className="w-5 h-5 text-red-600" /></div>
@@ -1628,16 +1628,16 @@ export default function App() {
       `}</style>
       <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-between h-20">
-            <div className="flex items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
+            <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
                 src={logoAsset.url}
                 alt="Entreprise informatique"
-                className="h-10 sm:h-12 w-auto mr-3 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
+                className="h-9 sm:h-11 lg:h-12 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
                 width="120"
                 height="80"
               />
-              <span className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="truncate text-sm min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
@@ -1671,7 +1671,7 @@ export default function App() {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="lg:hidden absolute top-20 left-0 w-full bg-white border-b border-slate-200 shadow-2xl py-6 px-6 flex flex-col space-y-3 max-h-[calc(100vh-80px)] overflow-y-auto">
+          <div className="lg:hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 max-h-[calc(100dvh-4rem)] overflow-y-auto">
             {mainNav.map((item) => (
               <button 
                 key={item.href}
@@ -1738,7 +1738,7 @@ export default function App() {
               <ul className="space-y-4 text-sm text-slate-400 font-medium">
                 <li className="flex items-start"><MapPin className="w-5 h-5 mr-3 text-red-600 shrink-0 mt-0.5" /> Angré Star 14, Abidjan, Côte d'Ivoire</li>
                 <li className="flex items-center"><Phone className="w-5 h-5 mr-3 text-red-600 shrink-0" /> +225 05 01 65 7777</li>
-                <li className="flex items-center"><Mail className="w-5 h-5 mr-3 text-red-600 shrink-0" /> <a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-white transition-colors">contact@entrepriseinformatique.ci</a></li>
+                <li className="flex items-start"><Mail className="w-5 h-5 mr-3 mt-0.5 text-red-600 shrink-0" /> <a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-white transition-colors break-all">contact@entrepriseinformatique.ci</a></li>
               </ul>
             </div>
           </div>
