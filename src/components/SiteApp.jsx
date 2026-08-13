@@ -690,18 +690,18 @@ const HeroSlider = ({ navigate }) => {
       <div className="w-full px-4 sm:px-6 lg:px-16 relative z-10">
         <div className="w-full max-w-none">
           <FadeIn>
-            <div className="inline-flex items-center space-x-2 bg-slate-800/85 backdrop-blur-sm rounded-full px-4 py-2 mb-8 border border-slate-700">
-              <span className="flex h-2 w-2 rounded-full bg-red-500 animate-pulse"></span>
-              <span className="text-slate-200 text-sm font-medium">{slides[currentSlide].tag}</span>
+            <div className="inline-flex max-w-full items-center gap-2 bg-slate-800/85 backdrop-blur-sm rounded-full px-3 sm:px-4 py-2 mb-6 sm:mb-8 border border-slate-700">
+              <span className="flex h-2 w-2 shrink-0 rounded-full bg-red-500 animate-pulse"></span>
+              <span className="min-w-0 text-slate-200 text-xs sm:text-sm font-medium">{slides[currentSlide].tag}</span>
             </div>
-            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold text-white mb-6 tracking-tight leading-tight drop-shadow-lg transition-all duration-500">
+            <h1 className="text-[2rem] leading-[1.15] sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold text-white mb-4 sm:mb-6 tracking-tight sm:leading-tight drop-shadow-lg transition-all duration-500 [overflow-wrap:anywhere]">
               {slides[currentSlide].title} <br className="hidden md:block"/>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-red-600">{slides[currentSlide].highlight}</span>
             </h1>
-            <p className="text-lg sm:text-xl md:text-2xl text-slate-300 mb-10 leading-relaxed text-shadow-sm max-w-none">
+            <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-slate-300 mb-8 sm:mb-10 leading-relaxed text-shadow-sm max-w-3xl lg:max-w-none">
               {slides[currentSlide].desc}
             </p>
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-6">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 lg:gap-6">
               <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
                 <Search className="w-5 h-5 mr-2" /> Demander un Audit Gratuit
               </Button>
