@@ -602,8 +602,8 @@ const Card = ({ children, className = "", hover = false, onClick = undefined }) 
   </div>
 );
 
-const Button = ({ children, variant = "primary", className = "", onClick = undefined, type = "button" }) => {
-  const baseStyle = "inline-flex items-center justify-center font-bold rounded-full transition-all duration-300 px-6 py-3 text-sm min-h-[44px]";
+const Button = ({ children, variant = "primary", className = "", onClick = undefined, type = "button", disabled = false }) => {
+  const baseStyle = "inline-flex items-center justify-center font-bold rounded-full transition-all duration-300 px-6 py-3 text-sm min-h-[44px] disabled:opacity-60 disabled:cursor-not-allowed";
   const variants = {
     primary: "bg-red-600 text-white hover:bg-red-700 shadow-lg hover:shadow-red-600/40 transform hover:-translate-y-0.5",
     secondary: "bg-slate-900 text-white hover:bg-slate-800 shadow-lg transform hover:-translate-y-0.5",
@@ -612,7 +612,8 @@ const Button = ({ children, variant = "primary", className = "", onClick = undef
     whatsapp: "bg-emerald-600 text-white hover:bg-emerald-700 shadow-lg hover:shadow-emerald-600/40 transform hover:-translate-y-0.5"
   };
   return (
-    <button type={type} onClick={onClick} className={`${baseStyle} ${variants[variant] || variants.primary} ${className}`}>
+    <button type={type} onClick={onClick} disabled={disabled} className={`${baseStyle} ${variants[variant] || variants.primary} ${className}`}>
+
       {children}
     </button>
   );
