@@ -1637,7 +1637,7 @@ export default function App() {
                 width="120"
                 height="80"
               />
-              <span className="truncate text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="truncate text-sm min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
