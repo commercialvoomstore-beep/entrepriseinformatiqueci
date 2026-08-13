@@ -1,0 +1,1683 @@
+import React, { useState, useEffect } from 'react';
+import { 
+  Menu, X, ChevronRight, CheckCircle2, Shield, Monitor, 
+  Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
+  MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
+  Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
+  Activity, Search, Award, Users, Check, Target
+} from 'lucide-react';
+
+export const services = [
+  { 
+    label: "Infogérance", 
+    pageTitle: "Infogérance & Sécurité Informatique à Angré Star 14, Abidjan",
+    href: "/services/infogerance", 
+    icon: Monitor, 
+    desc: "Supervision proactive et gestion complète de votre parc informatique.", 
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80", 
+    alt: "infogerance abidjan",
+    seoTitle: "Infogérance & Sécurité Informatique à Abidjan | Entreprise informatique",
+    seoDesc: "Infogérance, cybersécurité et supervision 24/7 pour PME et grands comptes à Angré Star 14, Abidjan. Audit informatique gratuit. Contactez nos experts dès aujourd'hui.",
+    longDesc: "En tant qu'expert en infogérance et sécurité informatique à Angré Star 14, Abidjan, Entreprise informatique accompagne les PME, PMI et grands comptes de Côte d'Ivoire dans la gestion, la sécurisation et l'optimisation de leurs systèmes d'information. Notre mission : vous permettre de vous concentrer sur votre activité pendant que nous protégeons et faisons fonctionner votre infrastructure IT au quotidien.",
+    contentIntro: "Dans le tissu économique ultra-dynamique d'Abidjan, les PME font face à un double défi : accélérer leur transformation digitale tout en protégeant leurs données de manière proactive face à une cybercriminalité en hausse constante. Sans supervision continue ni expertise dédiée, chaque panne, chaque faille de sécurité ou chaque perte de données peut coûter cher — en temps, en argent et en réputation. C'est précisément pour répondre à cet enjeu que nous proposons des solutions d'infogérance sur mesure, adaptées à la taille, au budget et aux contraintes de chaque entreprise ivoirienne.",
+    features: [
+      "Supervision proactive 24/7 — monitoring continu de vos serveurs, postes et réseaux pour détecter et résoudre les incidents avant qu'ils n'impactent votre activité.",
+      "Cybersécurité de niveau entreprise — pare-feu nouvelle génération (firewalls) et solutions EDR (Endpoint Detection & Response) pour une protection avancée contre les cybermenaces.",
+      "Sauvegardes automatisées et inviolables — réplication de vos données vers un cloud externalisé sécurisé, avec tests de restauration réguliers.",
+      "Engagements de niveau de service (SLA) rigoureux — délais d'intervention garantis contractuellement, pour une tranquillité d'esprit totale."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que l'infogérance informatique ?",
+        a: "L'infogérance consiste à confier la gestion, la maintenance et la sécurisation de tout ou partie de son système informatique à un prestataire externe spécialisé, plutôt que de gérer ces tâches en interne."
+      },
+      {
+        q: "Quelle est la différence entre infogérance totale et infogérance partielle ?",
+        a: "L'infogérance totale confie l'intégralité du système d'information au prestataire (serveurs, réseau, postes, sécurité, support utilisateurs). L'infogérance partielle ne couvre que certains périmètres définis (par exemple uniquement la supervision serveurs ou uniquement la cybersécurité), en complément d'une équipe IT interne."
+      },
+      {
+        q: "Combien coûte l'infogérance pour une PME à Abidjan ?",
+        a: "Le tarif dépend du nombre de postes et serveurs à superviser, du périmètre couvert (supervision, sécurité, sauvegarde, support) et du niveau de SLA souhaité. Entreprise informatique propose un audit gratuit permettant d'établir un devis personnalisé selon votre situation réelle."
+      },
+      {
+        q: "Quel est le délai d'intervention en cas d'incident ?",
+        a: "Nos contrats d'infogérance incluent des engagements de niveau de service (SLA) définissant des délais d'intervention garantis, ajustés selon la criticité de l'incident et le niveau de contrat souscrit."
+      },
+      {
+        q: "Pourquoi une PME à Abidjan a-t-elle besoin de cybersécurité renforcée ?",
+        a: "Les PME sont des cibles fréquentes de cyberattaques (rançongiciels, phishing, intrusions) car elles disposent souvent de moins de protections que les grands groupes. Une supervision 24/7, un pare-feu nouvelle génération et une solution EDR réduisent fortement ce risque."
+      }
+    ]
+  },
+  { 
+    label: "Support & Helpdesk", 
+    pageTitle: "Support & Helpdesk Informatique à Angré Star 14, Abidjan",
+    href: "/services/support-informatique", 
+    icon: Phone, 
+    desc: "Assistance technique réactive pour vos collaborateurs au quotidien.", 
+    image: "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80", 
+    alt: "support informatique abidjan",
+    seoTitle: "Support & Helpdesk Informatique à Abidjan | Entreprise informatique",
+    seoDesc: "Support technique et helpdesk réactif pour PME à Abidjan : télémaintenance, intervention sur site, SPOC dédié. Audit informatique gratuit.",
+    longDesc: "Dans un environnement professionnel connecté, la moindre panne informatique bloque vos collaborateurs et ralentit votre activité. Spécialiste du support technique et helpdesk basé à Angré Star 14, Abidjan, Entreprise informatique assure une assistance réactive et sur-mesure pour les PME, PMI et grands comptes en Côte d'Ivoire.",
+    contentIntro: "Notre centre de services informatique (Helpdesk externalisé) s'appuie sur des outils de ticketing certifiés ITIL et des techniciens hautement qualifiés pour résoudre vos incidents le plus rapidement possible — que vos équipes soient au bureau, en télétravail ou sur plusieurs sites.",
+    features: [
+      "Guichet unique d'assistance (SPOC) — un point de contact centralisé pour signaler tout incident, sans avoir à identifier vous-même le bon interlocuteur technique.",
+      "Télémaintenance sécurisée — prise en main à distance pour résoudre rapidement les incidents logiciels, sans déplacement ni perte de temps.",
+      "Support sur site (On-site support) — intervention rapide de nos techniciens directement dans vos locaux pour les incidents matériels ou complexes.",
+      "Organisation structurée en niveaux (N1, N2, N3) — chaque incident est traité par le niveau d'expertise adapté à sa complexité, du diagnostic initial jusqu'à la résolution des cas les plus techniques."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un helpdesk informatique ?",
+        a: "Un helpdesk (ou centre de support informatique) est un service dédié à la réception, au suivi et à la résolution des incidents et demandes techniques des utilisateurs, via un point de contact unique et des outils de ticketing structurés."
+      },
+      {
+        q: "Quelle est la différence entre support N1, N2 et N3 ?",
+        a: "Le support N1 assure le premier accueil et le diagnostic initial des incidents courants. Le support N2 traite les problèmes plus techniques nécessitant une expertise approfondie. Le support N3 intervient sur les cas les plus complexes, souvent liés à l'infrastructure ou aux systèmes critiques."
+      },
+      {
+        q: "Le support est-il disponible à distance et sur site ?",
+        a: "Oui. La majorité des incidents logiciels sont résolus par télémaintenance sécurisée. Pour les incidents matériels ou les situations plus complexes, nos techniciens interviennent directement sur site à Abidjan."
+      },
+      {
+        q: "Qu'est-ce que le SPOC (Single Point of Contact) ?",
+        a: "Le SPOC est un guichet unique d'assistance : vos collaborateurs contactent toujours le même point d'entrée pour signaler un incident, sans avoir à identifier eux-mêmes le bon service technique."
+      },
+      {
+        q: "Quel est le délai de prise en charge d'un incident ?",
+        a: "Le délai de prise en charge dépend du niveau de criticité de l'incident et du contrat souscrit. Entreprise informatique définit des engagements de niveau de service (SLA) clairs pour chaque client."
+      }
+    ]
+  },
+  { 
+    label: "Maintenance & Dépannage", 
+    pageTitle: "Maintenance Informatique à Angré Star 14, Abidjan : Entretien Préventif",
+    href: "/services/maintenance-informatique", 
+    icon: Wrench, 
+    desc: "Entretien préventif et dépannage matériel sur site.", 
+    image: "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=800&q=80", 
+    alt: "maintenance informatique abidjan",
+    seoTitle: "Maintenance Informatique à Abidjan | Entreprise informatique",
+    seoDesc: "Maintenance préventive et curative de votre parc informatique à Abidjan : dépoussiérage, patch management, matériel de prêt. Audit gratuit.",
+    longDesc: "Dans un environnement professionnel exigeant, la défaillance d'un serveur ou la panne d'un ordinateur peut paralyser l'ensemble de votre activité en quelques minutes. Spécialiste de la maintenance informatique basé à Angré Star 14, Abidjan, Entreprise informatique assure la pérennité et la disponibilité de vos équipements.",
+    contentIntro: "Nos techniciens mobiles interviennent directement dans vos locaux à Abidjan et partout en Côte d'Ivoire pour entretenir votre parc matériel et résoudre vos urgences techniques, avant qu'une simple usure ne se transforme en panne critique.",
+    features: [
+      "Maintenance préventive — dépoussiérage, vérification de l'état des disques et des composants, pour anticiper l'usure avant qu'elle ne cause une panne.",
+      "Maintenance curative — remplacement rapide des composants défectueux, pour limiter au maximum le temps d'immobilisation de vos équipements.",
+      "Mises à jour critiques (Patch Management) — application régulière des correctifs de sécurité et de performance, ainsi que contrôle de l'état de vos onduleurs.",
+      "Matériel de prêt — mise à disposition d'équipements de remplacement en cas d'immobilisation, pour que vos équipes restent opérationnelles pendant la réparation."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que la maintenance préventive informatique ?",
+        a: "La maintenance préventive regroupe l'ensemble des opérations réalisées régulièrement — dépoussiérage, vérification des disques, contrôle des composants — pour anticiper l'usure du matériel avant qu'elle ne provoque une panne."
+      },
+      {
+        q: "Quelle est la différence entre maintenance préventive et maintenance curative ?",
+        a: "La maintenance préventive vise à éviter les pannes par un entretien régulier. La maintenance curative intervient après coup, pour diagnostiquer et réparer un équipement déjà défaillant, en remplaçant les composants concernés."
+      },
+      {
+        q: "Qu'est-ce que le Patch Management ?",
+        a: "Le Patch Management est l'application régulière et contrôlée des mises à jour de sécurité et de performance sur vos systèmes, afin de corriger les vulnérabilités connues avant qu'elles ne soient exploitées."
+      },
+      {
+        q: "Que se passe-t-il si mon matériel doit être immobilisé pour réparation ?",
+        a: "Entreprise informatique met à disposition du matériel de prêt le temps de l'immobilisation, afin que vos collaborateurs puissent continuer à travailler sans interruption."
+      },
+      {
+        q: "À quelle fréquence faut-il entretenir son parc informatique ?",
+        a: "La fréquence recommandée dépend de l'intensité d'utilisation et de l'environnement (poussière, climatisation, âge du matériel). Un contrat de maintenance préventive permet de définir un calendrier d'interventions adapté à votre parc."
+      }
+    ]
+  },
+  { 
+    label: "Réseaux & Infrastructure",
+    pageTitle: "Réseaux & Infrastructure Informatique à Angré Star 14, Abidjan",
+    href: "/services/reseaux-infrastructure", 
+    icon: Server, 
+    desc: "Déploiement et sécurisation de votre architecture réseau.", 
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80", 
+    alt: "installation reseau entreprise cote d'ivoire",
+    seoTitle: "Réseaux & Infrastructure Informatique à Abidjan | Entreprise informatique",
+    seoDesc: "Câblage structuré, Wi-Fi professionnel, VPN et sécurité réseau pour entreprises à Abidjan. Architecture agile et évolutive. Audit gratuit.",
+    longDesc: "La solidité et la rapidité de vos connexions sont les fondations mêmes de la transformation digitale de votre entreprise. Spécialiste des réseaux et infrastructures informatiques basé à Angré Star 14, Abidjan, Entreprise informatique conçoit, déploie et administre des architectures technologiques agiles, évolutives et sécurisées.",
+    contentIntro: "Nous concevons, câblons et sécurisons vos installations réseau (fibre optique, RJ45) depuis la baie de brassage jusqu'aux postes de travail, en garantissant des performances optimales et une infrastructure prête à évoluer avec vos besoins.",
+    features: [
+      "Ingénierie & déploiement de câblage structuré — installation en catégorie 6A (cuivre) ou fibre optique, pour des débits stables et durables.",
+      "Configuration d'équipements actifs — paramétrage de switches et routeurs professionnels (Cisco, Fortinet) pour un réseau performant et administrable.",
+      "Wi-Fi professionnel haute densité — couverture fiable même en environnement à forte affluence, avec réseaux invités séparés du réseau interne pour plus de sécurité.",
+      "Sécurité périmétrique et VPN — protection des accès à votre réseau et interconnexion sécurisée de vos différents sites par VPN."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que le câblage structuré en entreprise ?",
+        a: "Le câblage structuré est une installation réseau standardisée (baie de brassage, chemins de câbles, prises RJ45 ou fibre) permettant de connecter durablement tous les postes, imprimantes et équipements d'un bâtiment à l'infrastructure réseau, avec une organisation claire et évolutive."
+      },
+      {
+        q: "Quelle est la différence entre le câblage catégorie 6A et la fibre optique ?",
+        a: "Le câblage cuivre catégorie 6A convient à la majorité des usages bureautiques, avec de bons débits sur des distances courtes à moyennes. La fibre optique offre des débits plus élevés, une meilleure résistance aux interférences et convient mieux aux longues distances ou aux besoins de bande passante importants (data centers, interconnexion de bâtiments)."
+      },
+      {
+        q: "Pourquoi séparer le réseau Wi-Fi invité du réseau professionnel ?",
+        a: "Séparer les réseaux Wi-Fi invité et interne évite qu'un visiteur ou un appareil non maîtrisé n'accède aux ressources sensibles de l'entreprise (serveurs, postes, documents), réduisant considérablement les risques de sécurité."
+      },
+      {
+        q: "Qu'est-ce qu'un VPN site-à-site et à quoi sert-il ?",
+        a: "Un VPN site-à-site crée un tunnel chiffré entre plusieurs sites d'une même entreprise, permettant à leurs réseaux de communiquer comme s'ils étaient physiquement connectés, tout en garantissant la confidentialité des échanges."
+      },
+      {
+        q: "Comment sécuriser le réseau d'une entreprise contre les intrusions ?",
+        a: "La sécurisation d'un réseau d'entreprise repose sur plusieurs couches : pare-feu périmétrique, segmentation des réseaux (invité/interne), VPN pour les accès distants, mises à jour régulières des équipements actifs, et supervision continue des flux."
+      }
+    ]
+  },
+  { 
+    label: "Cybersécurité", 
+    pageTitle: "Cybersécurité à Angré Star 14, Abidjan | Protection Ransomware",
+    href: "/services/cybersecurite", 
+    icon: Shield, 
+    desc: "Protection avancée contre les ransomwares et fuites de données.", 
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80", 
+    alt: "cybersecurite pme abidjan",
+    seoTitle: "Cybersécurité à Abidjan | Protection Ransomware | Entreprise informatique",
+    seoDesc: "Pare-feu NGFW, EDR/XDR, pentest et mise en conformité ARTCI pour protéger votre entreprise contre les ransomwares à Abidjan. Audit gratuit.",
+    longDesc: "À l'ère de la numérisation accélérée en Côte d'Ivoire, les cybermenaces sont une réalité quotidienne. Spécialiste de la cybersécurité basé à Angré Star 14, Abidjan, Entreprise informatique déploie des stratégies de défense proactives pour protéger les PME contre le piratage informatique, les ransomwares et le vol d'informations.",
+    contentIntro: "Nous combinons pare-feu de nouvelle génération, antivirus EDR et mise en conformité avec les exigences de l'ARTCI pour sécuriser l'ensemble de votre écosystème informatique face aux menaces les plus avancées, y compris les attaques par ransomware.",
+    features: [
+      "Audit de sécurité et tests d'intrusion (Pentest) — identification concrète de vos vulnérabilités avant qu'un attaquant ne les exploite.",
+      "Protection active contre les ransomwares (EDR / XDR) — détection et blocage des comportements malveillants sur vos postes et serveurs, en temps réel.",
+      "Pare-feu de nouvelle génération (NGFW) — filtrage avancé du trafic entrant et sortant pour bloquer les menaces avant qu'elles n'atteignent votre réseau.",
+      "Sensibilisation des collaborateurs — formation de vos équipes à la détection du phishing et aux bonnes pratiques, pour réduire le risque humain, première cause de compromission."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un ransomware et comment s'en protéger ?",
+        a: "Un ransomware est un logiciel malveillant qui chiffre les données d'une entreprise et exige une rançon pour les débloquer. On s'en protège par une combinaison de pare-feu, d'EDR, de sauvegardes régulières externalisées et de sensibilisation des collaborateurs, qui restent la première porte d'entrée des attaques."
+      },
+      {
+        q: "Qu'est-ce qu'un test d'intrusion (pentest) ?",
+        a: "Un pentest est un audit offensif au cours duquel des experts en sécurité simulent une véritable cyberattaque contre votre système d'information, afin d'identifier les failles exploitables avant qu'un attaquant réel ne le fasse."
+      },
+      {
+        q: "Quelle est la différence entre EDR et XDR ?",
+        a: "L'EDR (Endpoint Detection & Response) surveille et protège les postes et serveurs individuellement. Le XDR (Extended Detection & Response) élargit cette surveillance à l'ensemble de l'écosystème — réseau, cloud, messagerie — pour une détection plus globale des menaces."
+      },
+      {
+        q: "Qu'est-ce que la mise en conformité ARTCI ?",
+        a: "L'ARTCI (Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire) encadre notamment la protection des données personnelles et la cybersécurité en Côte d'Ivoire. Se mettre en conformité implique d'adapter ses pratiques de sécurité et de gestion des données aux exigences réglementaires en vigueur."
+      },
+      {
+        q: "Pourquoi sensibiliser ses collaborateurs à la cybersécurité ?",
+        a: "La majorité des cyberattaques réussies commencent par une erreur humaine (clic sur un lien de phishing, mot de passe faible). Former régulièrement les collaborateurs réduit considérablement la surface d'attaque de l'entreprise."
+      }
+    ]
+  },
+  { 
+    label: "Cloud & Microsoft 365", 
+    pageTitle: "Cloud & Microsoft 365 à Angré Star 14, Abidjan : Migration",
+    href: "/services/cloud-microsoft-365", 
+    icon: Cloud, 
+    desc: "Migration fluide et gestion de vos environnements cloud.", 
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80", 
+    alt: "migration cloud entreprise abidjan",
+    seoTitle: "Cloud & Microsoft 365 à Abidjan | Migration | Entreprise informatique",
+    seoDesc: "Migration Exchange Online, Teams, SharePoint, MFA et hébergement Azure pour entreprises à Abidjan. Cloud sécurisé et audit gratuit.",
+    longDesc: "À l'ère du travail hybride et de la mobilité, la flexibilité et l'accessibilité de vos outils de travail sont des facteurs clés de succès. Spécialiste de la migration Cloud et Microsoft 365 basé à Angré Star 14, Abidjan, Entreprise informatique simplifie et sécurise votre transition numérique.",
+    contentIntro: "Boostez la productivité et la mobilité de vos équipes. Nous gérons de bout en bout la migration de votre messagerie vers Exchange Online, la configuration de Teams et de SharePoint, ainsi que la sécurisation des accès de vos collaborateurs, où qu'ils travaillent.",
+    features: [
+      "Migration fluide vers Exchange Online et Microsoft 365 — bascule de votre messagerie et de vos données sans interruption d'activité pour vos équipes.",
+      "Collaboration unifiée — déploiement et configuration de Teams, SharePoint et OneDrive pour un travail d'équipe fluide, centralisé et accessible partout.",
+      "Sécurisation avancée avec l'authentification forte (MFA) — protection de vos comptes contre les tentatives de piratage, même en cas de mot de passe compromis.",
+      "Hébergement de serveurs dans le Cloud (Microsoft Azure) — infrastructure évolutive, sans investissement matériel lourd, avec une disponibilité optimale."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que la migration vers Microsoft 365 / Exchange Online ?",
+        a: "La migration vers Microsoft 365 consiste à transférer votre messagerie, vos documents et vos outils collaboratifs vers l'environnement cloud de Microsoft, permettant à vos équipes d'y accéder de façon sécurisée depuis n'importe quel appareil connecté."
+      },
+      {
+        q: "Quelle est la différence entre Teams, SharePoint et OneDrive ?",
+        a: "Teams centralise la communication (chat, visioconférence, collaboration d'équipe). SharePoint sert à structurer et partager des documents au niveau de l'organisation ou d'un service. OneDrive est l'espace de stockage cloud individuel de chaque utilisateur pour ses fichiers personnels professionnels."
+      },
+      {
+        q: "Qu'est-ce que l'authentification multifacteur (MFA) et pourquoi l'activer ?",
+        a: "Le MFA exige une seconde preuve d'identité (code envoyé sur mobile, application d'authentification) en plus du mot de passe pour se connecter. Il réduit drastiquement le risque de piratage de compte, même si le mot de passe est compromis."
+      },
+      {
+        q: "Qu'est-ce que Microsoft Azure et à quoi sert l'hébergement cloud ?",
+        a: "Microsoft Azure est la plateforme cloud de Microsoft permettant d'héberger des serveurs, applications et données sans infrastructure physique à gérer en interne, avec une capacité qui s'ajuste selon vos besoins réels."
+      },
+      {
+        q: "Combien de temps dure une migration vers Microsoft 365 ?",
+        a: "La durée dépend du volume de données, du nombre d'utilisateurs et de la complexité de l'environnement existant. Un audit préalable permet d'établir un calendrier de migration précis, généralement planifié pour minimiser l'impact sur l'activité."
+      }
+    ]
+  },
+  {
+    label: "Téléphonie IP (VoIP)",
+    pageTitle: "Téléphonie IP (VoIP) à Angré Star 14, Abidjan : Communication Unifiée",
+    href: "/services/telephonie-ip",
+    icon: PhoneCall,
+    desc: "Solutions de communication unifiée et standards téléphoniques virtuels.",
+    image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80",
+    alt: "telephonie ip voip abidjan",
+    seoTitle: "Téléphonie IP (VoIP) à Abidjan | Entreprise informatique",
+    seoDesc: "Standard téléphonique IPBX/Cloud PBX pour entreprises à Abidjan : coûts réduits, mobilité, intégration CRM/ERP. Audit informatique gratuit.",
+    longDesc: "Modernisez les communications de votre entreprise avec nos solutions de téléphonie IP (VoIP) à Abidjan. Entreprise informatique, basée à Angré Star 14, vous aide à réduire drastiquement vos coûts de communication tout en bénéficiant de fonctionnalités avancées.",
+    contentIntro: "Des communications modernes, évolutives et économiques. Nous déployons des standards téléphoniques virtuels (IPBX / Cloud PBX) pour simplifier les communications de vos équipes, qu'elles travaillent en présentiel, en télétravail ou sur plusieurs sites.",
+    features: [
+      "Standard téléphonique virtuel (IPBX / Cloud PBX) — un système téléphonique moderne, hébergé et administrable sans investissement matériel lourd.",
+      "Réduction drastique des coûts de communication — fin des lignes fixes coûteuses, appels inter-sites gratuits et tarifs optimisés sur les communications sortantes.",
+      "Intégration avec vos outils métiers (CRM, ERP) — couplage téléphonie-informatique pour identifier vos appelants et centraliser l'historique des échanges.",
+      "Mobilité accrue — vos collaborateurs restent joignables sur leur poste professionnel où qu'ils soient, grâce au télétravail et aux renvois d'appels intelligents."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que la téléphonie IP (VoIP) ?",
+        a: "La téléphonie IP (Voice over IP) permet de passer des appels téléphoniques en utilisant le réseau internet plutôt que les lignes téléphoniques traditionnelles, réduisant les coûts et ajoutant des fonctionnalités avancées (renvois intelligents, messagerie unifiée, intégration logicielle)."
+      },
+      {
+        q: "Quelle est la différence entre IPBX et Cloud PBX ?",
+        a: "Un IPBX est un standard téléphonique virtuel qui peut être hébergé sur un serveur local ou dans le cloud. Le Cloud PBX désigne spécifiquement un standard entièrement hébergé chez un fournisseur cloud, sans matériel à gérer en interne, avec une maintenance et des mises à jour prises en charge à distance."
+      },
+      {
+        q: "La téléphonie IP fonctionne-t-elle en cas de coupure internet ?",
+        a: "La téléphonie IP dépend de la connexion internet. C'est pourquoi une connexion de secours (4G/5G ou double opérateur) est recommandée pour les entreprises qui ne peuvent tolérer aucune interruption de leurs communications."
+      },
+      {
+        q: "Combien peut-on économiser en passant à la VoIP ?",
+        a: "Les économies varient selon le volume d'appels et l'infrastructure existante, mais elles proviennent principalement de la suppression des lignes fixes traditionnelles, des appels gratuits entre sites et de tarifs sortants optimisés. Un audit permet d'estimer précisément le gain pour votre entreprise."
+      },
+      {
+        q: "Peut-on intégrer la téléphonie IP avec un CRM ou un ERP ?",
+        a: "Oui. La téléphonie IP peut être couplée à vos outils métiers pour afficher automatiquement la fiche client lors d'un appel entrant, enregistrer l'historique des échanges et déclencher des actions automatisées dans votre CRM ou ERP."
+      }
+    ]
+  },
+  {
+    label: "Développement Web & Logiciel",
+    pageTitle: "Développement Logiciel et Web sur-mesure à Angré Star 14, Abidjan",
+    href: "/services/developpement-logiciel-web",
+    icon: Code,
+    desc: "Création d'applications sur-mesure et sites web performants.",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
+    alt: "developpement web logiciel abidjan",
+    seoTitle: "Développement Web & Logiciel Sur-Mesure à Abidjan | Entreprise informatique",
+    seoDesc: "Sites vitrines, applications web/mobiles et outils métiers sur-mesure pour entreprises à Abidjan. TMA incluse. Audit informatique gratuit.",
+    longDesc: "Nous concevons et développons des solutions logicielles et des applications web sur-mesure à Abidjan pour digitaliser vos processus métiers, avec des technologies performantes et hautement sécurisées, adaptées à votre réalité opérationnelle.",
+    contentIntro: "De l'idée à l'outil métier parfaitement adapté. De la création de sites web vitrines au développement d'applications métiers complexes, notre équipe de développeurs conçoit des solutions robustes, parfaitement alignées avec votre cahier des charges et vos objectifs business.",
+    features: [
+      "Développement d'applications web et mobiles (iOS/Android) — des solutions accessibles à vos équipes et à vos clients, sur ordinateur comme sur smartphone.",
+      "Création de sites vitrines et portails e-commerce — une présence en ligne professionnelle, rapide et optimisée pour convertir vos visiteurs en clients.",
+      "Conception d'outils métiers et tableaux de bord sur-mesure — des interfaces pensées pour vos processus réels, pas pour un usage générique.",
+      "Maintenance applicative (TMA) évolutive et corrective — un suivi dans la durée pour faire évoluer votre outil et corriger rapidement tout incident."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un développement logiciel sur-mesure et pourquoi le choisir plutôt qu'une solution standard ?",
+        a: "Un développement sur-mesure conçoit un outil entièrement adapté à vos processus métiers spécifiques, contrairement à un logiciel standard qui impose ses propres règles de fonctionnement. Il est recommandé lorsque vos besoins ne peuvent pas être correctement couverts par une solution existante sur le marché."
+      },
+      {
+        q: "Quelle est la différence entre un site vitrine et une application web métier ?",
+        a: "Un site vitrine présente votre entreprise et vos services à des visiteurs externes. Une application web métier est un outil interne ou orienté client permettant de gérer des processus (commandes, stocks, suivi client) avec des fonctionnalités interactives et souvent des accès sécurisés par utilisateur."
+      },
+      {
+        q: "Qu'est-ce que la TMA (Tierce Maintenance Applicative) ?",
+        a: "La TMA est un contrat de suivi dans la durée d'une application déjà développée : correction des bugs, mises à jour de sécurité, et évolutions fonctionnelles à mesure que vos besoins changent."
+      },
+      {
+        q: "Combien de temps faut-il pour développer une application web ou mobile sur-mesure ?",
+        a: "La durée dépend de la complexité fonctionnelle du projet, du nombre d'intégrations nécessaires (paiement, CRM, ERP) et du périmètre défini au cahier des charges. Un cadrage initial permet d'établir un calendrier de développement précis."
+      },
+      {
+        q: "Quelles technologies utilisez-vous pour le développement web et mobile ?",
+        a: "Le choix technologique dépend des besoins du projet (performance, évolutivité, budget). Entreprise informatique sélectionne les technologies les plus adaptées à chaque projet plutôt qu'une solution unique appliquée systématiquement."
+      }
+    ]
+  },
+  {
+    label: "IA et Data",
+    pageTitle: "Intelligence Artificielle (IA) et Data Analytics à Angré Star 14, Abidjan",
+    href: "/services/ia-et-data",
+    icon: Brain,
+    desc: "Exploitation de vos données et intégration de l'Intelligence Artificielle.",
+    image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80",
+    alt: "intelligence artificielle data abidjan",
+    seoTitle: "Intelligence Artificielle & Data Analytics à Abidjan | Entreprise informatique",
+    seoDesc: "Business Intelligence, automatisation par l'IA, analyse prédictive et chatbots pour entreprises à Abidjan. Audit informatique gratuit.",
+    longDesc: "Transformez vos données en un véritable levier de croissance stratégique. Spécialiste de l'intelligence artificielle et du data analytics basé à Angré Star 14, Abidjan, Entreprise informatique accompagne les entreprises ivoiriennes dans l'intégration de solutions d'IA et l'analyse de données.",
+    contentIntro: "Démarquez-vous de la concurrence en exploitant réellement le potentiel de vos informations. Nous intégrons des algorithmes d'IA et des tableaux de bord interactifs pour automatiser vos tâches les plus chronophages et libérer du temps pour vos équipes.",
+    features: [
+      "Création de tableaux de bord interactifs (Business Intelligence) — visualisez vos indicateurs clés en temps réel pour piloter votre activité avec des données fiables, pas des impressions.",
+      "Automatisation des processus métiers par l'IA — réduction du temps passé sur des tâches répétitives (saisie, tri, classification) grâce à des algorithmes adaptés à votre activité.",
+      "Analyse prédictive et modélisation de données (Data Science) — anticipez les tendances de votre activité (ventes, stocks, comportement client) plutôt que de simplement constater le passé.",
+      "Intégration d'assistants virtuels intelligents (Chatbots, NLP) — automatisez une partie de votre relation client ou de votre support interne avec des assistants capables de comprendre le langage naturel."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que la Business Intelligence (BI) et à quoi sert-elle ?",
+        a: "La Business Intelligence regroupe les outils et méthodes permettant de collecter, structurer et visualiser les données d'une entreprise sous forme de tableaux de bord, pour faciliter le suivi de la performance et la prise de décision."
+      },
+      {
+        q: "Quelle est la différence entre analyse descriptive et analyse prédictive ?",
+        a: "L'analyse descriptive explique ce qui s'est passé (ventes du mois dernier, taux de rétention). L'analyse prédictive utilise ces données historiques pour anticiper des tendances futures (prévision de la demande, risque de churn client) grâce à des modèles statistiques ou de machine learning."
+      },
+      {
+        q: "Qu'est-ce qu'un chatbot basé sur le NLP et comment peut-il aider mon entreprise ?",
+        a: "Un chatbot NLP (Natural Language Processing) comprend et répond au langage naturel écrit par un utilisateur. Il peut automatiser une partie du support client, qualifier des demandes entrantes ou répondre aux questions fréquentes, 24h/24, sans intervention humaine systématique."
+      },
+      {
+        q: "Quelles données sont nécessaires pour démarrer un projet d'IA ?",
+        a: "La nature des données dépend de l'objectif visé (ventes, RH, production, relation client). Un premier audit permet d'évaluer la qualité et la disponibilité des données existantes, et d'identifier si une collecte complémentaire est nécessaire avant de lancer un projet d'IA fiable."
+      },
+      {
+        q: "L'intelligence artificielle est-elle accessible aux PME en Côte d'Ivoire ?",
+        a: "Oui. Les solutions d'IA et de Business Intelligence sont aujourd'hui modulables et peuvent être déployées progressivement, à l'échelle d'une PME, sans nécessiter les budgets ou les équipes data d'un grand groupe."
+      }
+    ]
+  },
+  {
+    label: "DevSecOps & Automatisation",
+    pageTitle: "DevSecOps & Automatisation de vos Infrastructures à Angré Star 14, Abidjan",
+    href: "/services/devsecops-automatisation",
+    icon: RefreshCw,
+    desc: "Accélération de vos déploiements logiciels avec sécurité intégrée.",
+    image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80",
+    alt: "devsecops automatisation cote d'ivoire",
+    seoTitle: "DevSecOps & Automatisation d'Infrastructures à Abidjan | Entreprise informatique",
+    seoDesc: "Pipelines CI/CD sécurisés, Infrastructure as Code, Docker et Kubernetes pour entreprises à Abidjan. Audit informatique gratuit.",
+    longDesc: "Intégrez la sécurité au cœur même de vos cycles de développement. Spécialiste du DevSecOps et de l'automatisation d'infrastructures à Abidjan, Entreprise informatique automatise le déploiement de vos infrastructures et applications tout en garantissant des standards de cybersécurité stricts.",
+    contentIntro: "Nos ingénieurs DevSecOps mettent en place des pipelines d'intégration et de déploiement continus (CI/CD) sécurisés, pour accélérer grandement votre Time-to-Market tout en réduisant les risques liés à des déploiements manuels.",
+    features: [
+      "Mise en place de pipelines CI/CD sécurisés — automatisation des tests, de la construction et du déploiement de vos applications, avec des contrôles de sécurité intégrés à chaque étape.",
+      "Infrastructure as Code (IaC) avec Terraform / Ansible — vos infrastructures sont décrites, versionnées et reproductibles, réduisant les erreurs de configuration manuelle.",
+      "Tests de sécurité et de vulnérabilités automatisés — détection des failles avant la mise en production, plutôt qu'après un incident.",
+      "Conteneurisation et orchestration (Docker, Kubernetes) — des applications packagées et déployées de façon cohérente sur tous vos environnements, avec une meilleure résilience et une meilleure scalabilité."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que le DevSecOps et en quoi diffère-t-il du DevOps classique ?",
+        a: "Le DevOps vise à automatiser et fluidifier le cycle de développement et de déploiement logiciel. Le DevSecOps intègre en plus la sécurité comme une étape à part entière du processus, dès la conception, plutôt que de la traiter uniquement en fin de chaîne."
+      },
+      {
+        q: "Qu'est-ce qu'un pipeline CI/CD et pourquoi le sécuriser ?",
+        a: "Un pipeline CI/CD (intégration continue / déploiement continu) automatise les étapes de test, de construction et de mise en production d'une application. Le sécuriser permet de détecter des vulnérabilités ou du code à risque avant qu'ils n'atteignent l'environnement de production."
+      },
+      {
+        q: "Qu'est-ce que l'Infrastructure as Code (IaC) ?",
+        a: "L'Infrastructure as Code consiste à décrire son infrastructure informatique (serveurs, réseaux, configurations) sous forme de fichiers de code versionnés, plutôt que de la configurer manuellement. Cela rend l'infrastructure reproductible, traçable et moins sujette aux erreurs humaines."
+      },
+      {
+        q: "Quelle est la différence entre Docker et Kubernetes ?",
+        a: "Docker permet de packager une application avec toutes ses dépendances dans un conteneur portable. Kubernetes orchestre ces conteneurs à grande échelle — démarrage, mise à l'échelle automatique, résilience en cas de panne — sur un ensemble de serveurs."
+      },
+      {
+        q: "Le DevSecOps est-il pertinent pour une PME ou seulement pour les grandes entreprises ?",
+        a: "Le DevSecOps peut être adopté progressivement, même par une petite équipe technique. Les gains en fiabilité et en rapidité de déploiement sont souvent proportionnellement plus importantes pour une PME disposant de ressources techniques limitées."
+      }
+    ]
+  },
+  {
+    label: "Sauvegarde & Plan de Secours",
+    pageTitle: "Sauvegarde de Données et Plan de Continuité d'Activité (PCA) à Angré Star 14, Abidjan",
+    href: "/services/sauvegarde-plan-secours",
+    icon: Database,
+    desc: "Protection de vos données critiques et continuité d'activité.",
+    image: "https://images.unsplash.com/photo-1600267175161-cfaa711b4a81?auto=format&fit=crop&w=800&q=80",
+    alt: "sauvegarde plan de reprise activite abidjan",
+    seoTitle: "Sauvegarde de Données & PCA/PRA à Abidjan | Entreprise informatique",
+    seoDesc: "Sauvegardes externalisées immuables, Plan de Reprise (PRA) et Continuité d'Activité (PCA) pour entreprises à Abidjan. Audit gratuit.",
+    longDesc: "Anticipez les sinistres physiques et les cyberattaques (ransomwares) en mettant en place une stratégie de sauvegarde de données à Abidjan robuste. Entreprise informatique conçoit des Plans de Reprise d'Activité (PRA) et de Continuité d'Activité (PCA) fiables.",
+    contentIntro: "Un incendie, un vol, une panne matérielle ou un ransomware peuvent détruire en quelques minutes des années de travail. Nous implémentons des solutions de sauvegarde externalisées, immuables et résilientes pour garantir la survie de votre patrimoine informationnel.",
+    features: [
+      "Sauvegardes externalisées et immuables (Local/Cloud) — vos données sont dupliquées hors de vos locaux et protégées contre toute modification ou suppression, même en cas de ransomware.",
+      "Conception de Plan de Reprise d'Activité (PRA) sur-mesure — une feuille de route claire pour remettre vos systèmes en service rapidement après un sinistre.",
+      "Tests de restauration réguliers et documentés — une sauvegarde n'a de valeur que si elle est réellement restaurable : nous le vérifions régulièrement, pas seulement en théorie.",
+      "RTO/RPO optimisés — des objectifs de délai et de perte de données maximale définis et tenus, adaptés à la criticité réelle de chacun de vos systèmes."
+    ],
+    faq: [
+      {
+        q: "Quelle est la différence entre PRA et PCA ?",
+        a: "Le PRA (Plan de Reprise d'Activité) définit comment restaurer vos systèmes informatiques après un sinistre. Le PCA (Plan de Continuité d'Activité) est plus large : il couvre l'ensemble de l'organisation, pas seulement l'informatique, pour maintenir l'activité de l'entreprise pendant et après une crise."
+      },
+      {
+        q: "Qu'est-ce qu'une sauvegarde immuable et pourquoi est-elle importante contre les ransomwares ?",
+        a: "Une sauvegarde immuable ne peut être ni modifiée ni supprimée pendant une période définie, même par un administrateur ou un logiciel malveillant. C'est une protection essentielle contre les ransomwares, qui ciblent souvent en priorité les sauvegardes pour empêcher toute restauration."
+      },
+      {
+        q: "Que signifient RTO et RPO ?",
+        a: "Le RTO (Recovery Time Objective) est le délai maximal acceptable pour remettre un système en service après un incident. Le RPO (Recovery Point Objective) est la quantité maximale de données que l'entreprise accepte de perdre, mesurée en temps depuis la dernière sauvegarde valide."
+      },
+      {
+        q: "À quelle fréquence faut-il tester la restauration de ses sauvegardes ?",
+        a: "Une sauvegarde jamais testée présente un risque réel : elle peut s'avérer incomplète ou corrompue le jour où elle est nécessaire. Un test de restauration régulier, documenté, permet de garantir que la sauvegarde fonctionnera réellement en situation de crise."
+      },
+      {
+        q: "Une sauvegarde locale suffit-elle, ou faut-il une sauvegarde externalisée ?",
+        a: "Une sauvegarde uniquement locale reste vulnérable aux sinistres physiques (incendie, vol, dégât des eaux) touchant le site lui-même. Une stratégie robuste combine généralement une copie locale pour une restauration rapide et une copie externalisée (cloud ou site distant) pour la résilience face aux sinistres majeurs."
+      }
+    ]
+  },
+  {
+    label: "Matériel Informatique",
+    pageTitle: "Installation et Renouvellement de Matériel Informatique à Angré Star 14, Abidjan",
+    href: "/services/materiel-informatique",
+    icon: HardDrive,
+    desc: "Fourniture, installation et renouvellement de votre parc informatique.",
+    image: "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80",
+    alt: "materiel informatique installation abidjan",
+    seoTitle: "Matériel Informatique : Vente & Installation à Abidjan | Entreprise informatique",
+    seoDesc: "Fourniture, installation et renouvellement de postes, serveurs et onduleurs pour entreprises à Abidjan. Leasing possible. Audit gratuit.",
+    longDesc: "De l'achat à l'installation, nous gérons le cycle de vie complet de votre matériel informatique à Abidjan. Entreprise informatique conseille les entreprises dans le choix d'équipements performants, adaptés à leurs besoins réels et à leur croissance future.",
+    contentIntro: "Un parc informatique obsolète ralentit la productivité de vos équipes, multiplie les pannes et complique la sécurité. Nous fournissons, configurons et installons tout type d'équipements informatiques issus des meilleurs constructeurs.",
+    features: [
+      "Fourniture de postes de travail, serveurs et onduleurs — des équipements sélectionnés selon vos usages réels, pas du matériel générique surdimensionné ou sous-dimensionné.",
+      "Installation, configuration système et brassage sur site — vos équipements sont livrés prêts à l'emploi, correctement raccordés et configurés dès le premier jour.",
+      "Gestion complète du cycle de vie et recyclage sécurisé — de l'acquisition jusqu'au retrait, avec un effacement sécurisé des données avant recyclage du matériel remplacé.",
+      "Solutions d'optimisation financière (leasing et location évolutive) — étalez votre investissement et faites évoluer votre parc sans immobiliser votre trésorerie."
+    ],
+    faq: [
+      {
+        q: "Comment savoir si mon parc informatique doit être renouvelé ?",
+        a: "Plusieurs signaux indiquent qu'un renouvellement devient nécessaire : pannes de plus en plus fréquentes, lenteurs qui ralentissent les équipes, incompatibilité avec des logiciels récents, ou fin de support des mises à jour de sécurité. Un audit du parc permet d'objectiver ces critères plutôt que de se fier à une impression."
+      },
+      {
+        q: "Quelle est la différence entre l'achat et le leasing de matériel informatique ?",
+        a: "L'achat implique un investissement initial plus lourd mais rend l'entreprise propriétaire immédiatement. Le leasing répartit le coût sur la durée, préserve la trésorerie, et facilite le renouvellement régulier du parc sans effort financier ponctuel important."
+      },
+      {
+        q: "Que devient le matériel informatique remplacé ?",
+        a: "Le matériel remplacé fait l'objet d'un effacement sécurisé des données avant recyclage ou reconditionnement, afin d'éviter tout risque de fuite d'informations liée à un ancien équipement."
+      },
+      {
+        q: "Quels types d'équipements pouvez-vous fournir et installer ?",
+        a: "Postes de travail, serveurs de calcul, onduleurs, équipements réseau et périphériques professionnels, sélectionnés parmi les meilleurs constructeurs selon les besoins réels de chaque poste ou service."
+      },
+      {
+        q: "Pourquoi passer par un prestataire plutôt que d'acheter directement son matériel ?",
+        a: "Un prestataire apporte un conseil neutre sur le dimensionnement réel des besoins, garantit une installation et une configuration correctes dès le départ, et assure la cohérence du matériel avec le reste de l'infrastructure existante (réseau, sécurité, sauvegarde)."
+      }
+    ]
+  },
+  {
+    label: "Logiciels de gestion (ERP/CRM)",
+    pageTitle: "Intégration ERP & CRM (Odoo, Dynamics) à Angré Star 14, Abidjan",
+    href: "/services/integration-erp-crm-abidjan",
+    icon: Briefcase,
+    desc: "Intégration d'outils de gestion pour centraliser vos opérations.",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    alt: "integration crm erp abidjan",
+    seoTitle: "Intégration ERP & CRM (Odoo, Dynamics) à Abidjan | Entreprise informatique",
+    seoDesc: "Audit, paramétrage et déploiement d'ERP/CRM (Odoo, Microsoft Dynamics) pour entreprises à Abidjan. Formation incluse. Audit gratuit.",
+    longDesc: "Structurez et professionnalisez l'organisation de votre entreprise avec des logiciels de gestion complètement intégrés. Spécialiste de l'intégration ERP et CRM basé à Angré Star 14, Abidjan, Entreprise informatique vous accompagne stratégiquement dans le choix, le paramétrage et le déploiement de votre solution.",
+    contentIntro: "Centralisez vos informations et optimisez vos processus internes. Nous vous accompagnons de A à Z dans l'intégration de solutions logicielles adaptées à la réalité et aux spécificités de votre secteur d'activité — pas une solution générique plaquée sur vos processus.",
+    features: [
+      "Audit approfondi de vos processus métiers et cahier des charges — comprendre précisément votre fonctionnement avant de choisir ou paramétrer un outil, pour éviter les déploiements inadaptés.",
+      "Intégration et paramétrage d'ERP et CRM (Odoo, Microsoft Dynamics...) — configuration de la solution la plus pertinente selon votre taille, votre secteur et votre budget.",
+      "Formation personnalisée et conduite du changement — un outil n'apporte de valeur que s'il est réellement adopté par vos équipes ; nous accompagnons cette transition.",
+      "Maintenance applicative, hébergement et support technique dédié — un accompagnement dans la durée, pas seulement au moment du déploiement."
+    ],
+    faq: [
+      {
+        q: "Quelle est la différence entre un CRM et un ERP ?",
+        a: "Un CRM (Customer Relationship Management) centralise la gestion de la relation client : prospects, ventes, suivi commercial. Un ERP (Enterprise Resource Planning) couvre plus largement l'ensemble des processus de l'entreprise (comptabilité, stocks, achats, production, RH). Les deux peuvent être intégrés ensemble ou déployés séparément selon les besoins."
+      },
+      {
+        q: "Comment choisir entre Odoo, Microsoft Dynamics et d'autres solutions ERP/CRM ?",
+        a: "Le choix dépend de la taille de l'entreprise, du secteur d'activité, du budget et des intégrations déjà en place (notamment avec Microsoft 365). Un audit préalable des processus permet d'orienter vers la solution la mieux adaptée plutôt que vers la plus connue."
+      },
+      {
+        q: "Qu'est-ce que la conduite du changement et pourquoi est-elle essentielle lors d'un déploiement ERP/CRM ?",
+        a: "La conduite du changement regroupe les actions de formation, de communication et d'accompagnement des équipes pour favoriser l'adoption réelle d'un nouvel outil. C'est souvent le facteur qui détermine la réussite ou l'échec d'un projet ERP/CRM, davantage que l'outil lui-même."
+      },
+      {
+        q: "Combien de temps dure un projet d'intégration ERP ou CRM ?",
+        a: "La durée dépend de la complexité des processus à couvrir, du nombre de modules à paramétrer et du volume de données à migrer. Un cadrage initial via l'audit des processus métiers permet d'établir un calendrier de déploiement réaliste."
+      },
+      {
+        q: "Un ERP ou un CRM peut-il s'adapter à un secteur d'activité spécifique ?",
+        a: "Oui. La plupart des solutions ERP/CRM modernes, comme Odoo ou Microsoft Dynamics, disposent de modules et de paramétrages adaptables à des secteurs spécifiques (distribution, services, industrie), en complément d'éventuels développements sur-mesure si nécessaire."
+      }
+    ]
+  },
+  {
+    label: "Consultant Marketing",
+    pageTitle: "Consultant SEO, SEA & Référencement Local à Angré Star 14, Abidjan",
+    href: "/services/consultant-seo-sea-referencement-local-abidjan",
+    icon: Activity,
+    desc: "Améliorez votre visibilité et votre positionnement sur les moteurs de recherche.",
+    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+    alt: "consultant marketing seo sea geo abidjan",
+    seoTitle: "Consultant SEO, SEA & Référencement Local à Abidjan | Entreprise informatique",
+    seoDesc: "Référencement naturel, Google Ads et référencement local (Google Business Profile) pour entreprises à Abidjan. Audit de visibilité gratuit.",
+    longDesc: "En tant que consultant marketing et expert en acquisition digitale basé à Angré Star 14, Abidjan, Entreprise informatique aide les entreprises en Côte d'Ivoire à optimiser leur présence en ligne, attirer un trafic qualifié et générer plus de clients grâce au référencement SEO, SEA et Géo.",
+    contentIntro: "Être présent sur Internet ne suffit plus ; il faut y être visible au bon moment, face aux bonnes recherches. Nous mettons en place des stratégies sur-mesure pour propulser votre site en haut des résultats de recherche et transformer cette visibilité en clients réels.",
+    features: [
+      "Optimisation SEO (référencement naturel sur Google) — un travail de fond sur votre contenu, votre technique et votre structure de site pour gagner en visibilité durablement, sans dépendre uniquement de la publicité.",
+      "Campagnes publicitaires payantes ciblées (Google Ads / SEA) — une visibilité immédiate et mesurable auprès des personnes qui recherchent activement vos produits ou services.",
+      "Référencement local et géo-localisé (Google Business Profile) — pour apparaître dans les recherches et sur la carte lorsque des clients potentiels cherchent vos services près d'eux à Abidjan.",
+      "Analyse de trafic et conversion des visiteurs en clients — un site visible ne sert à rien s'il ne convertit pas ; nous analysons le comportement des visiteurs pour optimiser chaque étape du parcours."
+    ],
+    faq: [
+      {
+        q: "Quelle est la différence entre le SEO et le SEA ?",
+        a: "Le SEO (référencement naturel) vise à améliorer durablement votre position dans les résultats de recherche organiques, sans payer Google directly, mais avec des résultats qui prennent du temps à se construire. Le SEA (référencement payant, Google Ads) permet d'apparaître immédiatement en tête des résultats, en payant pour chaque clic, avec des résultats qui s'arrêtent dès que le budget publicitaire s'arrête."
+      },
+      {
+        q: "Qu'est-ce que le référencement local (Géo) et pourquoi est-il important pour une entreprise à Abidjan ?",
+        a: "Le référencement local optimise votre visibilité pour les recherches géolocalisées (« près de moi », nom de quartier ou de ville), notamment via votre fiche Google Business Profile. Pour une entreprise qui reçoit des clients ou intervient sur un secteur géographique précis à Abidjan, c'est souvent le levier le plus rentable, car il cible des internautes déjà proches de la décision d'achat."
+      },
+      {
+        q: "Combien de temps faut-il pour voir des résultats en SEO ?",
+        a: "Le SEO produit généralement des résultats visibles après plusieurs mois de travail régulier (contenu, technique, netlinking), car Google doit progressivement réévaluer la pertinence et la fiabilité de votre site. C'est un investissement dans la durée, contrairement au SEA qui produit un effet immédiat mais temporaire."
+      },
+      {
+        q: "Google Ads (SEA) est-il rentable pour une PME en Côte d'Ivoire ?",
+        a: "La rentabilité dépend du secteur, de la concurrence sur les mots-clés visés et de la qualité du tunnel de conversion (site web, offre, suivi commercial). Bien ciblée, une campagne Google Ads permet de générer des prospects qualifiés rapidement, avec un budget ajustable selon les résultats observés."
+      },
+      {
+        q: "Qu'est-z-est le GEO (référencement pour les assistants IA) ?",
+        a: "Le GEO (Generative Engine Optimization) est une pratique récente visant à optimiser un contenu pour qu'il soit repris et cité par les assistants IA génératifs (ChatGPT, Gemini, Perplexity, Google AI Overviews), en complément du référencement classique sur Google. À ne pas confondre avec le référencement « Géo » local évoqué plus haut — les deux termes se prononcent de la même façon mais désignent des leviers différents."
+      }
+    ]
+  }
+];
+
+export const mainNav = [
+  { label: "Accueil", href: "/" },
+  { label: "Nos Offres", href: "/abonnements" },
+  { label: "Nos services", href: "/services" },
+  { label: "L'entreprise", href: "/a-propos" },
+  { label: "Contact", href: "/contact" },
+];
+
+const Card = ({ children, className = "", hover = false, onClick = undefined }) => (
+  <div 
+    onClick={onClick}
+    className={`bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col ${hover ? 'transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 hover:border-red-200 cursor-pointer group' : ''} ${className}`}
+  >
+    {children}
+  </div>
+);
+
+const Button = ({ children, variant = "primary", className = "", onClick = undefined, type = "button" }) => {
+  const baseStyle = "inline-flex items-center justify-center font-bold rounded-full transition-all duration-300 px-6 py-3 text-sm min-h-[44px]";
+  const variants = {
+    primary: "bg-red-600 text-white hover:bg-red-700 shadow-lg hover:shadow-red-600/40 transform hover:-translate-y-0.5",
+    secondary: "bg-slate-900 text-white hover:bg-slate-800 shadow-lg transform hover:-translate-y-0.5",
+    outline: "border-2 border-slate-200 text-slate-900 hover:border-slate-900 hover:bg-slate-50",
+    white: "bg-white text-slate-900 hover:bg-slate-100 shadow-lg transform hover:-translate-y-0.5",
+    whatsapp: "bg-emerald-600 text-white hover:bg-emerald-700 shadow-lg hover:shadow-emerald-600/40 transform hover:-translate-y-0.5"
+  };
+  return (
+    <button type={type} onClick={onClick} className={`${baseStyle} ${variants[variant] || variants.primary} ${className}`}>
+      {children}
+    </button>
+  );
+};
+
+const FadeIn = ({ children, delay = 0, className = "" }) => {
+  const [isVisible, setIsVisible] = useState(false);
+  useEffect(() => {
+    const timer = setTimeout(() => setIsVisible(true), delay);
+    return () => clearTimeout(timer);
+  }, [delay]);
+  return (
+    <div className={`transition-all duration-1000 transform ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'} ${className}`}>
+      {children}
+    </div>
+  );
+};
+
+const Breadcrumbs = ({ path, navigate }) => {
+  const parts = path.split('/').filter(Boolean);
+  return (
+    <div className="flex flex-wrap items-center text-sm text-slate-500 mb-8 font-medium">
+      <span className="hover:text-red-600 cursor-pointer transition-colors" onClick={() => navigate('/')}>Accueil</span>
+      {parts.map((part, index) => {
+        const fullPath = '/' + parts.slice(0, index + 1).join('/');
+        const isLast = index === parts.length - 1;
+        const label = part.charAt(0).toUpperCase() + part.slice(1).replace(/-/g, ' ');
+        return (
+          <React.Fragment key={fullPath}>
+            <ChevronRight className="w-4 h-4 mx-2 text-slate-300 shrink-0" />
+            <span 
+              className={`${isLast ? 'text-slate-900 font-bold' : 'hover:text-red-600 cursor-pointer transition-colors'}`}
+              onClick={() => !isLast && navigate(fullPath)}
+            >
+              {label}
+            </span>
+          </React.Fragment>
+        );
+      })}
+    </div>
+  );
+};
+
+const HeroSlider = ({ navigate }) => {
+  const [currentSlide] = useState(0);
+  const slides = [
+    {
+      img: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80",
+      tag: "Partenaire IT des PME & Grands Comptes",
+      title: "Services Informatiques",
+      highlight: "pour Entreprises à Abidjan",
+      desc: "Basée à Angré Star 14, Abidjan, Entreprise informatique assure l'infogérance, la cybersécurité, le cloud, les réseaux et le développement sur-mesure pour votre croissance en Côte d'Ivoire."
+    }
+  ];
+
+  const handleWhatsApp = () => {
+    window.open("https://wa.me/2250501657777?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
+  };
+
+  return (
+    <div className="relative bg-slate-900 pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex items-center">
+      {slides.map((slide, index) => (
+        <div 
+          key={index}
+          className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
+        >
+          <img src={slide.img} alt="maintenance informatique abidjan" className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/80 to-slate-900/40"></div>
+          <div className="absolute inset-0 bg-slate-900/30"></div>
+        </div>
+      ))}
+      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
+
+      <div className="w-full px-4 sm:px-6 lg:px-16 relative z-10">
+        <div className="w-full max-w-none">
+          <FadeIn>
+            <div className="inline-flex items-center space-x-2 bg-slate-800/85 backdrop-blur-sm rounded-full px-4 py-2 mb-8 border border-slate-700">
+              <span className="flex h-2 w-2 rounded-full bg-red-500 animate-pulse"></span>
+              <span className="text-slate-200 text-sm font-medium">{slides[currentSlide].tag}</span>
+            </div>
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold text-white mb-6 tracking-tight leading-tight drop-shadow-lg transition-all duration-500">
+              {slides[currentSlide].title} <br className="hidden md:block"/>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-red-600">{slides[currentSlide].highlight}</span>
+            </h1>
+            <p className="text-lg sm:text-xl md:text-2xl text-slate-300 mb-10 leading-relaxed text-shadow-sm max-w-none">
+              {slides[currentSlide].desc}
+            </p>
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-6">
+              <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
+                <Search className="w-5 h-5 mr-2" /> Demander un Audit Gratuit
+              </Button>
+              <Button variant="whatsapp" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={handleWhatsApp}>
+                <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> WhatsApp Direct
+              </Button>
+              <Button variant="white" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 bg-white/10 backdrop-blur-md text-white border border-white/20 hover:bg-white/20" onClick={() => navigate('/abonnements')}>
+                Voir nos Abonnements
+              </Button>
+            </div>
+          </FadeIn>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const PricingSection = ({ navigate }) => {
+  return (
+    <div className="py-20 sm:py-24 bg-slate-900 text-white relative overflow-hidden" id="offres">
+      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="text-center mb-16">
+          <span className="text-red-500 font-bold uppercase tracking-wider text-sm mb-2 block">Nos Packs de Services</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">Des abonnements adaptés à votre croissance</h2>
+          <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto">Externalisez votre informatique avec un budget maîtrisé, sans surprises. Découvrez nos forfaits d'infogérance mensuels.</p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-center">
+          <FadeIn delay={100} className="bg-slate-800 border border-slate-700 rounded-3xl p-8 shadow-xl">
+            <h3 className="text-2xl font-bold mb-2">Pack Essentiel</h3>
+            <p className="text-slate-400 text-sm mb-6 h-10">Idéal pour les TPE nécessitant une assistance basique.</p>
+            <div className="text-4xl font-extrabold mb-8">Sur devis<span className="text-lg text-slate-500 font-medium">/mois</span></div>
+            <ul className="space-y-4 mb-8 text-slate-300">
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Support technique à distance (Helpdesk)</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Monitoring proactif des serveurs</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Antivirus de base et mises à jour</li>
+              <li className="flex items-start opacity-50"><X className="w-5 h-5 text-slate-500 mr-3 shrink-0 mt-0.5" /> Interventions sur site incluses</li>
+            </ul>
+            <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700" onClick={() => navigate('/contact?subject=Pack Essentiel')}>Demander un devis</Button>
+          </FadeIn>
+
+          <FadeIn delay={200} className="bg-red-600 border border-red-500 rounded-3xl p-8 shadow-2xl transform md:-translate-y-4 relative">
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white text-red-600 font-black text-xs uppercase tracking-widest py-1.5 px-4 rounded-full shadow-md">
+              Le plus choisi
+            </div>
+            <h3 className="text-2xl font-bold mb-2 text-white">Pack Sérénité</h3>
+            <p className="text-red-100 text-sm mb-6 h-10">Pour les PME cherchant une couverture complète et sécurisée.</p>
+            <div className="text-4xl font-extrabold mb-8 text-white">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
+            <ul className="space-y-4 mb-8 text-white font-medium">
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Support illimité (Distance & Sur site)</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Sauvegardes Cloud externalisées</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Cybersécurité avancée (EDR)</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Maintenance préventive mensuelle</li>
+            </ul>
+            <Button variant="white" className="w-full" onClick={() => navigate('/contact?subject=Pack Sérénité')}>Demander un devis</Button>
+          </FadeIn>
+
+          <FadeIn delay={300} className="bg-slate-800 border border-slate-700 rounded-3xl p-8 shadow-xl">
+            <h3 className="text-2xl font-bold mb-2">Pack Premium</h3>
+            <p className="text-slate-400 text-sm mb-6 h-10">DSI externalisée pour structures complexes et grands comptes.</p>
+            <div className="text-4xl font-extrabold mb-8">Sur-mesure</div>
+            <ul className="space-y-4 mb-8 text-slate-300">
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Tout le Pack Sérénité inclus</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Plan de Continuité d'Activité (PCA/PRA)</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Astreinte technique 24/7</li>
+              <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Ingénieur dédié & pilotage de projets IT</li>
+            </ul>
+            <Button variant="outline" className="w-full text-white border-slate-600 hover:bg-slate-700" onClick={() => navigate('/contact?subject=Pack Premium')}>Nous consulter</Button>
+          </FadeIn>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const AuditSection = ({ navigate }) => {
+  return (
+    <div className="py-20 sm:py-24 bg-red-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col lg:flex-row border border-red-100">
+          <div className="lg:w-1/2 p-10 sm:p-14 lg:p-16 flex flex-col justify-center relative">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-red-50 rounded-bl-full -z-0"></div>
+            <div className="relative z-10">
+              <div className="inline-flex items-center space-x-2 bg-red-100 text-red-700 px-4 py-2 rounded-full text-sm font-bold mb-6">
+                <Search className="w-4 h-4" /> <span>Offre Découverte</span>
+              </div>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">Votre infrastructure est-elle vraiment sécurisée ?</h2>
+              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
+                N'attendez pas la panne ou la cyberattaque. Profitez de notre <strong>Audit Informatique Gratuit</strong> à Angré Star 14, Abidjan pour identifier les failles de votre réseau et découvrir nos solutions d'optimisation, sans aucun engagement.
+              </p>
+              
+              <div className="space-y-4 mb-10">
+                <div className="flex items-start">
+                  <div className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center mr-4 shrink-0 font-bold text-slate-500">1</div>
+                  <div>
+                    <h4 className="font-bold text-slate-900 text-lg">Cartographie du réseau</h4>
+                    <p className="text-slate-500 text-sm">Analyse de vos équipements et de votre câblage actuel.</p>
+                  </div>
+                </div>
+                <div className="flex items-start">
+                  <div className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center mr-4 shrink-0 font-bold text-slate-500">2</div>
+                  <div>
+                    <h4 className="font-bold text-slate-900 text-lg">Test de vulnérabilité</h4>
+                    <p className="text-slate-500 text-sm">Détection des failles de sécurité et contrôle des sauvegardes.</p>
+                  </div>
+                </div>
+                <div className="flex items-start">
+                  <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center mr-4 shrink-0 font-bold text-red-600">3</div>
+                  <div>
+                    <h4 className="font-bold text-slate-900 text-lg">Plan d'action personnalisé</h4>
+                    <p className="text-slate-500 text-sm">Remise d'un rapport détaillé avec nos recommandations.</p>
+                  </div>
+                </div>
+              </div>
+
+              <Button variant="primary" className="w-full sm:w-auto px-8 py-4 text-lg shadow-xl shadow-red-600/30" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
+                Demander mon Audit Gratuit
+              </Button>
+            </div>
+          </div>
+          <div className="lg:w-1/2 relative bg-slate-900 min-h-[400px]">
+             <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1000&q=80" alt="Audit informatique" className="absolute inset-0 w-full h-full object-cover opacity-80" />
+             <div className="absolute inset-0 bg-gradient-to-r from-white via-transparent to-transparent hidden lg:block"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default function App() {
+  const [currentPath, setCurrentPath] = useState("/");
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const pathName = currentPath.split('?')[0];
+  const searchParams = new URLSearchParams(currentPath.split('?')[1] || '');
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    
+    const serviceMatch = services.find(s => s.href === pathName);
+    let title = "Services Informatiques pour Entreprises à Abidjan | Entreprise informatique";
+    let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Audit gratuit.";
+
+    if (serviceMatch) {
+      title = serviceMatch.seoTitle || `${serviceMatch.pageTitle} | Entreprise informatique`;
+      metaDesc = serviceMatch.seoDesc || serviceMatch.longDesc;
+    } else if (pathName === "/services") {
+      title = "Nos Services Informatiques et Numériques à Abidjan | Entreprise informatique";
+      metaDesc = "Découvrez l'ensemble de nos services IT pour PME et grands comptes à Abidjan : infogérance, cybersécurité, réseaux, ERP/CRM, SEO.";
+    } else if (pathName === "/a-propos") {
+      title = "L'entreprise | Votre partenaire informatique à Angré Star 14, Abidjan";
+      metaDesc = "Basée à Angré Star 14, Abidjan, entreprise informatique accompagne les entreprises de Côte d'Ivoire dans la gestion, la sécurisation et la performance de leur SI.";
+    } else if (pathName === "/contact") {
+      title = "Contactez notre équipe d'experts IT à Abidjan | Entreprise informatique";
+      metaDesc = "Contactez notre agence située à Angré Star 14, Abidjan pour vos projets informatiques et demandes d'audit gratuit.";
+    } else if (pathName === "/abonnements") {
+      title = "Nos Packs d'Infogérance et Audit Gratuit | Entreprise informatique";
+      metaDesc = "Découvrez nos abonnements d'infogérance et de maintenance informatique sur mesure pour PME à Abidjan.";
+    }
+
+    document.title = title;
+
+    let metaDescriptionTag = document.querySelector('meta[name="description"]');
+    if (!metaDescriptionTag) {
+      metaDescriptionTag = document.createElement('meta');
+      metaDescriptionTag.setAttribute('name', 'description');
+      document.head.appendChild(metaDescriptionTag);
+    }
+    metaDescriptionTag.setAttribute('content', metaDesc);
+
+  }, [currentPath]);
+
+  const handleWhatsAppClick = () => {
+    window.open("https://wa.me/2250501657777?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
+  };
+
+  const renderContent = () => {
+    if (pathName === "/") {
+      return (
+        <>
+          <HeroSlider navigate={setCurrentPath} />
+
+          <div className="bg-white py-12 border-b border-slate-100">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6">
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 divide-y lg:divide-y-0 lg:divide-x divide-slate-100">
+                <FadeIn delay={100} className="text-center p-4"><div className="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-2">15+</div><div className="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider">Années d'expertise</div></FadeIn>
+                <FadeIn delay={200} className="text-center p-4"><div className="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-2">500+</div><div className="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider">PME Accompagnées</div></FadeIn>
+                <FadeIn delay={300} className="text-center p-4"><div className="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-2">360°</div><div className="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider">Couverture IT globale</div></FadeIn>
+                <FadeIn delay={400} className="text-center p-4"><div className="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-2">99.9%</div><div className="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider">Disponibilité réseau</div></FadeIn>
+              </div>
+            </div>
+          </div>
+
+          <div className="py-16 sm:py-20 bg-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6">
+              <div className="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                  <span className="text-red-600 font-bold uppercase tracking-wider text-sm">Expertise Nationale</span>
+                  <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">Des infrastructures informatiques stables et sécurisées</h2>
+                  <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-6">
+                    Entreprise informatique s'impose comme le prestataire informatique de référence à Angré Star 14, Abidjan. Basés en Côte d'Ivoire, nous accompagnons les entreprises avec des services complets en <a href="/services/infogerance" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/infogerance');}} className="text-red-600 font-bold hover:underline">infogérance et sécurité informatique</a>, <a href="/services/support-informatique" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/support-informatique');}} className="text-red-600 font-bold hover:underline">support et maintenance informatique</a>, et <a href="/services/reseaux-infrastructure" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/reseaux-infrastructure');}} className="text-red-600 font-bold hover:underline">réseaux, cloud et cybersécurité</a>.
+                  </p>
+                  <div className="space-y-4">
+                    <div className="flex items-center space-x-3">
+                      <CheckCircle2 className="w-5 h-5 text-red-600 shrink-0" />
+                      <span className="font-semibold text-slate-800">Interventions à Angré Star 14, Abidjan et en Côte d'Ivoire</span>
+                    </div>
+                    <div className="flex items-center space-x-3">
+                      <CheckCircle2 className="w-5 h-5 text-red-600 shrink-0" />
+                      <span className="font-semibold text-slate-800">Équipes certifiées et pluridisciplinaires basées à Angré Star 14</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="grid grid-cols-2 gap-4">
+                  <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="maintenance informatique abidjan" className="w-full h-64 object-cover rounded-2xl shadow-lg" />
+                  <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="prestataire informatique abidjan" className="w-full h-64 object-cover rounded-2xl shadow-lg mt-8" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="py-20 sm:py-24 bg-slate-50">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6">
+              <div className="text-center mb-16 sm:mb-20">
+                <span className="text-red-600 font-bold uppercase tracking-wider text-sm mb-2 block">Nos Solutions Complètes</span>
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Nos services informatiques pour entreprises</h2>
+                <p className="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto">Explorez notre gamme complète de 14 services spécialisés interconnectés pour propulser votre entreprise à Abidjan.</p>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {services.map((s, i) => (
+                  <FadeIn key={i} delay={i * 50}>
+                    <Card hover className="h-full" onClick={() => setCurrentPath(s.href)}>
+                      <div className="h-48 w-full relative overflow-hidden bg-slate-200">
+                        <img src={s.image} alt={s.alt} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                      </div>
+                      <div className="p-6 sm:p-8 flex-1 flex flex-col relative bg-white">
+                        <div className="w-14 h-14 bg-white border border-slate-100 shadow-xl rounded-2xl flex items-center justify-center absolute -top-7 left-6 group-hover:border-red-100 group-hover:bg-red-50 transition-colors duration-300">
+                          <s.icon className="w-7 h-7 text-red-600" />
+                        </div>
+                        <h3 className="text-xl font-bold mb-3 text-slate-900 mt-5">{s.label}</h3>
+                        <p className="text-slate-600 mb-6 flex-1 leading-relaxed text-sm">{s.desc}</p>
+                        <div className="flex items-center text-red-600 font-bold text-sm group-hover:translate-x-2 transition-transform duration-300">
+                          Découvrir le service <ArrowRight className="w-4 h-4 ml-2" />
+                        </div>
+                      </div>
+                    </Card>
+                  </FadeIn>
+                ))}
+              </div>
+              <div className="mt-16 text-center">
+                <Button variant="outline" className="px-8 py-4 text-base" onClick={() => setCurrentPath('/services')}>
+                  Voir l'ensemble de nos {services.length} services informatiques
+                </Button>
+              </div>
+            </div>
+          </div>
+
+          <PricingSection navigate={setCurrentPath} />
+
+          <div className="py-20 sm:py-24 bg-white border-t border-slate-100 overflow-hidden">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6">
+              <div className="text-center mb-16 sm:mb-24">
+                <span className="text-red-600 font-bold uppercase tracking-wider text-sm mb-2 block">Immersion & Savoir-faire</span>
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Notre quotidien à vos côtés</h2>
+                <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+                  Découvrez concrètement comment nos équipes techniques déploient, sécurisent et maintiennent votre infrastructure IT depuis notre siège basé à Angré Star 14, Abidjan.
+                </p>
+              </div>
+              
+              <div className="space-y-20 sm:space-y-32">
+                <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
+                  <FadeIn className="order-1 rounded-3xl overflow-hidden shadow-2xl">
+                     <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1000&q=80" alt="intervention technicien informatique abidjan" className="w-full h-72 md:h-[400px] object-cover hover:scale-105 transition-transform duration-700" />
+                  </FadeIn>
+                  <FadeIn delay={200} className="order-2 space-y-6">
+                    <div className="inline-flex items-center space-x-2 bg-red-50 text-red-600 px-4 py-2 rounded-full text-sm font-bold mb-2">
+                       <Wrench className="w-4 h-4" /> <span>Maintenance Informatique</span>
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">Entretien préventif et Dépannage matériel sur site</h3>
+                    <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+                      Dans un environnement professionnel exigeant, la défaillance d'un serveur ou la panne d'un ordinateur peut paralyser l'ensemble de votre activité. Nos techniciens qualifiés se déplacent depuis Angré Star 14, Abidjan et partout en Côte d'Ivoire.
+                    </p>
+                  </FadeIn>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-center">
+                  <FadeIn className="order-1 md:order-2 rounded-3xl overflow-hidden shadow-2xl">
+                     <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1000&q=80" alt="supervision serveur infogerance cote d'ivoire" className="w-full h-72 md:h-[400px] object-cover hover:scale-105 transition-transform duration-700" />
+                  </FadeIn>
+                  <FadeIn delay={200} className="order-2 md:order-1 space-y-6">
+                    <div className="inline-flex items-center space-x-2 bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-bold mb-2">
+                       <Server className="w-4 h-4" /> <span>Infogérance Proactive</span>
+                    </div>
+                    <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">Supervision globale et gestion complète de votre SI</h3>
+                    <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+                      Confiez l'intégralité de la gestion de votre système d'information à notre équipe d'experts. Nous assurons une infogérance proactive avec un monitoring permanent de vos serveurs et réseaux.
+                    </p>
+                  </FadeIn>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <AuditSection navigate={setCurrentPath} />
+
+          <div className="pt-12 pb-12 border-t border-slate-100 bg-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6">
+              <div className="text-center mb-10">
+                <span className="text-xs font-bold uppercase tracking-widest text-red-600 bg-red-50 px-4 py-1.5 rounded-full">Nos Références</span>
+                <h4 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">Ils nous font confiance en Côte d'Ivoire</h4>
+              </div>
+              <div className="w-full overflow-hidden relative">
+                <div className="flex w-max animate-marquee items-center space-x-16">
+                  {[...Array(2)].map((_, idx) => (
+                    <div key={idx} className="flex items-center space-x-16">
+                      {/* Goethe Institut Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Logo_Goethe-Institut.png/3840px-Logo_Goethe-Institut.png" alt="Goethe Institut" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Jumia Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCA_YVvMuuggpgveRZWLKP4IhEbNkai-dM1lzJYkggKKtS7757rSHET2b8&s=10" alt="Jumia" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Franzetti Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://www.franzetti-ci.com/wp-content/uploads/sites/15/2021/12/Logo-Franzetti.jpg" alt="Franzetti" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Hikvision Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://1000logos.net/wp-content/uploads/2021/05/Hikvision-logo.png" alt="Hikvision" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* CFAO Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/7/71/Logo_CFAO.svg/1280px-Logo_CFAO.svg.png" alt="CFAO" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+                      
+                      {/* INP-HB Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://www.ifp-school.com/sites/default/files/telechargements/images/partenaires/INP_HB_logo.jpg" alt="INP-HB" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Caterpillar Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://1000logos.net/wp-content/uploads/2016/11/Caterpillar-Logo.png" alt="Caterpillar" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+                      
+                      {/* HP Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HP_logo_2012.svg/1280px-HP_logo_2012.svg.png" alt="HP" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Hytera (HYT) Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://www.thebigredguide.com/img/makes/400/HYT-logo-400x400.jpg" alt="Hytera HYT" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Kaspersky Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://download.logo.wine/logo/Kaspersky_Lab/Kaspersky_Lab-Logo.wine.png" alt="Kaspersky" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 2 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgWnLXQP21IdYG7pfcPRCoxlzoxajV3S6YQZb7gAzp9g&s" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 3 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlsCQ-vFnZDHzo8a90wdfBUGPcFHgQ3giSUg0m86S6pw&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 4 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT4RBOOhpGOuKCWxu41YQeoIeRVk0FQtPL7hJd6Cb_ww&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 5 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT16a_Xiy6TQVn0ZxJhqvym7-ZsZaTzNfH4GIQnVrgjDdq7hgbPz08AwZU&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 6 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvWOrsPSxZVv7NBEbwv9Wes-d3s9GSG1Mw00gprIaJvg&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 7 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR__kmEiOUFRezosKS-9cQglSM4ETdIHAAEqgH9eTfRrA&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 8 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFwmHtD3ICYLP1hOK9ph_Av1wc1xN7-21Ccob-YiYHZw&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Alhua Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://integraphone.fr/wp-content/uploads/2026/02/logo-Alhua.webp" alt="Alhua" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 9 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjM-fGaN4d65CPrGOwZJTmXUifBun045y_TDe3VD5a3Q&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 10 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGPHXmr7SSkPNENPqzYHRszFaCetB6eo3QTbHiC0jLFw&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 11 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFqSQ8K7uimv7kBYNz--Zt1rVBeAQl8Qnll7BbHsAslA&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Jokkale Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://jokkale.com/media/288ce349-3d50-4b01-a5ac-1b27a828e25a" alt="Jokkale" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Autodesk Logo Badge */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://brand.autodesk.com/wp-content/uploads/2025/02/logo-02-variations-primary-421x237@2x.png" alt="Autodesk" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+
+                      {/* Partner Logo 12 */}
+                      <div className="flex items-center justify-center min-w-[280px]">
+                        <div className="flex items-center space-x-3 bg-slate-50 px-8 py-6 rounded-2xl border border-slate-200 shadow-lg">
+                          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJShRGRRdKtqUORk8JDEgGd7L2Vg0NxQHMRlkILMT8nw&s=10" alt="Partner" className="h-20 sm:h-24 w-auto object-contain" />
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </>
+      );
+    }
+
+    if (pathName === "/abonnements") {
+       return (
+         <div className="min-h-screen bg-slate-50">
+           <Breadcrumbs path="/abonnements" navigate={setCurrentPath} />
+           <PricingSection navigate={setCurrentPath} />
+           <AuditSection navigate={setCurrentPath} />
+         </div>
+       );
+    }
+
+    if (pathName === "/services") {
+      return (
+        <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-7xl mx-auto min-h-[60vh]">
+          <Breadcrumbs path="/services" navigate={setCurrentPath} />
+          <FadeIn className="text-center mb-16">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight mb-6 text-slate-900">Solutions Numériques sur-mesure</h1>
+            <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">Une gamme complète de {services.length} services informatiques pour sécuriser, optimiser et propulser l'infrastructure de votre entreprise.</p>
+          </FadeIn>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 xl:gap-8">
+            {services.map((s, i) => (
+              <FadeIn key={i} delay={(i % 4) * 100}>
+                <Card hover className="overflow-hidden cursor-pointer h-full bg-white border-slate-200 flex flex-col" onClick={() => setCurrentPath(s.href)}>
+                   <div className="h-40 w-full relative overflow-hidden bg-slate-900 shrink-0">
+                      <img src={s.image} alt={s.alt} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90" />
+                      <div className="absolute inset-0 bg-slate-900/40 group-hover:bg-transparent transition-colors duration-500"></div>
+                   </div>
+                   <div className="p-5 sm:p-6 flex flex-col flex-1 relative bg-white">
+                      <div className="w-12 h-12 bg-white border border-slate-100 shadow-md rounded-2xl flex items-center justify-center mb-4 absolute -top-6 left-6 group-hover:bg-red-600 group-hover:border-red-600 transition-colors">
+                        <s.icon className="w-6 h-6 text-slate-700 group-hover:text-white transition-colors" />
+                      </div>
+                      <h3 className="text-lg font-bold mb-2 mt-4 text-slate-900">{s.label}</h3>
+                      <p className="text-slate-600 text-sm mb-4 flex-1 leading-relaxed">{s.desc}</p>
+                      <div className="flex items-center text-sm font-bold text-slate-900 mt-auto group-hover:text-red-600 transition-colors">
+                        Explorer <ArrowRight className="w-4 h-4 ml-1 transition-transform group-hover:translate-x-2" />
+                      </div>
+                   </div>
+                </Card>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      );
+    }
+
+    if (pathName === "/contact") {
+      const ContactForm = () => {
+        const [isSubmitted, setIsSubmitted] = useState(false);
+        const defaultSubject = searchParams.get('subject') || "Demande d'information générale";
+
+        if (isSubmitted) {
+          return (
+            <div className="p-8 sm:p-12 text-center h-full flex flex-col items-center justify-center bg-green-50 rounded-2xl border border-green-200">
+              <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                <CheckCircle2 className="w-10 h-10 text-green-600" />
+              </div>
+              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Message envoyé !</h3>
+              <p className="text-slate-600 mb-8 text-base sm:text-lg">Notre équipe vous recontactera rapidement depuis Angré Star 14, Abidjan pour discuter de votre infrastructure.</p>
+              <Button onClick={() => setCurrentPath('/')} variant="outline">Retour à l'accueil</Button>
+            </div>
+          );
+        }
+
+        return (
+          <form className="space-y-6" onSubmit={(e) => { e.preventDefault(); setIsSubmitted(true); }}>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div className="space-y-2">
+                <label className="text-sm font-semibold text-slate-900">Prénom</label>
+                <input type="text" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Jean" required />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-semibold text-slate-900">Nom</label>
+                <input type="text" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Dupont" required />
+              </div>
+            </div>
+            <div className="space-y-2">
+              <label className="text-sm font-semibold text-slate-900">Entreprise</label>
+              <input type="text" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="Nom de votre société" required />
+            </div>
+            <div className="space-y-2">
+              <label className="text-sm font-semibold text-slate-900">Email professionnel</label>
+              <input type="email" className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white" placeholder="jean@entreprise.ci" required />
+            </div>
+            <div className="space-y-2">
+              <label className="text-sm font-semibold text-slate-900">Besoin spécifique</label>
+              <select className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white cursor-pointer" defaultValue={defaultSubject}>
+                <option value="Demande d'Audit Informatique Gratuit" className="font-bold">⭐ Demande d'Audit Informatique Gratuit</option>
+                <option disabled>--- Nos Abonnements ---</option>
+                <option value="Pack Essentiel">Devis pour Pack Essentiel</option>
+                <option value="Pack Sérénité">Devis pour Pack Sérénité</option>
+                <option value="Pack Premium">Devis pour Pack Premium</option>
+                <option disabled>--- Nos Services ---</option>
+                {services.map((s, idx) => (
+                   <option key={idx} value={s.label}>Devis pour {s.label}</option>
+                ))}
+                <option value="Autre demande">Autre demande</option>
+              </select>
+            </div>
+            <div className="space-y-2">
+              <label className="text-sm font-semibold text-slate-900">Message</label>
+              <textarea rows={4} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white resize-none" placeholder="Décrivez votre projet..." required></textarea>
+            </div>
+            <Button variant="primary" type="submit" className="w-full py-4 text-base sm:text-lg">Envoyer la demande</Button>
+          </form>
+        );
+      };
+
+      return (
+        <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-7xl mx-auto min-h-[60vh]">
+          <Breadcrumbs path="/contact" navigate={setCurrentPath} />
+          <div className="grid lg:grid-cols-5 gap-12 lg:gap-16">
+            <FadeIn className="lg:col-span-2">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-6 text-slate-900">Parlons de votre projet IT</h1>
+              <p className="text-base sm:text-lg text-slate-600 mb-12 leading-relaxed">Notre équipe d'experts est à votre disposition pour analyser vos besoins ou réaliser un audit gratuit de votre infrastructure.</p>
+              
+              <div className="space-y-8 mb-12">
+                <div className="flex items-start">
+                  <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><MapPin className="w-5 h-5 text-red-600" /></div>
+                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Nos bureaux</h4><p className="text-slate-600 text-sm sm:text-base">Angré Star 14, Abidjan, Côte d'Ivoire</p></div>
+                </div>
+                <div className="flex items-start">
+                  <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Mail className="w-5 h-5 text-red-600" /></div>
+                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Email</h4><p className="text-slate-600 text-sm sm:text-base">contact@entrepriseinformatique.ci</p></div>
+                </div>
+                <div className="flex items-start">
+                  <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Phone className="w-5 h-5 text-red-600" /></div>
+                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Téléphone (Support)</h4><p className="text-slate-600 text-sm sm:text-base">+225 05 01 65 7777</p></div>
+                </div>
+              </div>
+            </FadeIn>
+            
+            <FadeIn delay={200} className="lg:col-span-3">
+              <Card className="p-6 sm:p-10 shadow-2xl shadow-slate-200/50 border-slate-100 bg-white">
+                <ContactForm />
+              </Card>
+            </FadeIn>
+          </div>
+        </div>
+      );
+    }
+
+    if (pathName === "/a-propos") {
+      return (
+        <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-7xl mx-auto min-h-[60vh]">
+          <Breadcrumbs path="/a-propos" navigate={setCurrentPath} />
+          
+          <FadeIn className="mb-16 md:mb-24 lg:flex lg:items-center lg:gap-16">
+            <div className="lg:w-1/2 mb-10 lg:mb-0">
+              <span className="text-red-600 font-bold uppercase tracking-wider text-sm mb-3 block">Qui sommes-nous ?</span>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-6 text-slate-900 leading-tight">
+                Votre partenaire informatique de confiance à Angré Star 14, Abidjan
+              </h1>
+              <p className="text-lg sm:text-xl text-slate-600 leading-relaxed mb-6">
+                Basée à <strong>Angré Star 14, Abidjan</strong>, <strong>entreprise informatique</strong> accompagne les entreprises et organisations de Côte d'Ivoire dans la gestion, la sécurisation et la performance de leur système d'information. Que vous soyez une PME, une grande entreprise ou une administration, nous mettons à votre disposition une expertise technique complète, un service réactif et une vision stratégique de votre transformation numérique.
+              </p>
+              <p className="text-lg sm:text-xl text-slate-600 leading-relaxed">
+                Notre équipe d'ingénieurs et de techniciens certifiés intervient aussi bien sur le terrain, à Abidjan et dans toute la Côte d'Ivoire, qu'à distance, pour garantir la continuité et la sécurité de vos activités au quotidien.
+              </p>
+            </div>
+            <div className="lg:w-1/2">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl h-80 sm:h-96">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Equipe informatique Abidjan" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-tr from-slate-900/40 to-transparent"></div>
+              </div>
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={100} className="bg-red-50 rounded-3xl p-8 sm:p-12 mb-20 border border-red-100 relative overflow-hidden">
+             <div className="absolute -right-10 -top-10 w-40 h-40 bg-red-100 rounded-full blur-3xl opacity-60"></div>
+             <div className="relative z-10">
+               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4 flex items-center">
+                  <Target className="w-8 h-8 text-red-600 mr-3 shrink-0" /> Notre mission
+               </h2>
+               <p className="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-4xl">
+                 Permettre à chaque entreprise ivoirienne de s'appuyer sur une infrastructure informatique fiable, sécurisée et évolutive — sans avoir à gérer elle-même la complexité technique. Nous voulons être le partenaire unique qui centralise l'ensemble de vos besoins IT, du dépannage quotidien à la stratégie digitale la plus avancée.
+               </p>
+             </div>
+          </FadeIn>
+
+          <FadeIn delay={200} className="mb-20">
+            <h2 className="text-3xl font-extrabold text-slate-900 mb-10 text-center">Nos domaines d'expertise</h2>
+            <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+              {services.map((item, idx) => (
+                <div key={idx} className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow hover:border-red-100 cursor-pointer" onClick={() => setCurrentPath(item.href)}>
+                  <h3 className="text-xl font-bold text-slate-900 mb-2 flex items-start">
+                    <CheckCircle2 className="w-5 h-5 text-red-500 mr-2 shrink-0 mt-1" />
+                    {item.label}
+                  </h3>
+                  <p className="text-slate-600 text-sm leading-relaxed pl-7 mb-4">{item.desc}</p>
+                  <div className="pl-7 flex items-center text-red-600 font-bold text-sm">
+                    Découvrir ce service <ArrowRight className="w-4 h-4 ml-1" />
+                  </div>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
+
+          <FadeIn delay={300} className="bg-slate-900 rounded-3xl p-8 sm:p-12 text-white mb-16">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl sm:text-4xl font-extrabold mb-4">Pourquoi nous choisir ?</h2>
+              <p className="text-slate-400 max-w-2xl mx-auto text-lg">Notre engagement : la technologie comme levier de performance, pas une source de complexité.</p>
+            </div>
+            
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+              <div className="space-y-3">
+                <div className="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center"><Award className="w-6 h-6 text-red-500" /></div>
+                <h4 className="text-lg font-bold">Une expertise complète</h4>
+                <p className="text-sm text-slate-400 leading-relaxed">Un seul interlocuteur — de l'infrastructure à la stratégie digitale, nous couvrons l'ensemble de vos besoins IT.</p>
+              </div>
+              <div className="space-y-3">
+                <div className="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center"><Users className="w-6 h-6 text-red-500" /></div>
+                <h4 className="text-lg font-bold">Une équipe locale</h4>
+                <p className="text-sm text-slate-400 leading-relaxed">Basée à Angré Star 14, Abidjan, à votre écoute, réactive, disponible et capable d'intervenir rapidement sur le terrain.</p>
+              </div>
+              <div className="space-y-3">
+                <div className="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center"><Check className="w-6 h-6 text-red-500" /></div>
+                <h4 className="text-lg font-bold">Une approche sur mesure</h4>
+                <p className="text-sm text-slate-400 leading-relaxed">Chaque solution est pensée en fonction de votre activité, de votre taille et de vos contraintes réelles.</p>
+              </div>
+              <div className="space-y-3">
+                <div className="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center"><Shield className="w-6 h-6 text-red-500" /></div>
+                <h4 className="text-lg font-bold">La sécurité au cœur</h4>
+                <p className="text-sm text-slate-400 leading-relaxed">Chaque projet, chaque intervention intègre les meilleures pratiques de cybersécurité du marché.</p>
+              </div>
+              <div className="space-y-3 lg:col-span-2">
+                <div className="w-12 h-12 bg-slate-800 rounded-xl flex items-center justify-center"><RefreshCw className="w-6 h-6 text-red-500" /></div>
+                <h4 className="text-lg font-bold">Un accompagnement dans la durée</h4>
+                <p className="text-sm text-slate-400 leading-relaxed max-w-xl">Nous ne nous contentons pas d'installer une solution, nous vous accompagnons dans son évolution avec des solutions fiables, transparentes et adaptées à la réalité du marché ivoirien.</p>
+              </div>
+            </div>
+
+            <div className="bg-slate-800/50 rounded-2xl p-8 sm:p-10 text-center border border-slate-700">
+              <h3 className="text-2xl font-bold mb-4">Envie d'en savoir plus ou de discuter de votre projet ?</h3>
+              <p className="text-slate-400 mb-8 text-lg">Contactez-nous dès aujourd'hui pour un échange sans engagement.</p>
+              <div className="flex flex-col sm:flex-row justify-center gap-4">
+                <Button variant="primary" className="py-4" onClick={() => setCurrentPath('/contact')}>Demander un rendez-vous</Button>
+                <Button variant="whatsapp" className="py-4" onClick={handleWhatsAppClick}><MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp</Button>
+              </div>
+            </div>
+          </FadeIn>
+        </div>
+      );
+    }
+
+    const serviceMatch = services.find(s => s.href === pathName);
+    if (serviceMatch) {
+      return (
+        <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-5xl mx-auto min-h-[60vh] space-y-12">
+          <Breadcrumbs path={pathName} navigate={setCurrentPath} />
+          
+          <FadeIn>
+            <div className="w-full h-[350px] sm:h-[450px] bg-slate-900 rounded-3xl overflow-hidden relative shadow-2xl group">
+              <img src={serviceMatch.image} alt={serviceMatch.alt} className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-1000" />
+              <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/70 to-transparent"></div>
+              <div className="absolute inset-0 p-6 sm:p-14 flex flex-col justify-end">
+                 <div className="w-14 h-14 sm:w-16 sm:h-16 bg-red-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-red-600/30">
+                   <serviceMatch.icon className="w-7 h-7 sm:w-8 sm:h-8 text-white" />
+                 </div>
+                 <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-4 drop-shadow-md max-w-4xl">
+                   {serviceMatch.pageTitle}
+                 </h1>
+                 <p className="text-base sm:text-xl text-slate-200 max-w-3xl leading-relaxed">
+                   {serviceMatch.longDesc}
+                 </p>
+              </div>
+            </div>
+          </FadeIn>
+
+          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-xl space-y-10 text-slate-700 leading-relaxed">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">Fonctionnalités et Avantages</h2>
+              <p className="mb-6 text-lg">
+                {serviceMatch.contentIntro}
+              </p>
+              <ul className="space-y-4 mt-6">
+                {serviceMatch.features.map((feat, idx) => (
+                  <li key={idx} className="flex items-center text-slate-800 font-medium">
+                     <CheckCircle2 className="w-6 h-6 text-red-600 mr-4 shrink-0" /> 
+                     {feat}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            
+            <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
+              <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
+                 <div className="md:w-2/3 mb-6 md:mb-0 pr-4">
+                    <h3 className="text-2xl font-bold mb-3 flex items-center"><Search className="w-6 h-6 text-red-500 mr-3" /> Profitez d'un Audit Informatique Gratuit</h3>
+                    <p className="text-slate-400">Avant de déployer des solutions pour <strong>{serviceMatch.label}</strong> à Angré Star 14, Abidjan, nous analysons votre parc actuel pour pointer vos failles de sécurité et vous proposer un pack adapté à votre budget.</p>
+                 </div>
+                 <div className="md:w-1/3 flex justify-end w-full">
+                    <Button variant="primary" className="w-full md:w-auto" onClick={() => setCurrentPath('/contact?subject=Demande d\'Audit Informatique Gratuit')}>Demander un audit</Button>
+                 </div>
+              </div>
+            </div>
+
+            <div className="border-t border-slate-100 pt-10 mt-10">
+              <h3 className="text-xl font-bold text-slate-900 mb-6">Découvrez nos autres services complémentaires</h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                {services.filter(s => s.href !== serviceMatch.href).slice(0, 3).map((otherService, idx) => (
+                  <div key={idx} onClick={() => setCurrentPath(otherService.href)} className="p-4 rounded-xl border border-slate-200 hover:border-red-500 hover:shadow-md cursor-pointer transition-all flex items-center space-x-3 group">
+                    <div className="w-10 h-10 rounded-lg bg-red-50 flex items-center justify-center shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors">
+                      <otherService.icon className="w-5 h-5 text-red-600 group-hover:text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-slate-900 text-sm group-hover:text-red-600 transition-colors">{otherService.label}</h4>
+                      <p className="text-xs text-slate-500 line-clamp-1">{otherService.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="border-t border-slate-100 pt-8 text-center bg-red-50 p-8 rounded-3xl border border-red-100 mt-12">
+              <h3 className="text-2xl font-extrabold text-slate-900 mb-4">Discutons de vos besoins spécifiques</h3>
+              <p className="text-slate-600 max-w-2xl mx-auto mb-6">Contactez dès maintenant notre équipe à Angré Star 14, Abidjan pour planifier un rendez-vous concernant votre projet : {serviceMatch.label}.</p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button variant="primary" onClick={() => setCurrentPath(`/contact?subject=${serviceMatch.label}`)}>Demander un devis</Button>
+                <Button variant="whatsapp" onClick={handleWhatsAppClick}><MessageCircle className="w-5 h-5 mr-2" /> WhatsApp Direct</Button>
+              </div>
+            </div>
+
+            {serviceMatch.faq && (
+              <div className="border-t border-slate-100 pt-12 mt-12">
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8 text-center">Questions fréquentes</h3>
+                <div className="space-y-4 max-w-3xl mx-auto">
+                  {serviceMatch.faq.map((item, idx) => (
+                    <details key={idx} className="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                      <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer font-bold text-slate-900 hover:bg-slate-100 transition-colors">
+                        <span className="pr-4">{item.q}</span>
+                        <ChevronRight className="w-5 h-5 text-slate-400 group-open:rotate-90 transition-transform shrink-0" />
+                      </summary>
+                      <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                        {item.a}
+                      </div>
+                    </details>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      );
+    }
+
+    return (
+      <div className="py-24 text-center min-h-[50vh] flex flex-col items-center justify-center px-4">
+        <h1 className="text-3xl sm:text-4xl font-bold mb-6 text-slate-900">Page introuvable</h1>
+        <p className="text-slate-500 mb-8 max-w-md text-sm sm:text-base">L'adresse {currentPath} ne correspond à aucune page active.</p>
+        <Button onClick={() => setCurrentPath('/')}>Retour à l'accueil</Button>
+      </div>
+    );
+  };
+
+  return (
+    <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-red-200 selection:text-red-950 overflow-x-hidden">
+      <style>{`
+        @keyframes marquee {
+          0% { transform: translateX(0%); }
+          100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+          display: flex;
+          width: max-content;
+          animation: marquee 90s linear infinite;
+        }
+        .animate-marquee:hover {
+          animation-play-state: paused;
+        }
+      `}</style>
+      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="flex items-center justify-between h-20">
+            <div className="flex items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
+              <div className="bg-red-600 p-2.5 rounded-xl mr-3 shadow-lg shadow-red-600/30 group-hover:scale-105 transition-transform duration-300">
+                <Server className="w-6 h-6 text-white" />
+              </div>
+              <span className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
+            </div>
+
+            <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
+              {mainNav.map((item) => (
+                <div key={item.href} className="relative group px-3 py-2">
+                  <button 
+                    onClick={() => setCurrentPath(item.href)}
+                    className={`text-sm font-bold transition-colors duration-300 whitespace-nowrap flex items-center ${pathName === item.href || (item.href !== '/' && pathName.startsWith(item.href)) ? 'text-red-600' : 'text-slate-600 hover:text-slate-900'}`}
+                  >
+                    {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-1 text-red-500" />}
+                    {item.label}
+                  </button>
+                  {pathName === item.href && (
+                    <span className="absolute bottom-0 left-3 right-3 h-0.5 bg-red-600 rounded-t-full"></span>
+                  )}
+                </div>
+              ))}
+            </nav>
+
+            <div className="hidden lg:flex items-center space-x-3">
+              <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
+                <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
+              </Button>
+              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-4 py-2.5 text-xs xl:text-sm shadow-red-600/40">Audit Gratuit</Button>
+            </div>
+
+            <button className="lg:hidden p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl transition-colors" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
+        </div>
+
+        {isMobileMenuOpen && (
+          <div className="lg:hidden absolute top-20 left-0 w-full bg-white border-b border-slate-200 shadow-2xl py-6 px-6 flex flex-col space-y-3 max-h-[calc(100vh-80px)] overflow-y-auto">
+            {mainNav.map((item) => (
+              <button 
+                key={item.href}
+                onClick={() => { setCurrentPath(item.href); setIsMobileMenuOpen(false); }}
+                className={`text-left text-base font-bold py-3 px-4 rounded-xl transition-colors flex items-center ${pathName === item.href ? 'bg-red-50 text-red-600' : 'text-slate-700 hover:bg-slate-50'}`}
+              >
+                {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-2 text-red-500" />}
+                {item.label}
+              </button>
+            ))}
+            <div className="pt-4 pb-2 flex flex-col space-y-3 border-t border-slate-100">
+              <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
+                <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
+              </Button>
+              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique Gratuit'); setIsMobileMenuOpen(false); }}>
+                Demander un Audit Gratuit
+              </Button>
+            </div>
+          </div>
+        )}
+      </header>
+
+      <main className="flex-1 flex flex-col relative z-0">
+        {renderContent()}
+      </main>
+
+      <footer className="bg-slate-950 text-slate-300 pt-16 sm:pt-20 pb-10 border-t border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div className="space-y-6">
+              <div className="flex items-center">
+                <div className="bg-red-600 p-2 rounded-xl mr-3 shadow-lg shadow-red-600/20">
+                  <Server className="w-5 h-5 text-white" />
+                </div>
+                <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
+              </div>
+              <p className="text-sm text-slate-400 leading-relaxed font-medium">
+                Le prestataire informatique de référence basé à Angré Star 14, Abidjan pour une gestion IT sécurisée, performante et sans tracas en Côte d'Ivoire.
+              </p>
+              <Button variant="outline" className="w-full text-white border-slate-700 hover:bg-slate-800" onClick={() => { setCurrentPath('/abonnements'); window.scrollTo(0,0); }}>
+                Voir nos Abonnements Mensuels
+              </Button>
+            </div>
+            
+            <div className="lg:col-span-2">
+              <h4 className="text-white font-bold mb-6 uppercase tracking-wider text-sm">Tous nos services</h4>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6 text-sm font-medium">
+                {services.map(s => (
+                  <li key={s.href}>
+                    <button onClick={() => { setCurrentPath(s.href); window.scrollTo(0,0); }} className="hover:text-white transition-all flex items-center text-slate-400 text-left">
+                      <ChevronRight className="w-3 h-3 mr-2 text-red-600 shrink-0" /> {s.label}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="text-white font-bold mb-6 uppercase tracking-wider text-sm">Contactez-nous</h4>
+              <ul className="space-y-4 text-sm text-slate-400 font-medium">
+                <li className="flex items-start"><MapPin className="w-5 h-5 mr-3 text-red-600 shrink-0 mt-0.5" /> Angré Star 14, Abidjan, Côte d'Ivoire</li>
+                <li className="flex items-center"><Phone className="w-5 h-5 mr-3 text-red-600 shrink-0" /> +225 05 01 65 7777</li>
+                <li className="flex items-center"><Mail className="w-5 h-5 mr-3 text-red-600 shrink-0" /> contact@entrepriseinformatique.ci</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div className="border-t border-slate-800/50 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-medium space-y-4 sm:space-y-0 text-center sm:text-left">
+            <p>&copy; {new Date().getFullYear()} Entreprise informatique. Tous droits réservés. Angré Star 14, Abidjan.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
