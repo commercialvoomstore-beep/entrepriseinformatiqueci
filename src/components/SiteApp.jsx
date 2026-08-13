@@ -663,9 +663,9 @@ const HeroSlider = ({ navigate }) => {
     {
       img: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80",
       tag: "Partenaire IT des PME & Grands Comptes",
-      title: "Services Informatiques",
-      highlight: "pour Entreprises à Abidjan",
-      desc: "Basée à Angré Star 14, Abidjan, Entreprise informatique assure l'infogérance, la cybersécurité, le cloud, les réseaux et le développement sur-mesure pour votre croissance en Côte d'Ivoire."
+      title: "Votre Partenaire Informatique",
+      highlight: "d'Excellence en Côte d'Ivoire",
+      desc: "Maintenance, cybersécurité, réseaux, infogérance et vente de matériel haut de gamme pour garantir la continuité et la performance de votre entreprise à Abidjan."
     }
   ];
 
@@ -1633,7 +1633,7 @@ export default function App() {
               <img
                 src={logoAsset.url}
                 alt="Entreprise informatique"
-                className="h-10 sm:h-12 w-auto mr-3 rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300"
+                className="h-10 sm:h-12 w-auto mr-3 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
                 width="120"
                 height="80"
               />
@@ -1706,7 +1706,7 @@ export default function App() {
                 <img
                   src={logoAsset.url}
                   alt="Entreprise informatique"
-                  className="h-10 w-auto mr-3 rounded-lg shadow-sm"
+                  className="h-10 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
                   width="100"
                   height="66"
                 />
