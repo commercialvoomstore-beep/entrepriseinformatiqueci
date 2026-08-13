@@ -1671,7 +1671,7 @@ export default function App() {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="lg:hidden absolute top-20 left-0 w-full bg-white border-b border-slate-200 shadow-2xl py-6 px-6 flex flex-col space-y-3 max-h-[calc(100vh-80px)] overflow-y-auto">
+          <div className="lg:hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 max-h-[calc(100dvh-4rem)] overflow-y-auto">
             {mainNav.map((item) => (
               <button 
                 key={item.href}
