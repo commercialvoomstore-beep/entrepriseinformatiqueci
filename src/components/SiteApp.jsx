@@ -1243,6 +1243,8 @@ export default function App() {
     if (pathName === "/contact") {
       const ContactForm = () => {
         const [isSubmitted, setIsSubmitted] = useState(false);
+        const [isSending, setIsSending] = useState(false);
+        const [errorMsg, setErrorMsg] = useState('');
         const defaultSubject = searchParams.get('subject') || "Demande d'information générale";
         const [formData, setFormData] = useState({
           firstName: '',
@@ -1257,20 +1259,37 @@ export default function App() {
           setFormData(prev => ({ ...prev, [field]: value }));
         };
 
-        const handleSubmit = (e) => {
+        const handleSubmit = async (e) => {
           e.preventDefault();
+          setErrorMsg('');
+          setIsSending(true);
           const { firstName, lastName, company, email, subject, message } = formData;
-          const body = [
-            `Nom : ${firstName} ${lastName}`,
-            `Entreprise : ${company}`,
-            `Email : ${email}`,
-            '',
-            'Message :',
-            message
-          ].join('\n');
-          const mailtoUrl = `mailto:contact@entrepriseinformatique.ci?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-          window.open(mailtoUrl, '_blank');
-          setIsSubmitted(true);
+          try {
+            const res = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+              body: JSON.stringify({
+                access_key: '701d8efc-3182-4867-8914-267f61e8f569',
+                subject: `[Site web] ${subject}`,
+                from_name: 'Site Entreprise informatique',
+                name: `${firstName} ${lastName}`,
+                email,
+                entreprise: company,
+                besoin: subject,
+                message
+              })
+            });
+            const data = await res.json();
+            if (data.success) {
+              setIsSubmitted(true);
+            } else {
+              setErrorMsg(data.message || "L'envoi a échoué. Merci de réessayer.");
+            }
+          } catch (err) {
+            setErrorMsg("Impossible d'envoyer le message. Vérifiez votre connexion et réessayez.");
+          } finally {
+            setIsSending(false);
+          }
         };
 
         if (isSubmitted) {
@@ -1279,14 +1298,15 @@ export default function App() {
               <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6">
                 <CheckCircle2 className="w-10 h-10 text-green-600" />
               </div>
-              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Votre message est prêt !</h3>
+              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Message envoyé avec succès !</h3>
               <p className="text-slate-600 mb-8 text-base sm:text-lg">
-                Votre client email s'est ouvert avec votre demande. Il vous suffit de l'envoyer. Vous pouvez aussi écrire directement à <a href="mailto:contact@entrepriseinformatique.ci" className="text-red-600 font-bold hover:underline">contact@entrepriseinformatique.ci</a>.
+                Merci {formData.firstName}, votre demande a bien été transmise à notre équipe. Nous vous répondrons dans les plus brefs délais à l'adresse <span className="font-semibold text-slate-900">{formData.email}</span>.
               </p>
               <Button onClick={() => setCurrentPath('/')} variant="outline">Retour à l'accueil</Button>
             </div>
           );
         }
+
 
         return (
           <form className="space-y-6" onSubmit={handleSubmit}>
