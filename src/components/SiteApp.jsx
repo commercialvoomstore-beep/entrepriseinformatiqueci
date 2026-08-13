@@ -763,7 +763,7 @@ const PricingSection = ({ navigate }) => {
           <FadeIn delay={300} className="bg-slate-800 border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col h-full">
             <h3 className="text-xl sm:text-2xl font-bold mb-2">Pack Premium</h3>
             <p className="text-slate-400 text-sm mb-4 flex-1">DSI externalisée pour structures complexes et grands comptes.</p>
-            <div className="text-3xl sm:text-4xl font-extrabold mb-6 min-h-[3rem] flex items-end">Sur-mesure</div>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 min-h-[3rem] md:min-h-[5rem] flex items-end">Sur-mesure</div>
             <ul className="space-y-4 mb-8 text-slate-300">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Tout le Pack Sérénité inclus</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-red-500 mr-3 shrink-0 mt-0.5" /> Plan de Continuité d'Activité (PCA/PRA)</li>
