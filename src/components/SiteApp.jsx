@@ -1704,7 +1704,7 @@ export default function App() {
             <div className="space-y-6">
               <div className="flex items-center">
                 <img
-                  src={logoAsset.url}
+                  src={logoAsset}
                   alt="Entreprise informatique"
                   className="h-10 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
                   width="100"
