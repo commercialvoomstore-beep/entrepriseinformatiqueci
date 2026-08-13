@@ -750,7 +750,7 @@ const PricingSection = ({ navigate }) => {
             </div>
             <h3 className="text-xl sm:text-2xl font-bold mb-2 text-white">Pack Sérénité</h3>
             <p className="text-red-100 text-sm mb-4 flex-1">Pour les PME cherchant une couverture complète et sécurisée.</p>
-            <div className="text-3xl sm:text-4xl font-extrabold mb-6 text-white min-h-[3rem] flex items-end">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
+            <div className="text-3xl sm:text-4xl font-extrabold mb-6 text-white min-h-[3rem] md:min-h-[5rem] flex items-end">Sur devis<span className="text-lg text-red-200 font-medium">/mois</span></div>
             <ul className="space-y-4 mb-8 text-white font-medium">
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Support illimité (Distance & Sur site)</li>
               <li className="flex items-start"><CheckCircle2 className="w-5 h-5 text-white mr-3 shrink-0 mt-0.5" /> Sauvegardes Cloud externalisées</li>
