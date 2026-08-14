@@ -1285,7 +1285,57 @@ export default function App() {
       );
     }
 
+    if (pathName === "/blog/guide-starlink-cote-divoire") {
+      const starlink = services.find(s => s.href === "/services/vente-installation-starlink-abidjan");
+      return (
+        <div className="bg-white">
+          <Breadcrumbs path="/blog/guide-starlink-cote-divoire" navigate={setCurrentPath} />
+          <article className="py-12 sm:py-16 px-4 sm:px-6 max-w-4xl mx-auto space-y-10">
+            <header className="space-y-4">
+              <span className="text-red-600 font-bold uppercase tracking-wider text-sm">Guide & FAQ</span>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                Tout Savoir sur Starlink en Côte d'Ivoire : Le Guide Complet (Prix, Installation, FAQ)
+              </h1>
+              <img src="https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg" alt="guide starlink cote d'ivoire" className="w-full h-64 sm:h-96 object-cover rounded-3xl shadow-xl" />
+            </header>
+
+            <section className="space-y-4">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Introduction</h2>
+              <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+                Le déploiement officiel de Starlink en Côte d'Ivoire révolutionne l'accès à internet. Que vous soyez en plein cœur d'Abidjan ou dans une zone reculée à l'intérieur du pays, le réseau satellite offre des débits impressionnants souvent supérieurs à l'ADSL et à la 4G locale. Découvrez notre guide pour faire le bon choix.
+              </p>
+            </section>
+
+            <section className="space-y-4">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Comparatif : Starlink Standard V4 vs Starlink Mini</h2>
+              <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+                Le Standard V4 est conçu pour un usage fixe. Son routeur Wi-Fi 6 séparé offre une excellente portée dans les bâtiments. À l'inverse, le Starlink Mini intègre directement le routeur dans le panneau de l'antenne. Plus compact, il consomme moins d'énergie et peut même être alimenté par une batterie externe (Powerbank), ce qui en fait le compagnon idéal des professionnels nomades.
+              </p>
+            </section>
+
+            <section className="space-y-6">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Foire Aux Questions (FAQ) – Vos questions les plus fréquentes</h2>
+              <div className="space-y-4">
+                {starlink?.faq.map((item, idx) => (
+                  <div key={idx} className="bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6">
+                    <h3 className="font-bold text-slate-900 mb-2">{item.q}</h3>
+                    <p className="text-slate-600 leading-relaxed">{item.a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <div className="flex flex-col sm:flex-row gap-3 pt-4">
+              <Button variant="whatsapp" onClick={handleWhatsAppClick}>Demander un devis gratuit sur WhatsApp</Button>
+              <Button variant="outline" onClick={() => setCurrentPath('/services/vente-installation-starlink-abidjan')}>Voir notre offre Starlink</Button>
+            </div>
+          </article>
+        </div>
+      );
+    }
+
     if (pathName === "/abonnements") {
+
        return (
          <div className="min-h-screen bg-slate-50">
            <Breadcrumbs path="/abonnements" navigate={setCurrentPath} />
