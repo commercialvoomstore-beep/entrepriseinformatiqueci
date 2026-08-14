@@ -893,7 +893,30 @@ export default function App() {
     }
     metaDescriptionTag.setAttribute('content', metaDesc);
 
+    const canonicalUrl = `https://entrepriseinformatiqueci.lovable.app${pathName}`;
+    let canonicalTag = document.querySelector('link[rel="canonical"]');
+    if (!canonicalTag) {
+      canonicalTag = document.createElement('link');
+      canonicalTag.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalTag);
+    }
+    canonicalTag.setAttribute('href', canonicalUrl);
+
+    const setOg = (property, content) => {
+      let tag = document.querySelector(`meta[property="${property}"]`);
+      if (!tag) {
+        tag = document.createElement('meta');
+        tag.setAttribute('property', property);
+        document.head.appendChild(tag);
+      }
+      tag.setAttribute('content', content);
+    };
+    setOg('og:title', title);
+    setOg('og:description', metaDesc);
+    setOg('og:url', canonicalUrl);
+
   }, [currentPath]);
+
 
   const handleWhatsAppClick = () => {
     window.open("https://wa.me/2250501657777?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
