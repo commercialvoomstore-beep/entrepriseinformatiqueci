@@ -1900,34 +1900,31 @@ export default function App() {
           </div>
         </div>
 
-        {isMobileMenuOpen && (
-          <>
-          <div className="lg:hidden fixed top-24 sm:top-28 inset-x-0 bottom-0 bg-white border-t border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 overflow-y-auto">
-
-
-            {mainNav.map((item) => (
-              <button 
-                key={item.href}
-                onClick={() => { setCurrentPath(item.href); setIsMobileMenuOpen(false); }}
-                className={`text-left text-base font-bold py-3 px-4 rounded-xl transition-colors flex items-center ${pathName === item.href ? 'bg-red-50 text-red-600' : 'text-slate-700 hover:bg-slate-50'}`}
-              >
-                {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-2 text-red-500" />}
-                {item.label}
-              </button>
-            ))}
-            <div className="pt-4 pb-2 flex flex-col space-y-3 border-t border-slate-100">
-              <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
-                <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
-              </Button>
-              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique'); setIsMobileMenuOpen(false); }}>
-                Demander un Audit
-              </Button>
-            </div>
-          </div>
-          </>
-        )}
-
       </header>
+
+      {isMobileMenuOpen && (
+        <div className="lg:hidden fixed top-24 sm:top-28 inset-x-0 bottom-0 z-40 bg-white border-t border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 overflow-y-auto">
+          {mainNav.map((item) => (
+            <button
+              key={item.href}
+              onClick={() => { setCurrentPath(item.href); setIsMobileMenuOpen(false); }}
+              className={`text-left text-base font-bold py-3 px-4 rounded-xl transition-colors flex items-center ${pathName === item.href ? 'bg-red-50 text-red-600' : 'text-slate-700 hover:bg-slate-50'}`}
+            >
+              {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-2 text-red-500" />}
+              {item.label}
+            </button>
+          ))}
+          <div className="pt-4 pb-2 flex flex-col space-y-3 border-t border-slate-100">
+            <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
+              <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
+            </Button>
+            <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique'); setIsMobileMenuOpen(false); }}>
+              Demander un Audit
+            </Button>
+          </div>
+        </div>
+      )}
+
 
       <main className="flex-1 flex flex-col relative z-0 pt-24 sm:pt-28 lg:pt-0">
         {renderContent()}
