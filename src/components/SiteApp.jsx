@@ -100,7 +100,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=800&q=80", 
     alt: "maintenance informatique abidjan",
     seoTitle: "Maintenance Informatique à Abidjan | Entreprise informatique",
-    seoDesc: "Maintenance préventive et curative de votre parc informatique à Abidjan : dépoussiérage, patch management, matériel de prêt. Audit gratuit.",
+    seoDesc: "Maintenance préventive et curative de votre parc informatique à Abidjan : dépoussiérage, patch management, matériel de prêt. Demander un audit.",
     longDesc: "Dans un environnement professionnel exigeant, la défaillance d'un serveur ou la panne d'un ordinateur peut paralyser l'ensemble de votre activité en quelques minutes. Spécialiste de la maintenance informatique basé à Angré Star 14, Abidjan, Entreprise informatique assure la pérennité et la disponibilité de vos équipements.",
     contentIntro: "Nos techniciens mobiles interviennent directement dans vos locaux à Abidjan et partout en Côte d'Ivoire pour entretenir votre parc matériel et résoudre vos urgences techniques, avant qu'une simple usure ne se transforme en panne critique.",
     features: [
@@ -141,7 +141,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80", 
     alt: "installation reseau entreprise cote d'ivoire",
     seoTitle: "Réseaux & Infrastructure Informatique à Abidjan | Entreprise informatique",
-    seoDesc: "Câblage structuré, Wi-Fi professionnel, VPN et sécurité réseau pour entreprises à Abidjan. Architecture agile et évolutive. Audit gratuit.",
+    seoDesc: "Câblage structuré, Wi-Fi professionnel, VPN et sécurité réseau pour entreprises à Abidjan. Architecture agile et évolutive. Demander un audit.",
     longDesc: "La solidité et la rapidité de vos connexions sont les fondations mêmes de la transformation digitale de votre entreprise. Spécialiste des réseaux et infrastructures informatiques basé à Angré Star 14, Abidjan, Entreprise informatique conçoit, déploie et administre des architectures technologiques agiles, évolutives et sécurisées.",
     contentIntro: "Nous concevons, câblons et sécurisons vos installations réseau (fibre optique, RJ45) depuis la baie de brassage jusqu'aux postes de travail, en garantissant des performances optimales et une infrastructure prête à évoluer avec vos besoins.",
     features: [
@@ -182,7 +182,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80", 
     alt: "cybersecurite pme abidjan",
     seoTitle: "Cybersécurité à Abidjan | Protection Ransomware | Entreprise informatique",
-    seoDesc: "Pare-feu NGFW, EDR/XDR, pentest et mise en conformité ARTCI pour protéger votre entreprise contre les ransomwares à Abidjan. Audit gratuit.",
+    seoDesc: "Pare-feu NGFW, EDR/XDR, pentest et mise en conformité ARTCI pour protéger votre entreprise contre les ransomwares à Abidjan. Demander un audit.",
     longDesc: "À l'ère de la numérisation accélérée en Côte d'Ivoire, les cybermenaces sont une réalité quotidienne. Spécialiste de la cybersécurité basé à Angré Star 14, Abidjan, Entreprise informatique déploie des stratégies de défense proactives pour protéger les PME contre le piratage informatique, les ransomwares et le vol d'informations.",
     contentIntro: "Nous combinons pare-feu de nouvelle génération, antivirus EDR et mise en conformité avec les exigences de l'ARTCI pour sécuriser l'ensemble de votre écosystème informatique face aux menaces les plus avancées, y compris les attaques par ransomware.",
     features: [
@@ -223,7 +223,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80", 
     alt: "migration cloud entreprise abidjan",
     seoTitle: "Cloud & Microsoft 365 à Abidjan | Migration | Entreprise informatique",
-    seoDesc: "Migration Exchange Online, Teams, SharePoint, MFA et hébergement Azure pour entreprises à Abidjan. Cloud sécurisé et audit gratuit.",
+    seoDesc: "Migration Exchange Online, Teams, SharePoint, MFA et hébergement Azure pour entreprises à Abidjan. Cloud sécurisé et demander un audit.",
     longDesc: "À l'ère du travail hybride et de la mobilité, la flexibilité et l'accessibilité de vos outils de travail sont des facteurs clés de succès. Spécialiste de la migration Cloud et Microsoft 365 basé à Angré Star 14, Abidjan, Entreprise informatique simplifie et sécurise votre transition numérique.",
     contentIntro: "Boostez la productivité et la mobilité de vos équipes. Nous gérons de bout en bout la migration de votre messagerie vers Exchange Online, la configuration de Teams et de SharePoint, ainsi que la sécurisation des accès de vos collaborateurs, où qu'ils travaillent.",
     features: [
@@ -428,7 +428,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1600267175161-cfaa711b4a81?auto=format&fit=crop&w=800&q=80",
     alt: "sauvegarde plan de reprise activite abidjan",
     seoTitle: "Sauvegarde de Données & PCA/PRA à Abidjan | Entreprise informatique",
-    seoDesc: "Sauvegardes externalisées immuables, Plan de Reprise (PRA) et Continuité d'Activité (PCA) pour entreprises à Abidjan. Audit gratuit.",
+    seoDesc: "Sauvegardes externalisées immuables, Plan de Reprise (PRA) et Continuité d'Activité (PCA) pour entreprises à Abidjan. Demander un audit.",
     longDesc: "Anticipez les sinistres physiques et les cyberattaques (ransomwares) en mettant en place une stratégie de sauvegarde de données à Abidjan robuste. Entreprise informatique conçoit des Plans de Reprise d'Activité (PRA) et de Continuité d'Activité (PCA) fiables.",
     contentIntro: "Un incendie, un vol, une panne matérielle ou un ransomware peuvent détruire en quelques minutes des années de travail. Nous implémentons des solutions de sauvegarde externalisées, immuables et résilientes pour garantir la survie de votre patrimoine informationnel.",
     features: [
@@ -469,7 +469,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80",
     alt: "materiel informatique installation abidjan",
     seoTitle: "Matériel Informatique : Vente & Installation à Abidjan | Entreprise informatique",
-    seoDesc: "Fourniture, installation et renouvellement de postes, serveurs et onduleurs pour entreprises à Abidjan. Leasing possible. Audit gratuit.",
+    seoDesc: "Fourniture, installation et renouvellement de postes, serveurs et onduleurs pour entreprises à Abidjan. Leasing possible. Demander un audit.",
     longDesc: "De l'achat à l'installation, nous gérons le cycle de vie complet de votre matériel informatique à Abidjan. Entreprise informatique conseille les entreprises dans le choix d'équipements performants, adaptés à leurs besoins réels et à leur croissance future.",
     contentIntro: "Un parc informatique obsolète ralentit la productivité de vos équipes, multiplie les pannes et complique la sécurité. Nous fournissons, configurons et installons tout type d'équipements informatiques issus des meilleurs constructeurs.",
     features: [
@@ -510,7 +510,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     alt: "integration crm erp abidjan",
     seoTitle: "Intégration ERP & CRM (Odoo, Dynamics) à Abidjan | Entreprise informatique",
-    seoDesc: "Audit, paramétrage et déploiement d'ERP/CRM (Odoo, Microsoft Dynamics) pour entreprises à Abidjan. Formation incluse. Audit gratuit.",
+    seoDesc: "Audit, paramétrage et déploiement d'ERP/CRM (Odoo, Microsoft Dynamics) pour entreprises à Abidjan. Formation incluse. Demander un audit.",
     longDesc: "Structurez et professionnalisez l'organisation de votre entreprise avec des logiciels de gestion complètement intégrés. Spécialiste de l'intégration ERP et CRM basé à Angré Star 14, Abidjan, Entreprise informatique vous accompagne stratégiquement dans le choix, le paramétrage et le déploiement de votre solution.",
     contentIntro: "Centralisez vos informations et optimisez vos processus internes. Nous vous accompagnons de A à Z dans l'intégration de solutions logicielles adaptées à la réalité et aux spécificités de votre secteur d'activité — pas une solution générique plaquée sur vos processus.",
     features: [
