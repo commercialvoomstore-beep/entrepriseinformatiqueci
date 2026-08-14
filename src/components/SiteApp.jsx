@@ -1838,7 +1838,7 @@ export default function App() {
           animation-play-state: paused;
         }
       `}</style>
-      <div className="bg-slate-900 text-white text-xs sm:text-sm py-2 px-4 sm:px-6">
+      <div className="fixed top-0 left-0 right-0 z-[60] lg:static bg-slate-900 text-white text-xs sm:text-sm py-2 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <a 
             href="tel:+2250501657777" 
@@ -1849,7 +1849,7 @@ export default function App() {
           </a>
         </div>
       </div>
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+      <header className="fixed top-8 left-0 right-0 z-50 lg:sticky lg:top-0 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
             <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
@@ -1924,7 +1924,7 @@ export default function App() {
         )}
       </header>
 
-      <main className="flex-1 flex flex-col relative z-0">
+      <main className="flex-1 flex flex-col relative z-0 pt-24 sm:pt-28 lg:pt-0">
         {renderContent()}
       </main>
 
@@ -1987,6 +1987,15 @@ export default function App() {
         <MessageCircle className="w-5 h-5 shrink-0" />
         <span className="text-sm font-bold">Contactez-nous</span>
       </button>
+
+      <a
+        href="tel:+2250501657777"
+        className="fixed left-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-full shadow-lg shadow-red-600/30 transition-all active:scale-95"
+        aria-label="Appeler +225 05 01 65 7777"
+      >
+        <Phone className="w-5 h-5 shrink-0" />
+        <span className="text-sm font-bold">+225 05 01 65 7777</span>
+      </a>
     </div>
   );
 }
