@@ -585,7 +585,7 @@ export const services = [
   },
   {
     label: "Starlink V4 & Mini",
-    pageTitle: "Votre Connexion Internet par Satellite à Abidjan et Partout en Côte d'Ivoire",
+    pageTitle: "Votre Connexion Internet par Starlink à Abidjan et Partout en Côte d'Ivoire",
     href: "/services/vente-installation-starlink-abidjan",
     icon: Zap,
     desc: "Vente, livraison et installation de kits Starlink Standard V4 et Mini.",
@@ -797,7 +797,7 @@ const HeroSlider = ({ navigate }) => {
             </p>
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 lg:gap-6">
               <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
-                <Search className="w-5 h-5 mr-2" /> Demander un Audit Gratuit
+                <Search className="w-5 h-5 mr-2" /> Demander un Audit
               </Button>
               <Button variant="whatsapp" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={handleWhatsApp}>
                 <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> WhatsApp Direct
@@ -959,7 +959,7 @@ export default function App() {
     const serviceMatch = services.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
     let title = "Services Informatiques pour Entreprises à Abidjan | Entreprise informatique";
-    let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Audit gratuit.";
+    let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Demander un audit.";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || `${serviceMatch.pageTitle} | Entreprise informatique`;
@@ -975,7 +975,7 @@ export default function App() {
       metaDesc = "Basée à Angré Star 14, Abidjan, entreprise informatique accompagne les entreprises de Côte d'Ivoire dans la gestion, la sécurisation et la performance de leur SI.";
     } else if (pathName === "/contact") {
       title = "Contactez notre équipe d'experts IT à Abidjan | Entreprise informatique";
-      metaDesc = "Contactez notre agence située à Angré Star 14, Abidjan pour vos projets informatiques et demandes d'audit gratuit.";
+      metaDesc = "Contactez notre agence située à Angré Star 14, Abidjan pour vos projets informatiques et demandes d'audit.";
     } else if (pathName === "/abonnements") {
       title = "Nos Packs d'Infogérance et Audit Gratuit | Entreprise informatique";
       metaDesc = "Découvrez nos abonnements d'infogérance et de maintenance informatique sur mesure pour PME à Abidjan.";
@@ -1509,7 +1509,7 @@ export default function App() {
           <div className="grid lg:grid-cols-5 gap-12 lg:gap-16">
             <FadeIn className="lg:col-span-2">
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-6 text-slate-900">Parlons de votre projet IT</h1>
-              <p className="text-base sm:text-lg text-slate-600 mb-12 leading-relaxed">Notre équipe d'experts est à votre disposition pour analyser vos besoins ou réaliser un audit gratuit de votre infrastructure.</p>
+              <p className="text-base sm:text-lg text-slate-600 mb-12 leading-relaxed">Notre équipe d'experts est à votre disposition pour analyser vos besoins ou réaliser un audit de votre infrastructure.</p>
               
               <div className="space-y-8 mb-12">
                 <div className="flex items-start">
@@ -1891,7 +1891,7 @@ export default function App() {
               <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
                 <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
               </Button>
-              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-4 py-2.5 text-xs xl:text-sm shadow-red-600/40">Audit Gratuit</Button>
+              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-4 py-2.5 text-xs xl:text-sm shadow-red-600/40">Demander un audit</Button>
             </div>
 
             <button className="lg:hidden p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl transition-colors" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
@@ -1916,8 +1916,8 @@ export default function App() {
               <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
                 <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
               </Button>
-              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique Gratuit'); setIsMobileMenuOpen(false); }}>
-                Demander un Audit Gratuit
+              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\\'Audit Informatique'); setIsMobileMenuOpen(false); }}>
+                Demander un Audit
               </Button>
             </div>
           </div>
