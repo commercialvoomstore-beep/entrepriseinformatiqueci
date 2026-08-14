@@ -1839,7 +1839,7 @@ export default function App() {
           animation-play-state: paused;
         }
       `}</style>
-      <div className="fixed top-0 left-0 right-0 z-[60] lg:static bg-slate-900 text-white text-[15px] sm:text-sm py-2 px-4 sm:px-6">
+      <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-2 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <a 
             href="tel:+2250501657777" 
