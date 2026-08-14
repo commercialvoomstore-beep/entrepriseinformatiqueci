@@ -1902,12 +1902,8 @@ export default function App() {
 
         {isMobileMenuOpen && (
           <>
-            <div
-              className="lg:hidden fixed inset-0 top-0 -z-10 bg-slate-900/60 backdrop-blur-sm"
-              onClick={() => setIsMobileMenuOpen(false)}
-              aria-hidden="true"
-            />
-          <div className="lg:hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 max-h-[calc(100dvh-6rem)] overflow-y-auto">
+          <div className="lg:hidden fixed top-24 sm:top-28 inset-x-0 bottom-0 bg-white border-t border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 overflow-y-auto">
+
 
             {mainNav.map((item) => (
               <button 
