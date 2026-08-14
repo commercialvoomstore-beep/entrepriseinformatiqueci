@@ -4,7 +4,7 @@ import {
   Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
-  Activity, Search, Award, Users, Check, Target
+  Activity, Search, Award, Users, Check, Target, Satellite
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 
