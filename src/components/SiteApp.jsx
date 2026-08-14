@@ -1675,6 +1675,23 @@ export default function App() {
                 ))}
               </ul>
             </div>
+
+            {serviceMatch.sections && serviceMatch.sections.map((sec, i) => (
+              <div key={i}>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">{sec.h2}</h2>
+                {sec.text && <p className="text-lg mb-4">{sec.text}</p>}
+                {sec.bullets && (
+                  <ul className="space-y-4 mt-4">
+                    {sec.bullets.map((b, j) => (
+                      <li key={j} className="flex items-start text-slate-700">
+                        <CheckCircle2 className="w-6 h-6 text-red-600 mr-4 shrink-0 mt-0.5" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
             
             <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
               <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
