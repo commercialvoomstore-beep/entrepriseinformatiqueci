@@ -38,7 +38,7 @@ export const services = [
       },
       {
         q: "Combien coûte l'infogérance pour une PME à Abidjan ?",
-        a: "Le tarif dépend du nombre de postes et serveurs à superviser, du périmètre couvert (supervision, sécurité, sauvegarde, support) et du niveau de SLA souhaité. Entreprise informatique propose un audit gratuit permettant d'établir un devis personnalisé selon votre situation réelle."
+        a: "Le tarif dépend du nombre de postes et serveurs à superviser, du périmètre couvert (supervision, sécurité, sauvegarde, support) et du niveau de SLA souhaité. Entreprise informatique propose de demander un audit permettant d'établir un devis personnalisé selon votre situation réelle."
       },
       {
         q: "Quel est le délai d'intervention en cas d'incident ?",
@@ -100,7 +100,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=800&q=80", 
     alt: "maintenance informatique abidjan",
     seoTitle: "Maintenance Informatique à Abidjan | Entreprise informatique",
-    seoDesc: "Maintenance préventive et curative de votre parc informatique à Abidjan : dépoussiérage, patch management, matériel de prêt. Audit gratuit.",
+    seoDesc: "Maintenance préventive et curative de votre parc informatique à Abidjan : dépoussiérage, patch management, matériel de prêt. Demander un audit.",
     longDesc: "Dans un environnement professionnel exigeant, la défaillance d'un serveur ou la panne d'un ordinateur peut paralyser l'ensemble de votre activité en quelques minutes. Spécialiste de la maintenance informatique basé à Angré Star 14, Abidjan, Entreprise informatique assure la pérennité et la disponibilité de vos équipements.",
     contentIntro: "Nos techniciens mobiles interviennent directement dans vos locaux à Abidjan et partout en Côte d'Ivoire pour entretenir votre parc matériel et résoudre vos urgences techniques, avant qu'une simple usure ne se transforme en panne critique.",
     features: [
@@ -141,7 +141,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80", 
     alt: "installation reseau entreprise cote d'ivoire",
     seoTitle: "Réseaux & Infrastructure Informatique à Abidjan | Entreprise informatique",
-    seoDesc: "Câblage structuré, Wi-Fi professionnel, VPN et sécurité réseau pour entreprises à Abidjan. Architecture agile et évolutive. Audit gratuit.",
+    seoDesc: "Câblage structuré, Wi-Fi professionnel, VPN et sécurité réseau pour entreprises à Abidjan. Architecture agile et évolutive. Demander un audit.",
     longDesc: "La solidité et la rapidité de vos connexions sont les fondations mêmes de la transformation digitale de votre entreprise. Spécialiste des réseaux et infrastructures informatiques basé à Angré Star 14, Abidjan, Entreprise informatique conçoit, déploie et administre des architectures technologiques agiles, évolutives et sécurisées.",
     contentIntro: "Nous concevons, câblons et sécurisons vos installations réseau (fibre optique, RJ45) depuis la baie de brassage jusqu'aux postes de travail, en garantissant des performances optimales et une infrastructure prête à évoluer avec vos besoins.",
     features: [
@@ -182,7 +182,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80", 
     alt: "cybersecurite pme abidjan",
     seoTitle: "Cybersécurité à Abidjan | Protection Ransomware | Entreprise informatique",
-    seoDesc: "Pare-feu NGFW, EDR/XDR, pentest et mise en conformité ARTCI pour protéger votre entreprise contre les ransomwares à Abidjan. Audit gratuit.",
+    seoDesc: "Pare-feu NGFW, EDR/XDR, pentest et mise en conformité ARTCI pour protéger votre entreprise contre les ransomwares à Abidjan. Demander un audit.",
     longDesc: "À l'ère de la numérisation accélérée en Côte d'Ivoire, les cybermenaces sont une réalité quotidienne. Spécialiste de la cybersécurité basé à Angré Star 14, Abidjan, Entreprise informatique déploie des stratégies de défense proactives pour protéger les PME contre le piratage informatique, les ransomwares et le vol d'informations.",
     contentIntro: "Nous combinons pare-feu de nouvelle génération, antivirus EDR et mise en conformité avec les exigences de l'ARTCI pour sécuriser l'ensemble de votre écosystème informatique face aux menaces les plus avancées, y compris les attaques par ransomware.",
     features: [
@@ -223,7 +223,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80", 
     alt: "migration cloud entreprise abidjan",
     seoTitle: "Cloud & Microsoft 365 à Abidjan | Migration | Entreprise informatique",
-    seoDesc: "Migration Exchange Online, Teams, SharePoint, MFA et hébergement Azure pour entreprises à Abidjan. Cloud sécurisé et audit gratuit.",
+    seoDesc: "Migration Exchange Online, Teams, SharePoint, MFA et hébergement Azure pour entreprises à Abidjan. Cloud sécurisé et demander un audit.",
     longDesc: "À l'ère du travail hybride et de la mobilité, la flexibilité et l'accessibilité de vos outils de travail sont des facteurs clés de succès. Spécialiste de la migration Cloud et Microsoft 365 basé à Angré Star 14, Abidjan, Entreprise informatique simplifie et sécurise votre transition numérique.",
     contentIntro: "Boostez la productivité et la mobilité de vos équipes. Nous gérons de bout en bout la migration de votre messagerie vers Exchange Online, la configuration de Teams et de SharePoint, ainsi que la sécurisation des accès de vos collaborateurs, où qu'ils travaillent.",
     features: [
@@ -428,7 +428,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1600267175161-cfaa711b4a81?auto=format&fit=crop&w=800&q=80",
     alt: "sauvegarde plan de reprise activite abidjan",
     seoTitle: "Sauvegarde de Données & PCA/PRA à Abidjan | Entreprise informatique",
-    seoDesc: "Sauvegardes externalisées immuables, Plan de Reprise (PRA) et Continuité d'Activité (PCA) pour entreprises à Abidjan. Audit gratuit.",
+    seoDesc: "Sauvegardes externalisées immuables, Plan de Reprise (PRA) et Continuité d'Activité (PCA) pour entreprises à Abidjan. Demander un audit.",
     longDesc: "Anticipez les sinistres physiques et les cyberattaques (ransomwares) en mettant en place une stratégie de sauvegarde de données à Abidjan robuste. Entreprise informatique conçoit des Plans de Reprise d'Activité (PRA) et de Continuité d'Activité (PCA) fiables.",
     contentIntro: "Un incendie, un vol, une panne matérielle ou un ransomware peuvent détruire en quelques minutes des années de travail. Nous implémentons des solutions de sauvegarde externalisées, immuables et résilientes pour garantir la survie de votre patrimoine informationnel.",
     features: [
@@ -469,7 +469,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80",
     alt: "materiel informatique installation abidjan",
     seoTitle: "Matériel Informatique : Vente & Installation à Abidjan | Entreprise informatique",
-    seoDesc: "Fourniture, installation et renouvellement de postes, serveurs et onduleurs pour entreprises à Abidjan. Leasing possible. Audit gratuit.",
+    seoDesc: "Fourniture, installation et renouvellement de postes, serveurs et onduleurs pour entreprises à Abidjan. Leasing possible. Demander un audit.",
     longDesc: "De l'achat à l'installation, nous gérons le cycle de vie complet de votre matériel informatique à Abidjan. Entreprise informatique conseille les entreprises dans le choix d'équipements performants, adaptés à leurs besoins réels et à leur croissance future.",
     contentIntro: "Un parc informatique obsolète ralentit la productivité de vos équipes, multiplie les pannes et complique la sécurité. Nous fournissons, configurons et installons tout type d'équipements informatiques issus des meilleurs constructeurs.",
     features: [
@@ -510,7 +510,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     alt: "integration crm erp abidjan",
     seoTitle: "Intégration ERP & CRM (Odoo, Dynamics) à Abidjan | Entreprise informatique",
-    seoDesc: "Audit, paramétrage et déploiement d'ERP/CRM (Odoo, Microsoft Dynamics) pour entreprises à Abidjan. Formation incluse. Audit gratuit.",
+    seoDesc: "Audit, paramétrage et déploiement d'ERP/CRM (Odoo, Microsoft Dynamics) pour entreprises à Abidjan. Formation incluse. Demander un audit.",
     longDesc: "Structurez et professionnalisez l'organisation de votre entreprise avec des logiciels de gestion complètement intégrés. Spécialiste de l'intégration ERP et CRM basé à Angré Star 14, Abidjan, Entreprise informatique vous accompagne stratégiquement dans le choix, le paramétrage et le déploiement de votre solution.",
     contentIntro: "Centralisez vos informations et optimisez vos processus internes. Nous vous accompagnons de A à Z dans l'intégration de solutions logicielles adaptées à la réalité et aux spécificités de votre secteur d'activité — pas une solution générique plaquée sur vos processus.",
     features: [
@@ -585,7 +585,7 @@ export const services = [
   },
   {
     label: "Starlink V4 & Mini",
-    pageTitle: "Votre Connexion Internet par Satellite à Abidjan et Partout en Côte d'Ivoire",
+    pageTitle: "Votre Connexion Internet par Starlink à Abidjan et Partout en Côte d'Ivoire",
     href: "/services/vente-installation-starlink-abidjan",
     icon: Zap,
     desc: "Vente, livraison et installation de kits Starlink Standard V4 et Mini.",
@@ -797,7 +797,7 @@ const HeroSlider = ({ navigate }) => {
             </p>
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 lg:gap-6">
               <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
-                <Search className="w-5 h-5 mr-2" /> Demander un Audit Gratuit
+                <Search className="w-5 h-5 mr-2" /> Demander un Audit
               </Button>
               <Button variant="whatsapp" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={handleWhatsApp}>
                 <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> WhatsApp Direct
@@ -912,8 +912,8 @@ const AuditSection = ({ navigate }) => {
                 </div>
               </div>
 
-              <Button variant="primary" className="w-full sm:w-auto px-8 py-4 text-lg shadow-xl shadow-red-600/30" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
-                Demander mon Audit Gratuit
+              <Button variant="primary" className="w-full sm:w-auto px-8 py-4 text-lg shadow-xl shadow-red-600/30" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique')}>
+                Demander mon Audit
               </Button>
             </div>
           </div>
@@ -959,7 +959,7 @@ export default function App() {
     const serviceMatch = services.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
     let title = "Services Informatiques pour Entreprises à Abidjan | Entreprise informatique";
-    let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Audit gratuit.";
+    let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Demander un audit.";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || `${serviceMatch.pageTitle} | Entreprise informatique`;
@@ -975,9 +975,9 @@ export default function App() {
       metaDesc = "Basée à Angré Star 14, Abidjan, entreprise informatique accompagne les entreprises de Côte d'Ivoire dans la gestion, la sécurisation et la performance de leur SI.";
     } else if (pathName === "/contact") {
       title = "Contactez notre équipe d'experts IT à Abidjan | Entreprise informatique";
-      metaDesc = "Contactez notre agence située à Angré Star 14, Abidjan pour vos projets informatiques et demandes d'audit gratuit.";
+      metaDesc = "Contactez notre agence située à Angré Star 14, Abidjan pour vos projets informatiques et demandes d'audit.";
     } else if (pathName === "/abonnements") {
-      title = "Nos Packs d'Infogérance et Audit Gratuit | Entreprise informatique";
+      title = "Nos Packs d'Infogérance et Audit | Entreprise informatique";
       metaDesc = "Découvrez nos abonnements d'infogérance et de maintenance informatique sur mesure pour PME à Abidjan.";
     }
 
@@ -1509,7 +1509,7 @@ export default function App() {
           <div className="grid lg:grid-cols-5 gap-12 lg:gap-16">
             <FadeIn className="lg:col-span-2">
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-6 text-slate-900">Parlons de votre projet IT</h1>
-              <p className="text-base sm:text-lg text-slate-600 mb-12 leading-relaxed">Notre équipe d'experts est à votre disposition pour analyser vos besoins ou réaliser un audit gratuit de votre infrastructure.</p>
+              <p className="text-base sm:text-lg text-slate-600 mb-12 leading-relaxed">Notre équipe d'experts est à votre disposition pour analyser vos besoins ou réaliser un audit de votre infrastructure.</p>
               
               <div className="space-y-8 mb-12">
                 <div className="flex items-start">
@@ -1856,9 +1856,9 @@ export default function App() {
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
-                className="h-9 sm:h-11 lg:h-12 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
-                width="120"
-                height="80"
+                className="h-12 sm:h-14 lg:h-16 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
+                width="150"
+                height="150"
               />
               <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
@@ -1891,7 +1891,7 @@ export default function App() {
               <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
                 <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
               </Button>
-              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-4 py-2.5 text-xs xl:text-sm shadow-red-600/40">Audit Gratuit</Button>
+              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-4 py-2.5 text-xs xl:text-sm shadow-red-600/40">Demander un audit</Button>
             </div>
 
             <button className="lg:hidden p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl transition-colors" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
@@ -1916,8 +1916,8 @@ export default function App() {
               <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
                 <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
               </Button>
-              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique Gratuit'); setIsMobileMenuOpen(false); }}>
-                Demander un Audit Gratuit
+              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique'); setIsMobileMenuOpen(false); }}>
+                Demander un Audit
               </Button>
             </div>
           </div>
@@ -1936,9 +1936,9 @@ export default function App() {
                 <img
                   src={logoEi}
                   alt="Entreprise informatique"
-                  className="h-10 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
-                  width="100"
-                  height="66"
+                  className="h-14 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
+                  width="150"
+                  height="150"
                 />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
@@ -1978,6 +1978,15 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      <button
+        onClick={handleWhatsAppClick}
+        className="fixed right-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
+        aria-label="Contactez-nous sur WhatsApp"
+      >
+        <MessageCircle className="w-5 h-5 shrink-0" />
+        <span className="text-sm font-bold">Contactez-nous</span>
+      </button>
     </div>
   );
 }
