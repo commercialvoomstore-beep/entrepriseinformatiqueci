@@ -923,7 +923,11 @@ export default function App() {
     } else if (pathName === "/abonnements") {
       title = "Nos Packs d'Infogérance et Audit Gratuit | Entreprise informatique";
       metaDesc = "Découvrez nos abonnements d'infogérance et de maintenance informatique sur mesure pour PME à Abidjan.";
+    } else if (pathName === "/blog/guide-starlink-cote-divoire") {
+      title = "Guide Starlink CI : Prix, Installation et FAQ Standard V4 & Mini";
+      metaDesc = "Tout savoir sur Starlink en Côte d'Ivoire. Comparatif V4 vs Mini, guide d'installation, prix des abonnements et réponses à toutes vos questions.";
     }
+
 
     document.title = title;
 
