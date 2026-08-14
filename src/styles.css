@@ -163,4 +163,11 @@
   img, video, svg {
     max-width: 100%;
   }
+
+  /* Optimisations tactiles Android / iOS */
+  button, a, input, textarea, select, label[for] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
 }
+
