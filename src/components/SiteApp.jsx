@@ -18,7 +18,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80", 
     alt: "infogerance abidjan",
     seoTitle: "Infogérance & Sécurité Informatique à Abidjan | Entreprise informatique",
-    seoDesc: "Infogérance, cybersécurité et supervision 24/7 pour PME et grands comptes à Angré Star 14, Abidjan. Demander un audit. Contactez nos experts dès aujourd'hui.",
+    seoDesc: "Infogérance, cybersécurité et supervision 24/7 pour PME et grands comptes à Angré Star 14, Abidjan. Audit informatique gratuit. Contactez nos experts dès aujourd'hui.",
     longDesc: "En tant qu'expert en infogérance et sécurité informatique à Angré Star 14, Abidjan, Entreprise informatique accompagne les PME, PMI et grands comptes de Côte d'Ivoire dans la gestion, la sécurisation et l'optimisation de leurs systèmes d'information. Notre mission : vous permettre de vous concentrer sur votre activité pendant que nous protégeons et faisons fonctionner votre infrastructure IT au quotidien.",
     contentIntro: "Dans le tissu économique ultra-dynamique d'Abidjan, les PME font face à un double défi : accélérer leur transformation digitale tout en protégeant leurs données de manière proactive face à une cybercriminalité en hausse constante. Sans supervision continue ni expertise dédiée, chaque panne, chaque faille de sécurité ou chaque perte de données peut coûter cher — en temps, en argent et en réputation. C'est précisément pour répondre à cet enjeu que nous proposons des solutions d'infogérance sur mesure, adaptées à la taille, au budget et aux contraintes de chaque entreprise ivoirienne.",
     features: [
@@ -59,7 +59,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80", 
     alt: "support informatique abidjan",
     seoTitle: "Support & Helpdesk Informatique à Abidjan | Entreprise informatique",
-    seoDesc: "Support technique et helpdesk réactif pour PME à Abidjan : télémaintenance, intervention sur site, SPOC dédié. Demander un audit.",
+    seoDesc: "Support technique et helpdesk réactif pour PME à Abidjan : télémaintenance, intervention sur site, SPOC dédié. Audit informatique gratuit.",
     longDesc: "Dans un environnement professionnel connecté, la moindre panne informatique bloque vos collaborateurs et ralentit votre activité. Spécialiste du support technique et helpdesk basé à Angré Star 14, Abidjan, Entreprise informatique assure une assistance réactive et sur-mesure pour les PME, PMI et grands comptes en Côte d'Ivoire.",
     contentIntro: "Notre centre de services informatique (Helpdesk externalisé) s'appuie sur des outils de ticketing certifiés ITIL et des techniciens hautement qualifiés pour résoudre vos incidents le plus rapidement possible — que vos équipes soient au bureau, en télétravail ou sur plusieurs sites.",
     features: [
@@ -264,7 +264,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80",
     alt: "telephonie ip voip abidjan",
     seoTitle: "Téléphonie IP (VoIP) à Abidjan | Entreprise informatique",
-    seoDesc: "Standard téléphonique IPBX/Cloud PBX pour entreprises à Abidjan : coûts réduits, mobilité, intégration CRM/ERP. Demander un audit.",
+    seoDesc: "Standard téléphonique IPBX/Cloud PBX pour entreprises à Abidjan : coûts réduits, mobilité, intégration CRM/ERP. Audit informatique gratuit.",
     longDesc: "Modernisez les communications de votre entreprise avec nos solutions de téléphonie IP (VoIP) à Abidjan. Entreprise informatique, basée à Angré Star 14, vous aide à réduire drastiquement vos coûts de communication tout en bénéficiant de fonctionnalités avancées.",
     contentIntro: "Des communications modernes, évolutives et économiques. Nous déployons des standards téléphoniques virtuels (IPBX / Cloud PBX) pour simplifier les communications de vos équipes, qu'elles travaillent en présentiel, en télétravail ou sur plusieurs sites.",
     features: [
@@ -305,7 +305,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
     alt: "developpement web logiciel abidjan",
     seoTitle: "Développement Web & Logiciel Sur-Mesure à Abidjan | Entreprise informatique",
-    seoDesc: "Sites vitrines, applications web/mobiles et outils métiers sur-mesure pour entreprises à Abidjan. TMA incluse. Demander un audit.",
+    seoDesc: "Sites vitrines, applications web/mobiles et outils métiers sur-mesure pour entreprises à Abidjan. TMA incluse. Audit informatique gratuit.",
     longDesc: "Nous concevons et développons des solutions logicielles et des applications web sur-mesure à Abidjan pour digitaliser vos processus métiers, avec des technologies performantes et hautement sécurisées, adaptées à votre réalité opérationnelle.",
     contentIntro: "De l'idée à l'outil métier parfaitement adapté. De la création de sites web vitrines au développement d'applications métiers complexes, notre équipe de développeurs conçoit des solutions robustes, parfaitement alignées avec votre cahier des charges et vos objectifs business.",
     features: [
@@ -346,7 +346,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80",
     alt: "intelligence artificielle data abidjan",
     seoTitle: "Intelligence Artificielle & Data Analytics à Abidjan | Entreprise informatique",
-    seoDesc: "Business Intelligence, automatisation par l'IA, analyse prédictive et chatbots pour entreprises à Abidjan. Demander un audit.",
+    seoDesc: "Business Intelligence, automatisation par l'IA, analyse prédictive et chatbots pour entreprises à Abidjan. Audit informatique gratuit.",
     longDesc: "Transformez vos données en un véritable levier de croissance stratégique. Spécialiste de l'intelligence artificielle et du data analytics basé à Angré Star 14, Abidjan, Entreprise informatique accompagne les entreprises ivoiriennes dans l'intégration de solutions d'IA et l'analyse de données.",
     contentIntro: "Démarquez-vous de la concurrence en exploitant réellement le potentiel de vos informations. Nous intégrons des algorithmes d'IA et des tableaux de bord interactifs pour automatiser vos tâches les plus chronophages et libérer du temps pour vos équipes.",
     features: [
@@ -387,7 +387,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80",
     alt: "devsecops automatisation cote d'ivoire",
     seoTitle: "DevSecOps & Automatisation d'Infrastructures à Abidjan | Entreprise informatique",
-    seoDesc: "Pipelines CI/CD sécurisés, Infrastructure as Code, Docker et Kubernetes pour entreprises à Abidjan. Demander un audit.",
+    seoDesc: "Pipelines CI/CD sécurisés, Infrastructure as Code, Docker et Kubernetes pour entreprises à Abidjan. Audit informatique gratuit.",
     longDesc: "Intégrez la sécurité au cœur même de vos cycles de développement. Spécialiste du DevSecOps et de l'automatisation d'infrastructures à Abidjan, Entreprise informatique automatise le déploiement de vos infrastructures et applications tout en garantissant des standards de cybersécurité stricts.",
     contentIntro: "Nos ingénieurs DevSecOps mettent en place des pipelines d'intégration et de déploiement continus (CI/CD) sécurisés, pour accélérer grandement votre Time-to-Market tout en réduisant les risques liés à des déploiements manuels.",
     features: [
@@ -551,7 +551,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
     alt: "consultant marketing seo sea geo abidjan",
     seoTitle: "Consultant SEO, SEA & Référencement Local à Abidjan | Entreprise informatique",
-    seoDesc: "Référencement naturel, Google Ads et référencement local (Google Business Profile) pour entreprises à Abidjan. Audit de visibilité.",
+    seoDesc: "Référencement naturel, Google Ads et référencement local (Google Business Profile) pour entreprises à Abidjan. Audit de visibilité gratuit.",
     longDesc: "En tant que consultant marketing et expert en acquisition digitale basé à Angré Star 14, Abidjan, Entreprise informatique aide les entreprises en Côte d'Ivoire à optimiser leur présence en ligne, attirer un trafic qualifié et générer plus de clients grâce au référencement SEO, SEA et Géo.",
     contentIntro: "Être présent sur Internet ne suffit plus ; il faut y être visible au bon moment, face aux bonnes recherches. Nous mettons en place des stratégies sur-mesure pour propulser votre site en haut des résultats de recherche et transformer cette visibilité en clients réels.",
     features: [
@@ -796,7 +796,7 @@ const HeroSlider = ({ navigate }) => {
               {slides[currentSlide].desc}
             </p>
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 lg:gap-6">
-              <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique')}>
+              <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
                 <Search className="w-5 h-5 mr-2" /> Demander un Audit
               </Button>
               <Button variant="whatsapp" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={handleWhatsApp}>
@@ -885,7 +885,7 @@ const AuditSection = ({ navigate }) => {
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">Votre infrastructure est-elle vraiment sécurisée ?</h2>
               <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                N'attendez pas la panne ou la cyberattaque. Profitez de notre <strong>Audit Informatique</strong> à Angré Star 14, Abidjan pour identifier les failles de votre réseau et découvrir nos solutions d'optimisation, sans aucun engagement.
+                N'attendez pas la panne ou la cyberattaque. Profitez de notre <strong>Audit Informatique Gratuit</strong> à Angré Star 14, Abidjan pour identifier les failles de votre réseau et découvrir nos solutions d'optimisation, sans aucun engagement.
               </p>
               
               <div className="space-y-4 mb-10">
@@ -1473,7 +1473,7 @@ export default function App() {
             <div className="space-y-2">
               <label className="text-sm font-semibold text-slate-900">Besoin spécifique</label>
               <select value={formData.subject} onChange={(e) => handleChange('subject', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white cursor-pointer">
-                <option value="Demande d'Audit Informatique" className="font-bold">⭐ Demande d'Audit Informatique</option>
+                <option value="Demande d'Audit Informatique Gratuit" className="font-bold">⭐ Demande d'Audit Informatique Gratuit</option>
                 <option disabled>--- Nos Abonnements ---</option>
                 <option value="Pack Essentiel">Devis pour Pack Essentiel</option>
                 <option value="Pack Sérénité">Devis pour Pack Sérénité</option>
@@ -1700,11 +1700,11 @@ export default function App() {
             <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
               <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
                  <div className="md:w-2/3 mb-6 md:mb-0 pr-4">
-                    <h3 className="text-2xl font-bold mb-3 flex items-center"><Search className="w-6 h-6 text-red-500 mr-3" /> Profitez d'un Audit Informatique</h3>
+                    <h3 className="text-2xl font-bold mb-3 flex items-center"><Search className="w-6 h-6 text-red-500 mr-3" /> Profitez d'un Audit Informatique Gratuit</h3>
                     <p className="text-slate-400">Avant de déployer des solutions pour <strong>{serviceMatch.label}</strong> à Angré Star 14, Abidjan, nous analysons votre parc actuel pour pointer vos failles de sécurité et vous proposer un pack adapté à votre budget.</p>
                  </div>
                  <div className="md:w-1/3 flex justify-end w-full">
-                    <Button variant="primary" className="w-full md:w-auto" onClick={() => setCurrentPath('/contact?subject=Demande d\'Audit Informatique')}>Demander un audit</Button>
+                    <Button variant="primary" className="w-full md:w-auto" onClick={() => setCurrentPath('/contact?subject=Demande d\'Audit Informatique Gratuit')}>Demander un audit</Button>
                  </div>
               </div>
             </div>
@@ -1845,7 +1845,7 @@ export default function App() {
             className="inline-flex items-center font-medium hover:text-red-400 transition-colors"
             aria-label="Appeler +225 05 01 65 7777"
           >
-            <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> <span className="text-sm sm:text-base font-bold">+225 05 01 65 7777</span>
+            <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> +225 05 01 65 7777
           </a>
         </div>
       </div>
@@ -1883,10 +1883,10 @@ export default function App() {
             <div className="hidden lg:flex items-center space-x-3">
               <a 
                 href="tel:+2250501657777" 
-                className="inline-flex items-center justify-center font-bold text-base xl:text-lg text-slate-700 hover:text-red-600 transition-colors whitespace-nowrap"
+                className="inline-flex items-center justify-center font-bold text-sm xl:text-sm text-slate-700 hover:text-red-600 transition-colors whitespace-nowrap"
                 aria-label="Appeler +225 05 01 65 7777"
               >
-                <Phone className="w-5 h-5 mr-2 shrink-0" /> +225 05 01 65 7777
+                <Phone className="w-4 h-4 mr-1.5 shrink-0" /> +225 05 01 65 7777
               </a>
               <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
                 <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
@@ -1983,7 +1983,7 @@ export default function App() {
 
       <button
         onClick={handleWhatsAppClick}
-        className="fixed right-4 fixed-safe-bottom z-50 lg:hidden inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
+        className="fixed right-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
         aria-label="Contactez-nous sur WhatsApp"
       >
         <MessageCircle className="w-5 h-5 shrink-0" />
@@ -1992,7 +1992,7 @@ export default function App() {
 
       <a
         href="tel:+2250501657777"
-        className="fixed left-4 fixed-safe-bottom z-50 lg:hidden inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-full shadow-lg shadow-red-600/30 transition-all active:scale-95"
+        className="fixed left-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-full shadow-lg shadow-red-600/30 transition-all active:scale-95"
         aria-label="Appeler +225 05 01 65 7777"
       >
         <Phone className="w-5 h-5 shrink-0" />
