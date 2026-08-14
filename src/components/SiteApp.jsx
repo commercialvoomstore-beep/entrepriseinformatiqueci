@@ -1916,7 +1916,7 @@ export default function App() {
               <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
                 <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
               </Button>
-              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\\'Audit Informatique'); setIsMobileMenuOpen(false); }}>
+              <Button variant="primary" className="w-full py-4 text-base" onClick={() => { setCurrentPath('/contact?subject=Demande d\'Audit Informatique'); setIsMobileMenuOpen(false); }}>
                 Demander un Audit
               </Button>
             </div>
