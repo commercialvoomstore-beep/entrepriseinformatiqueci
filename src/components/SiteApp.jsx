@@ -1658,6 +1658,13 @@ export default function App() {
             </nav>
 
             <div className="hidden lg:flex items-center space-x-3">
+              <a 
+                href="tel:+2250501657777" 
+                className="inline-flex items-center justify-center font-bold text-sm xl:text-sm text-slate-700 hover:text-red-600 transition-colors whitespace-nowrap"
+                aria-label="Appeler +225 05 01 65 7777"
+              >
+                <Phone className="w-4 h-4 mr-1.5 shrink-0" /> +225 05 01 65 7777
+              </a>
               <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
                 <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
               </Button>
