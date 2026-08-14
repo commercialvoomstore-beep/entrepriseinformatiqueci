@@ -1289,7 +1289,9 @@ export default function App() {
       const starlink = services.find(s => s.href === "/services/vente-installation-starlink-abidjan");
       return (
         <div className="bg-white">
-          <Breadcrumbs path="/blog/guide-starlink-cote-divoire" navigate={setCurrentPath} />
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-8">
+            <Breadcrumbs path="/blog/guide-starlink-cote-divoire" navigate={setCurrentPath} />
+          </div>
           <article className="py-12 sm:py-16 px-4 sm:px-6 max-w-4xl mx-auto space-y-10">
             <header className="space-y-4">
               <span className="text-red-600 font-bold uppercase tracking-wider text-sm">Guide & FAQ</span>
