@@ -38,7 +38,7 @@ export const services = [
       },
       {
         q: "Combien coûte l'infogérance pour une PME à Abidjan ?",
-        a: "Le tarif dépend du nombre de postes et serveurs à superviser, du périmètre couvert (supervision, sécurité, sauvegarde, support) et du niveau de SLA souhaité. Entreprise informatique propose un audit gratuit permettant d'établir un devis personnalisé selon votre situation réelle."
+        a: "Le tarif dépend du nombre de postes et serveurs à superviser, du périmètre couvert (supervision, sécurité, sauvegarde, support) et du niveau de SLA souhaité. Entreprise informatique propose de demander un audit permettant d'établir un devis personnalisé selon votre situation réelle."
       },
       {
         q: "Quel est le délai d'intervention en cas d'incident ?",
