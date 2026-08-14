@@ -1754,6 +1754,61 @@ export default function App() {
       );
     }
 
+    const articleMatch = articles.find(a => a.href === pathName);
+    if (articleMatch) {
+      return (
+        <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-4xl mx-auto min-h-[60vh] space-y-10">
+          <FadeIn>
+            <div className="w-full h-[260px] sm:h-[380px] bg-slate-900 rounded-3xl overflow-hidden relative shadow-2xl">
+              <img src={articleMatch.image} alt={articleMatch.alt} className="w-full h-full object-cover opacity-80" />
+              <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/70 to-transparent"></div>
+              <div className="absolute inset-0 p-6 sm:p-12 flex flex-col justify-end">
+                <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white drop-shadow-md">
+                  {articleMatch.title}
+                </h1>
+              </div>
+            </div>
+          </FadeIn>
+
+          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-xl space-y-10 text-slate-700 leading-relaxed">
+            {articleMatch.sections.map((sec, i) => (
+              <div key={i}>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">{sec.h2}</h2>
+                <p className="text-lg">{sec.text}</p>
+              </div>
+            ))}
+
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">Foire Aux Questions (FAQ) – Vos questions les plus fréquentes</h2>
+              <div className="space-y-4">
+                {articleMatch.faq.map((item, idx) => (
+                  <details key={idx} className="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer font-bold text-slate-900 hover:bg-slate-100 transition-colors">
+                      <h3 className="pr-4 text-base font-bold">{item.q}</h3>
+                      <ChevronRight className="w-5 h-5 text-slate-400 group-open:rotate-90 transition-transform shrink-0" />
+                    </summary>
+                    <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      {item.a}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </div>
+
+            <div className="text-center bg-red-50 p-8 rounded-3xl border border-red-100">
+              <h3 className="text-2xl font-extrabold text-slate-900 mb-4">Prêt à passer à Starlink ?</h3>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button variant="primary" onClick={() => setCurrentPath('/services/vente-installation-starlink-abidjan')}>Voir l'offre Starlink</Button>
+                <Button variant="whatsapp" onClick={handleWhatsAppClick}><MessageCircle className="w-5 h-5 mr-2" /> Demander un devis gratuit</Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+
+
     return (
       <div className="py-24 text-center min-h-[50vh] flex flex-col items-center justify-center px-4">
         <h1 className="text-3xl sm:text-4xl font-bold mb-6 text-slate-900">Page introuvable</h1>
