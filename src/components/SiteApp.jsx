@@ -957,12 +957,16 @@ export default function App() {
     window.scrollTo(0, 0);
     
     const serviceMatch = services.find(s => s.href === pathName);
+    const articleMatch = articles.find(a => a.href === pathName);
     let title = "Services Informatiques pour Entreprises à Abidjan | Entreprise informatique";
     let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Audit gratuit.";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || `${serviceMatch.pageTitle} | Entreprise informatique`;
       metaDesc = serviceMatch.seoDesc || serviceMatch.longDesc;
+    } else if (articleMatch) {
+      title = articleMatch.seoTitle;
+      metaDesc = articleMatch.seoDesc;
     } else if (pathName === "/services") {
       title = "Nos Services Informatiques et Numériques à Abidjan | Entreprise informatique";
       metaDesc = "Découvrez l'ensemble de nos services IT pour PME et grands comptes à Abidjan : infogérance, cybersécurité, réseaux, ERP/CRM, SEO.";
