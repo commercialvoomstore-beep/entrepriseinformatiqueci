@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 // @ts-expect-error - JSX source file without types
-import { services } from "../components/SiteApp.jsx";
+import { services, articles } from "../components/SiteApp.jsx";
 
 const BASE_URL = "https://entrepriseinformatiqueci.lovable.app";
 
