@@ -1856,9 +1856,9 @@ export default function App() {
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
-                className="h-9 sm:h-11 lg:h-12 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
-                width="120"
-                height="80"
+                className="h-12 sm:h-14 lg:h-16 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
+                width="150"
+                height="150"
               />
               <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
@@ -1936,9 +1936,9 @@ export default function App() {
                 <img
                   src={logoEi}
                   alt="Entreprise informatique"
-                  className="h-10 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
-                  width="100"
-                  height="66"
+                  className="h-14 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
+                  width="150"
+                  height="150"
                 />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
@@ -1978,6 +1978,15 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      <button
+        onClick={handleWhatsAppClick}
+        className="fixed right-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
+        aria-label="Contactez-nous sur WhatsApp"
+      >
+        <MessageCircle className="w-5 h-5 shrink-0" />
+        <span className="text-sm font-bold">Contactez-nous</span>
+      </button>
     </div>
   );
 }
