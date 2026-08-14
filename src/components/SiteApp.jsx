@@ -796,7 +796,7 @@ const HeroSlider = ({ navigate }) => {
               {slides[currentSlide].desc}
             </p>
             <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 lg:gap-6">
-              <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
+              <Button variant="primary" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique')}>
                 <Search className="w-5 h-5 mr-2" /> Demander un Audit
               </Button>
               <Button variant="whatsapp" className="w-full sm:w-auto text-base sm:text-lg px-8 py-4 flex items-center justify-center space-x-2" onClick={handleWhatsApp}>
@@ -885,7 +885,7 @@ const AuditSection = ({ navigate }) => {
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">Votre infrastructure est-elle vraiment sécurisée ?</h2>
               <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                N'attendez pas la panne ou la cyberattaque. Profitez de notre <strong>Audit Informatique Gratuit</strong> à Angré Star 14, Abidjan pour identifier les failles de votre réseau et découvrir nos solutions d'optimisation, sans aucun engagement.
+                N'attendez pas la panne ou la cyberattaque. Profitez de notre <strong>Audit Informatique</strong> à Angré Star 14, Abidjan pour identifier les failles de votre réseau et découvrir nos solutions d'optimisation, sans aucun engagement.
               </p>
               
               <div className="space-y-4 mb-10">
@@ -1473,7 +1473,7 @@ export default function App() {
             <div className="space-y-2">
               <label className="text-sm font-semibold text-slate-900">Besoin spécifique</label>
               <select value={formData.subject} onChange={(e) => handleChange('subject', e.target.value)} className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-red-600 bg-slate-50 hover:bg-white cursor-pointer">
-                <option value="Demande d'Audit Informatique Gratuit" className="font-bold">⭐ Demande d'Audit Informatique Gratuit</option>
+                <option value="Demande d'Audit Informatique" className="font-bold">⭐ Demande d'Audit Informatique</option>
                 <option disabled>--- Nos Abonnements ---</option>
                 <option value="Pack Essentiel">Devis pour Pack Essentiel</option>
                 <option value="Pack Sérénité">Devis pour Pack Sérénité</option>
@@ -1700,11 +1700,12 @@ export default function App() {
             <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
               <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
                  <div className="md:w-2/3 mb-6 md:mb-0 pr-4">
-                    <h3 className="text-2xl font-bold mb-3 flex items-center"><Search className="w-6 h-6 text-red-500 mr-3" /> Profitez d'un Audit Informatique Gratuit</h3>
-                    <p className="text-slate-400">Avant de déployer des solutions pour <strong>{serviceMatch.label}</strong> à Angré Star 14, Abidjan, nous analysons votre parc actuel pour pointer vos failles de sécurité et vous proposer un pack adapté à votre budget.</p>
-                 </div>
-                 <div className="md:w-1/3 flex justify-end w-full">
-                    <Button variant="primary" className="w-full md:w-auto" onClick={() => setCurrentPath('/contact?subject=Demande d\'Audit Informatique Gratuit')}>Demander un audit</Button>
+                     <h3 className="text-2xl font-bold mb-3 flex items-center"><Search className="w-6 h-6 text-red-500 mr-3" /> Profitez d'un Audit Informatique</h3>
+                     <p className="text-slate-400">Avant de déployer des solutions pour <strong>{serviceMatch.label}</strong> à Angré Star 14, Abidjan, nous analysons votre parc actuel pour pointer vos failles de sécurité et vous proposer un pack adapté à votre budget.</p>
+                  </div>
+                  <div className="md:w-1/3 flex justify-end w-full">
+                     <Button variant="primary" className="w-full md:w-auto" onClick={() => setCurrentPath('/contact?subject=Demande d\'Audit Informatique')}>Demander un audit</Button>
+
                  </div>
               </div>
             </div>
@@ -1838,7 +1839,7 @@ export default function App() {
           animation-play-state: paused;
         }
       `}</style>
-      <div className="fixed top-0 left-0 right-0 z-[60] lg:static bg-slate-900 text-white text-xs sm:text-sm py-2 px-4 sm:px-6">
+      <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-2 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <a 
             href="tel:+2250501657777" 
@@ -1849,7 +1850,7 @@ export default function App() {
           </a>
         </div>
       </div>
-      <header className="fixed top-8 left-0 right-0 z-50 lg:sticky lg:top-0 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+      <header className="fixed top-8 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
             <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
@@ -1926,7 +1927,7 @@ export default function App() {
       )}
 
 
-      <main className="flex-1 flex flex-col relative z-0 pt-24 sm:pt-28 lg:pt-0">
+      <main className="flex-1 flex flex-col relative z-0 pt-24 sm:pt-28 lg:pt-24">
         {renderContent()}
       </main>
 
