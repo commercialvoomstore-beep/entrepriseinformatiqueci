@@ -834,11 +834,30 @@ const AuditSection = ({ navigate }) => {
 };
 
 export default function App() {
-  const [currentPath, setCurrentPath] = useState("/");
+  const getBrowserPath = () =>
+    typeof window === "undefined" ? "/" : `${window.location.pathname}${window.location.search}`;
+
+  const [currentPath, setCurrentPathState] = useState(getBrowserPath);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const setCurrentPath = React.useCallback((path) => {
+    const next = typeof path === "string" ? path : "/";
+    setCurrentPathState(next);
+    if (typeof window !== "undefined" && getBrowserPath() !== next) {
+      window.history.pushState({}, "", next);
+    }
+  }, []);
+
+  useEffect(() => {
+    setCurrentPathState(getBrowserPath());
+    const onPop = () => setCurrentPathState(getBrowserPath());
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   const pathName = currentPath.split('?')[0];
   const searchParams = new URLSearchParams(currentPath.split('?')[1] || '');
+
 
   useEffect(() => {
     window.scrollTo(0, 0);
