@@ -834,11 +834,30 @@ const AuditSection = ({ navigate }) => {
 };
 
 export default function App() {
-  const [currentPath, setCurrentPath] = useState("/");
+  const getBrowserPath = () =>
+    typeof window === "undefined" ? "/" : `${window.location.pathname}${window.location.search}`;
+
+  const [currentPath, setCurrentPathState] = useState(getBrowserPath);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const setCurrentPath = React.useCallback((path) => {
+    const next = typeof path === "string" ? path : "/";
+    setCurrentPathState(next);
+    if (typeof window !== "undefined" && getBrowserPath() !== next) {
+      window.history.pushState({}, "", next);
+    }
+  }, []);
+
+  useEffect(() => {
+    setCurrentPathState(getBrowserPath());
+    const onPop = () => setCurrentPathState(getBrowserPath());
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   const pathName = currentPath.split('?')[0];
   const searchParams = new URLSearchParams(currentPath.split('?')[1] || '');
+
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -874,7 +893,30 @@ export default function App() {
     }
     metaDescriptionTag.setAttribute('content', metaDesc);
 
+    const canonicalUrl = `https://entrepriseinformatiqueci.lovable.app${pathName}`;
+    let canonicalTag = document.querySelector('link[rel="canonical"]');
+    if (!canonicalTag) {
+      canonicalTag = document.createElement('link');
+      canonicalTag.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalTag);
+    }
+    canonicalTag.setAttribute('href', canonicalUrl);
+
+    const setOg = (property, content) => {
+      let tag = document.querySelector(`meta[property="${property}"]`);
+      if (!tag) {
+        tag = document.createElement('meta');
+        tag.setAttribute('property', property);
+        document.head.appendChild(tag);
+      }
+      tag.setAttribute('content', content);
+    };
+    setOg('og:title', title);
+    setOg('og:description', metaDesc);
+    setOg('og:url', canonicalUrl);
+
   }, [currentPath]);
+
 
   const handleWhatsAppClick = () => {
     window.open("https://wa.me/2250501657777?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
@@ -1648,7 +1690,7 @@ export default function App() {
                 width="120"
                 height="80"
               />
-              <span className="truncate text-sm min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
