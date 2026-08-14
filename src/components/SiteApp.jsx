@@ -1978,6 +1978,7 @@ export default function App() {
           
           <div className="border-t border-slate-800/50 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-medium space-y-4 sm:space-y-0 text-center sm:text-left">
             <p>&copy; {new Date().getFullYear()} Entreprise informatique. Tous droits réservés. Angré Star 14, Abidjan.</p>
+            <a href="/plan-du-site" className="hover:text-white transition-colors">Plan du site</a>
           </div>
         </div>
       </footer>
