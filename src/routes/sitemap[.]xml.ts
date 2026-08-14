@@ -21,6 +21,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/services", changefreq: "monthly", priority: "0.9" },
           { path: "/a-propos", changefreq: "yearly", priority: "0.6" },
           { path: "/contact", changefreq: "yearly", priority: "0.7" },
+          { path: "/plan-du-site", changefreq: "yearly", priority: "0.5" },
           ...(services as Array<{ href: string }>).map((s) => ({
             path: s.href,
             changefreq: "monthly" as const,
