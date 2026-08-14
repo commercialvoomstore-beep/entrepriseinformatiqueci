@@ -11,8 +11,11 @@
 </IfModule>
 
 # Compression Gzip pour accélérer le chargement
+# mod_filter est requis par AddOutputFilterByType (sinon erreur 500 sur certains hébergeurs)
+<IfModule mod_filter.c>
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/xml application/json image/svg+xml
+</IfModule>
 </IfModule>
 
 # Mise en cache des ressources statiques
