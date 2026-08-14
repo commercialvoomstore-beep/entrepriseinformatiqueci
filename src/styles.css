@@ -151,6 +151,9 @@
 
   body {
     overflow-x: hidden;
+    /* Safe area insets for iOS notch / Android gesture bars */
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
   }
 
   /* Le texte s'adapte et reste entièrement lisible sur tous les écrans */
@@ -162,5 +165,41 @@
 
   img, video, svg {
     max-width: 100%;
+  }
+
+  /* iOS/Android touch and tap optimizations */
+  a, button, input, select, textarea, summary, [role="button"] {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  /* Prevent callout menu on iOS for interactive elements */
+  a, button {
+    -webkit-touch-callout: none;
+  }
+}
+
+/* Safe area helpers for fixed/sticky elements on mobile */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+/* iOS momentum scrolling */
+.scroll-ios {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Android/iOS rounded corners safe area */
+@supports (margin-bottom: env(safe-area-inset-bottom)) {
+  .fixed-safe-bottom {
+    bottom: calc(1.5rem + env(safe-area-inset-bottom));
+  }
+  .fixed-safe-bottom-0 {
+    bottom: env(safe-area-inset-bottom);
   }
 }
