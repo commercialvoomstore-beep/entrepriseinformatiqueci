@@ -582,6 +582,100 @@ export const services = [
         a: "Le GEO (Generative Engine Optimization) est une pratique récente visant à optimiser un contenu pour qu'il soit repris et cité par les assistants IA génératifs (ChatGPT, Gemini, Perplexity, Google AI Overviews), en complément du référencement classique sur Google. À ne pas confondre avec le référencement « Géo » local évoqué plus haut — les deux termes se prononcent de la même façon mais désignent des leviers différents."
       }
     ]
+  },
+  {
+    label: "Starlink V4 & Mini",
+    pageTitle: "Votre Connexion Internet par Satellite à Abidjan et Partout en Côte d'Ivoire",
+    href: "/services/vente-installation-starlink-abidjan",
+    icon: Zap,
+    desc: "Vente, livraison et installation de kits Starlink Standard V4 et Mini.",
+    image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
+    alt: "vente et installation kit starlink abidjan cote d'ivoire",
+    seoTitle: "Vente & Installation Starlink V4 et Mini à Abidjan et partout en Côte d'Ivoire",
+    seoDesc: "Achetez votre kit Starlink Standard V4 ou Mini à Abidjan. Installation professionnelle à domicile et en entreprise. Connexion internet satellite haut débit.",
+    longDesc: "Vente, livraison et installation professionnelle de kits Starlink Standard V4 et Mini. Besoin d'un internet ultra-rapide, stable et sans coupures à Abidjan ou à l'intérieur du pays ? Entreprise informatique vous propose des solutions clés en main pour passer à la vitesse supérieure grâce au réseau de satellites SpaceX.",
+    contentIntro: "Une mauvaise orientation ou un obstacle (arbre, mur, toit voisin) peut fortement dégrader votre connexion. Nos experts s'occupent de tout pour garantir un débit maximal, de l'étude d'obstruction jusqu'aux tests de performance.",
+    features: [
+      "Étude d'obstruction précise via les outils professionnels Starlink.",
+      "Fixation robuste sur mât, toit ou façade avec étanchéité garantie.",
+      "Câblage propre et sécurisé de l'extérieur vers l'intérieur.",
+      "Configuration du Wi-Fi et tests de performance immédiats."
+    ],
+    sections: [
+      {
+        h2: "Nos Modèles Starlink Disponibles",
+        bullets: [
+          "Kit Starlink Standard V4 : la solution parfaite pour les maisons familiales, les bureaux et les commerces. Équipé du Wi-Fi 6 pour connecter des dizaines d'appareils simultanément.",
+          "Kit Starlink Mini : l'internet ultra-portable qui tient dans un sac à dos. Idéal pour les professionnels en déplacement, les chantiers, les voyages et le camping."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Quel est le prix du matériel et de l'abonnement en Côte d'Ivoire ?",
+        a: "Le prix officiel du matériel varie selon le modèle choisi (le kit Mini étant généralement plus accessible que le Standard V4). À cela s'ajoute l'abonnement mensuel résidentiel ou nomade de SpaceX. Passer par un prestataire local comme nous vous garantit d'obtenir un matériel disponible immédiatement à Abidjan, configuré et prêt à l'emploi."
+      },
+      {
+        q: "Peut-on installer Starlink soi-même ?",
+        a: "Oui, le kit est conçu pour être simple. Cependant, pour éviter les micro-coupures lors des appels vidéos ou du streaming, l'antenne ne doit avoir aucune obstruction vers le ciel. Une installation sur un mât surélevé ou sur le toit par un professionnel est fortement recommandée pour sécuriser le matériel contre les intempéries et le vent."
+      },
+      {
+        q: "Est-ce que Starlink fonctionne pendant la saison des pluies ?",
+        a: "Oui. Les technologies de SpaceX traversent les nuages épais. En cas de très forte tornade ou d'orage violent, une légère baisse de débit peut survenir durant quelques minutes, mais le signal ne se coupe pas comme avec les technologies hertziennes classiques."
+      },
+      {
+        q: "Quel est le délai de livraison et d'installation avec votre service ?",
+        a: "Nous disposons de stocks de kits Standard V4 et Mini directement à Abidjan. Nos techniciens peuvent intervenir chez vous ou dans vos locaux sous 24 à 48 heures après la validation de votre commande."
+      },
+      {
+        q: "Comment se passe le paiement de l'abonnement mensuel ?",
+        a: "L'abonnement se paie directement en ligne sur l'application Starlink liée à votre compte. Vous pouvez utiliser une carte bancaire internationale (Visa / Mastercard) ou les solutions de cartes virtuelles disponibles en Côte d'Ivoire."
+      }
+    ]
+  }
+];
+
+export const articles = [
+  {
+    href: "/blog/guide-starlink-cote-divoire",
+    label: "Guide Starlink Côte d'Ivoire",
+    title: "Tout Savoir sur Starlink en Côte d'Ivoire : Le Guide Complet (Prix, Installation, FAQ)",
+    seoTitle: "Guide Starlink CI : Prix, Installation et FAQ Standard V4 & Mini",
+    seoDesc: "Tout savoir sur Starlink en Côte d'Ivoire. Comparatif V4 vs Mini, guide d'installation, prix des abonnements et réponses à toutes vos questions.",
+    image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
+    alt: "guide starlink cote d'ivoire kit v4 et mini",
+    sections: [
+      {
+        h2: "Introduction",
+        text: "Le déploiement officiel de Starlink en Côte d'Ivoire révolutionne l'accès à internet. Que vous soyez en plein cœur d'Abidjan ou dans une zone reculée à l'intérieur du pays, le réseau satellite offre des débits impressionnants souvent supérieurs à l'ADSL et à la 4G locale. Découvrez notre guide pour faire le bon choix."
+      },
+      {
+        h2: "Comparatif : Starlink Standard V4 vs Starlink Mini",
+        text: "Le Standard V4 est conçu pour un usage fixe. Son routeur Wi-Fi 6 séparé offre une excellente portée dans les bâtiments. À l'inverse, le Starlink Mini intègre directement le routeur dans le panneau de l'antenne. Plus compact, il consomme moins d'énergie et peut même être alimenté par une batterie externe (Powerbank), ce qui en fait le compagnon idéal des professionnels nomades."
+      }
+    ],
+    faq: [
+      {
+        q: "Quel est le prix du matériel et de l'abonnement en Côte d'Ivoire ?",
+        a: "Le prix officiel du matériel varie selon le modèle choisi (le kit Mini étant généralement plus accessible que le Standard V4). À cela s'ajoute l'abonnement mensuel résidentiel ou nomade de SpaceX. Passer par un prestataire local comme nous vous garantit d'obtenir un matériel disponible immédiatement à Abidjan, configuré et prêt à l'emploi."
+      },
+      {
+        q: "Peut-on installer Starlink soi-même ?",
+        a: "Oui, le kit est conçu pour être simple. Cependant, pour éviter les micro-coupures lors des appels vidéos ou du streaming, l'antenne ne doit avoir aucune obstruction vers le ciel. Une installation sur un mât surélevé ou sur le toit par un professionnel est fortement recommandée pour sécuriser le matériel contre les intempéries et le vent."
+      },
+      {
+        q: "Est-ce que Starlink fonctionne pendant la saison des pluies ?",
+        a: "Oui. Les technologies de SpaceX traversent les nuages épais. En cas de très forte tornade ou d'orage violent, une légère baisse de débit peut survenir durant quelques minutes, mais le signal ne se coupe pas comme avec les technologies hertziennes classiques."
+      },
+      {
+        q: "Quel est le délai de livraison et d'installation avec votre service ?",
+        a: "Nous disposons de stocks de kits Standard V4 et Mini directement à Abidjan. Nos techniciens peuvent intervenir chez vous ou dans vos locaux sous 24 à 48 heures après la validation de votre commande."
+      },
+      {
+        q: "Comment se passe le paiement de l'abonnement mensuel ?",
+        a: "L'abonnement se paie directement en ligne sur l'application Starlink liée à votre compte. Vous pouvez utiliser une carte bancaire internationale (Visa / Mastercard) ou les solutions de cartes virtuelles disponibles en Côte d'Ivoire."
+      }
+    ]
   }
 ];
 
@@ -863,12 +957,16 @@ export default function App() {
     window.scrollTo(0, 0);
     
     const serviceMatch = services.find(s => s.href === pathName);
+    const articleMatch = articles.find(a => a.href === pathName);
     let title = "Services Informatiques pour Entreprises à Abidjan | Entreprise informatique";
     let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Audit gratuit.";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || `${serviceMatch.pageTitle} | Entreprise informatique`;
       metaDesc = serviceMatch.seoDesc || serviceMatch.longDesc;
+    } else if (articleMatch) {
+      title = articleMatch.seoTitle;
+      metaDesc = articleMatch.seoDesc;
     } else if (pathName === "/services") {
       title = "Nos Services Informatiques et Numériques à Abidjan | Entreprise informatique";
       metaDesc = "Découvrez l'ensemble de nos services IT pour PME et grands comptes à Abidjan : infogérance, cybersécurité, réseaux, ERP/CRM, SEO.";
@@ -1581,6 +1679,23 @@ export default function App() {
                 ))}
               </ul>
             </div>
+
+            {serviceMatch.sections && serviceMatch.sections.map((sec, i) => (
+              <div key={i}>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">{sec.h2}</h2>
+                {sec.text && <p className="text-lg mb-4">{sec.text}</p>}
+                {sec.bullets && (
+                  <ul className="space-y-4 mt-4">
+                    {sec.bullets.map((b, j) => (
+                      <li key={j} className="flex items-start text-slate-700">
+                        <CheckCircle2 className="w-6 h-6 text-red-600 mr-4 shrink-0 mt-0.5" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
             
             <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
               <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
@@ -1642,6 +1757,61 @@ export default function App() {
         </div>
       );
     }
+
+    const articleMatch = articles.find(a => a.href === pathName);
+    if (articleMatch) {
+      return (
+        <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-4xl mx-auto min-h-[60vh] space-y-10">
+          <FadeIn>
+            <div className="w-full h-[260px] sm:h-[380px] bg-slate-900 rounded-3xl overflow-hidden relative shadow-2xl">
+              <img src={articleMatch.image} alt={articleMatch.alt} className="w-full h-full object-cover opacity-80" />
+              <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/70 to-transparent"></div>
+              <div className="absolute inset-0 p-6 sm:p-12 flex flex-col justify-end">
+                <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white drop-shadow-md">
+                  {articleMatch.title}
+                </h1>
+              </div>
+            </div>
+          </FadeIn>
+
+          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-xl space-y-10 text-slate-700 leading-relaxed">
+            {articleMatch.sections.map((sec, i) => (
+              <div key={i}>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">{sec.h2}</h2>
+                <p className="text-lg">{sec.text}</p>
+              </div>
+            ))}
+
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">Foire Aux Questions (FAQ) – Vos questions les plus fréquentes</h2>
+              <div className="space-y-4">
+                {articleMatch.faq.map((item, idx) => (
+                  <details key={idx} className="group bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer font-bold text-slate-900 hover:bg-slate-100 transition-colors">
+                      <h3 className="pr-4 text-base font-bold">{item.q}</h3>
+                      <ChevronRight className="w-5 h-5 text-slate-400 group-open:rotate-90 transition-transform shrink-0" />
+                    </summary>
+                    <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      {item.a}
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </div>
+
+            <div className="text-center bg-red-50 p-8 rounded-3xl border border-red-100">
+              <h3 className="text-2xl font-extrabold text-slate-900 mb-4">Prêt à passer à Starlink ?</h3>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button variant="primary" onClick={() => setCurrentPath('/services/vente-installation-starlink-abidjan')}>Voir l'offre Starlink</Button>
+                <Button variant="whatsapp" onClick={handleWhatsAppClick}><MessageCircle className="w-5 h-5 mr-2" /> Demander un devis gratuit</Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+
 
     return (
       <div className="py-24 text-center min-h-[50vh] flex flex-col items-center justify-center px-4">

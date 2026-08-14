@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 // @ts-expect-error - JSX source file without types
-import { services } from "../components/SiteApp.jsx";
+import { services, articles } from "../components/SiteApp.jsx";
 
 const BASE_URL = "https://entrepriseinformatiqueci.lovable.app";
 
@@ -25,6 +25,11 @@ export const Route = createFileRoute("/sitemap.xml")({
             path: s.href,
             changefreq: "monthly" as const,
             priority: "0.8",
+          })),
+          ...(articles as Array<{ href: string }>).map((a) => ({
+            path: a.href,
+            changefreq: "monthly" as const,
+            priority: "0.7",
           })),
         ];
 
