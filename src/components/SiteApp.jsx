@@ -1987,6 +1987,15 @@ export default function App() {
         <MessageCircle className="w-5 h-5 shrink-0" />
         <span className="text-sm font-bold">Contactez-nous</span>
       </button>
+
+      <a
+        href="tel:+2250501657777"
+        className="fixed left-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-full shadow-lg shadow-red-600/30 transition-all active:scale-95"
+        aria-label="Appeler +225 05 01 65 7777"
+      >
+        <Phone className="w-5 h-5 shrink-0" />
+        <span className="text-sm font-bold">+225 05 01 65 7777</span>
+      </a>
     </div>
   );
 }
