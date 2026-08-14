@@ -1845,7 +1845,7 @@ export default function App() {
             className="inline-flex items-center font-medium hover:text-red-400 transition-colors"
             aria-label="Appeler +225 05 01 65 7777"
           >
-            <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> +225 05 01 65 7777
+            <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> <span className="text-sm sm:text-base font-bold">+225 05 01 65 7777</span>
           </a>
         </div>
       </div>
