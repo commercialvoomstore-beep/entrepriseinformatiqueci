@@ -1983,7 +1983,7 @@ export default function App() {
 
       <button
         onClick={handleWhatsAppClick}
-        className="fixed right-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
+        className="fixed right-4 fixed-safe-bottom z-50 lg:hidden inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg shadow-emerald-600/30 transition-all active:scale-95"
         aria-label="Contactez-nous sur WhatsApp"
       >
         <MessageCircle className="w-5 h-5 shrink-0" />
@@ -1992,7 +1992,7 @@ export default function App() {
 
       <a
         href="tel:+2250501657777"
-        className="fixed left-4 bottom-6 z-50 lg:hidden inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-full shadow-lg shadow-red-600/30 transition-all active:scale-95"
+        className="fixed left-4 fixed-safe-bottom z-50 lg:hidden inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-full shadow-lg shadow-red-600/30 transition-all active:scale-95"
         aria-label="Appeler +225 05 01 65 7777"
       >
         <Phone className="w-5 h-5 shrink-0" />
