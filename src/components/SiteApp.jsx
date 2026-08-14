@@ -582,8 +582,50 @@ export const services = [
         a: "Le GEO (Generative Engine Optimization) est une pratique récente visant à optimiser un contenu pour qu'il soit repris et cité par les assistants IA génératifs (ChatGPT, Gemini, Perplexity, Google AI Overviews), en complément du référencement classique sur Google. À ne pas confondre avec le référencement « Géo » local évoqué plus haut — les deux termes se prononcent de la même façon mais désignent des leviers différents."
       }
     ]
+  },
+  {
+    label: "Starlink V4 & Mini",
+    pageTitle: "Votre Connexion Internet par Satellite à Abidjan et Partout en Côte d'Ivoire",
+    href: "/services/vente-installation-starlink-abidjan",
+    icon: Satellite,
+    desc: "Vente, livraison et installation professionnelle de kits Starlink Standard V4 et Mini.",
+    image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
+    alt: "installation starlink abidjan cote d'ivoire",
+    seoTitle: "Vente & Installation Starlink V4 et Mini à Abidjan et partout en Côte d'Ivoire",
+    seoDesc: "Achetez votre kit Starlink Standard V4 ou Mini à Abidjan. Installation professionnelle à domicile et en entreprise. Connexion internet satellite haut débit.",
+    longDesc: "Vente, livraison et installation professionnelle de kits Starlink Standard V4 et Mini partout en Côte d'Ivoire.",
+    contentIntro: "Besoin d'un internet ultra-rapide, stable et sans coupures à Abidjan ou à l'intérieur du pays ? Entreprise informatique vous propose des solutions clés en main pour passer à la vitesse supérieure grâce au réseau de satellites SpaceX. Kit Starlink Standard V4 : la solution parfaite pour les maisons familiales, les bureaux et les commerces, équipé du Wi-Fi 6 pour connecter des dizaines d'appareils simultanément. Kit Starlink Mini : l'internet ultra-portable qui tient dans un sac à dos, idéal pour les professionnels en déplacement, les chantiers, les voyages et le camping. Une mauvaise orientation ou un obstacle (arbre, mur, toit voisin) peut fortement dégrader votre connexion : nos experts s'occupent de tout pour garantir un débit maximal.",
+    features: [
+      "Étude d'obstruction précise via les outils professionnels Starlink.",
+      "Fixation robuste sur mât, toit ou façade avec étanchéité garantie.",
+      "Câblage propre et sécurisé de l'extérieur vers l'intérieur.",
+      "Configuration du Wi-Fi et tests de performance immédiats."
+    ],
+    faq: [
+      {
+        q: "Quel est le prix du matériel et de l'abonnement en Côte d'Ivoire ?",
+        a: "Le prix officiel du matériel varie selon le modèle choisi (le kit Mini étant généralement plus accessible que le Standard V4). À cela s'ajoute l'abonnement mensuel résidentiel ou nomade de SpaceX. Passer par un prestataire local comme nous vous garantit d'obtenir un matériel disponible immédiatement à Abidjan, configuré et prêt à l'emploi."
+      },
+      {
+        q: "Peut-on installer Starlink soi-même ?",
+        a: "Oui, le kit est conçu pour être simple. Cependant, pour éviter les micro-coupures lors des appels vidéos ou du streaming, l'antenne ne doit avoir aucune obstruction vers le ciel. Une installation sur un mât surélevé ou sur le toit par un professionnel est fortement recommandée pour sécuriser le matériel contre les intempéries et le vent."
+      },
+      {
+        q: "Est-ce que Starlink fonctionne pendant la saison des pluies ?",
+        a: "Oui. Les technologies de SpaceX traversent les nuages épais. En cas de très forte tornade ou d'orage violent, une légère baisse de débit peut survenir durant quelques minutes, mais le signal ne se coupe pas comme avec les technologies hertziennes classiques."
+      },
+      {
+        q: "Quel est le délai de livraison et d'installation avec votre service ?",
+        a: "Nous disposons de stocks de kits Standard V4 et Mini directement à Abidjan. Nos techniciens peuvent intervenir chez vous ou dans vos locaux sous 24 à 48 heures après la validation de votre commande."
+      },
+      {
+        q: "Comment se passe le paiement de l'abonnement mensuel ?",
+        a: "L'abonnement se paie directement en ligne sur l'application Starlink liée à votre compte. Vous pouvez utiliser une carte bancaire internationale (Visa / Mastercard) ou les solutions de cartes virtuelles disponibles en Côte d'Ivoire."
+      }
+    ]
   }
 ];
+
 
 export const mainNav = [
   { label: "Accueil", href: "/" },
