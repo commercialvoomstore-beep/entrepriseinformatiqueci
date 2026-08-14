@@ -1823,7 +1823,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-red-200 selection:text-red-950 overflow-x-hidden">
+    <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-red-200 selection:text-red-950">
       <style>{`
         @keyframes marquee {
           0% { transform: translateX(0%); }
