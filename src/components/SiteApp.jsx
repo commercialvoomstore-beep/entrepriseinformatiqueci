@@ -1928,7 +1928,9 @@ export default function App() {
               </Button>
             </div>
           </div>
+          </>
         )}
+
       </header>
 
       <main className="flex-1 flex flex-col relative z-0 pt-24 sm:pt-28 lg:pt-0">
