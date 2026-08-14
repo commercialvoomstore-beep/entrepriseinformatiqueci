@@ -4,7 +4,7 @@ import {
   Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
-  Activity, Search, Award, Users, Check, Target
+  Activity, Search, Award, Users, Check, Target, Satellite
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 
@@ -582,8 +582,50 @@ export const services = [
         a: "Le GEO (Generative Engine Optimization) est une pratique récente visant à optimiser un contenu pour qu'il soit repris et cité par les assistants IA génératifs (ChatGPT, Gemini, Perplexity, Google AI Overviews), en complément du référencement classique sur Google. À ne pas confondre avec le référencement « Géo » local évoqué plus haut — les deux termes se prononcent de la même façon mais désignent des leviers différents."
       }
     ]
+  },
+  {
+    label: "Starlink V4 & Mini",
+    pageTitle: "Votre Connexion Internet par Satellite à Abidjan et Partout en Côte d'Ivoire",
+    href: "/services/vente-installation-starlink-abidjan",
+    icon: Satellite,
+    desc: "Vente, livraison et installation professionnelle de kits Starlink Standard V4 et Mini.",
+    image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
+    alt: "installation starlink abidjan cote d'ivoire",
+    seoTitle: "Vente & Installation Starlink V4 et Mini à Abidjan et partout en Côte d'Ivoire",
+    seoDesc: "Achetez votre kit Starlink Standard V4 ou Mini à Abidjan. Installation professionnelle à domicile et en entreprise. Connexion internet satellite haut débit.",
+    longDesc: "Vente, livraison et installation professionnelle de kits Starlink Standard V4 et Mini partout en Côte d'Ivoire.",
+    contentIntro: "Besoin d'un internet ultra-rapide, stable et sans coupures à Abidjan ou à l'intérieur du pays ? Entreprise informatique vous propose des solutions clés en main pour passer à la vitesse supérieure grâce au réseau de satellites SpaceX. Kit Starlink Standard V4 : la solution parfaite pour les maisons familiales, les bureaux et les commerces, équipé du Wi-Fi 6 pour connecter des dizaines d'appareils simultanément. Kit Starlink Mini : l'internet ultra-portable qui tient dans un sac à dos, idéal pour les professionnels en déplacement, les chantiers, les voyages et le camping. Une mauvaise orientation ou un obstacle (arbre, mur, toit voisin) peut fortement dégrader votre connexion : nos experts s'occupent de tout pour garantir un débit maximal.",
+    features: [
+      "Étude d'obstruction précise via les outils professionnels Starlink.",
+      "Fixation robuste sur mât, toit ou façade avec étanchéité garantie.",
+      "Câblage propre et sécurisé de l'extérieur vers l'intérieur.",
+      "Configuration du Wi-Fi et tests de performance immédiats."
+    ],
+    faq: [
+      {
+        q: "Quel est le prix du matériel et de l'abonnement en Côte d'Ivoire ?",
+        a: "Le prix officiel du matériel varie selon le modèle choisi (le kit Mini étant généralement plus accessible que le Standard V4). À cela s'ajoute l'abonnement mensuel résidentiel ou nomade de SpaceX. Passer par un prestataire local comme nous vous garantit d'obtenir un matériel disponible immédiatement à Abidjan, configuré et prêt à l'emploi."
+      },
+      {
+        q: "Peut-on installer Starlink soi-même ?",
+        a: "Oui, le kit est conçu pour être simple. Cependant, pour éviter les micro-coupures lors des appels vidéos ou du streaming, l'antenne ne doit avoir aucune obstruction vers le ciel. Une installation sur un mât surélevé ou sur le toit par un professionnel est fortement recommandée pour sécuriser le matériel contre les intempéries et le vent."
+      },
+      {
+        q: "Est-ce que Starlink fonctionne pendant la saison des pluies ?",
+        a: "Oui. Les technologies de SpaceX traversent les nuages épais. En cas de très forte tornade ou d'orage violent, une légère baisse de débit peut survenir durant quelques minutes, mais le signal ne se coupe pas comme avec les technologies hertziennes classiques."
+      },
+      {
+        q: "Quel est le délai de livraison et d'installation avec votre service ?",
+        a: "Nous disposons de stocks de kits Standard V4 et Mini directement à Abidjan. Nos techniciens peuvent intervenir chez vous ou dans vos locaux sous 24 à 48 heures après la validation de votre commande."
+      },
+      {
+        q: "Comment se passe le paiement de l'abonnement mensuel ?",
+        a: "L'abonnement se paie directement en ligne sur l'application Starlink liée à votre compte. Vous pouvez utiliser une carte bancaire internationale (Visa / Mastercard) ou les solutions de cartes virtuelles disponibles en Côte d'Ivoire."
+      }
+    ]
   }
 ];
+
 
 export const mainNav = [
   { label: "Accueil", href: "/" },
@@ -881,7 +923,11 @@ export default function App() {
     } else if (pathName === "/abonnements") {
       title = "Nos Packs d'Infogérance et Audit Gratuit | Entreprise informatique";
       metaDesc = "Découvrez nos abonnements d'infogérance et de maintenance informatique sur mesure pour PME à Abidjan.";
+    } else if (pathName === "/blog/guide-starlink-cote-divoire") {
+      title = "Guide Starlink CI : Prix, Installation et FAQ Standard V4 & Mini";
+      metaDesc = "Tout savoir sur Starlink en Côte d'Ivoire. Comparatif V4 vs Mini, guide d'installation, prix des abonnements et réponses à toutes vos questions.";
     }
+
 
     document.title = title;
 
@@ -1239,7 +1285,59 @@ export default function App() {
       );
     }
 
+    if (pathName === "/blog/guide-starlink-cote-divoire") {
+      const starlink = services.find(s => s.href === "/services/vente-installation-starlink-abidjan");
+      return (
+        <div className="bg-white">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-8">
+            <Breadcrumbs path="/blog/guide-starlink-cote-divoire" navigate={setCurrentPath} />
+          </div>
+          <article className="py-12 sm:py-16 px-4 sm:px-6 max-w-4xl mx-auto space-y-10">
+            <header className="space-y-4">
+              <span className="text-red-600 font-bold uppercase tracking-wider text-sm">Guide & FAQ</span>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                Tout Savoir sur Starlink en Côte d'Ivoire : Le Guide Complet (Prix, Installation, FAQ)
+              </h1>
+              <img src="https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg" alt="guide starlink cote d'ivoire" className="w-full h-64 sm:h-96 object-cover rounded-3xl shadow-xl" />
+            </header>
+
+            <section className="space-y-4">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Introduction</h2>
+              <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+                Le déploiement officiel de Starlink en Côte d'Ivoire révolutionne l'accès à internet. Que vous soyez en plein cœur d'Abidjan ou dans une zone reculée à l'intérieur du pays, le réseau satellite offre des débits impressionnants souvent supérieurs à l'ADSL et à la 4G locale. Découvrez notre guide pour faire le bon choix.
+              </p>
+            </section>
+
+            <section className="space-y-4">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Comparatif : Starlink Standard V4 vs Starlink Mini</h2>
+              <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
+                Le Standard V4 est conçu pour un usage fixe. Son routeur Wi-Fi 6 séparé offre une excellente portée dans les bâtiments. À l'inverse, le Starlink Mini intègre directement le routeur dans le panneau de l'antenne. Plus compact, il consomme moins d'énergie et peut même être alimenté par une batterie externe (Powerbank), ce qui en fait le compagnon idéal des professionnels nomades.
+              </p>
+            </section>
+
+            <section className="space-y-6">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">Foire Aux Questions (FAQ) – Vos questions les plus fréquentes</h2>
+              <div className="space-y-4">
+                {starlink?.faq.map((item, idx) => (
+                  <div key={idx} className="bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6">
+                    <h3 className="font-bold text-slate-900 mb-2">{item.q}</h3>
+                    <p className="text-slate-600 leading-relaxed">{item.a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <div className="flex flex-col sm:flex-row gap-3 pt-4">
+              <Button variant="whatsapp" onClick={handleWhatsAppClick}>Demander un devis gratuit sur WhatsApp</Button>
+              <Button variant="outline" onClick={() => setCurrentPath('/services/vente-installation-starlink-abidjan')}>Voir notre offre Starlink</Button>
+            </div>
+          </article>
+        </div>
+      );
+    }
+
     if (pathName === "/abonnements") {
+
        return (
          <div className="min-h-screen bg-slate-50">
            <Breadcrumbs path="/abonnements" navigate={setCurrentPath} />
