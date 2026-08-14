@@ -912,8 +912,8 @@ const AuditSection = ({ navigate }) => {
                 </div>
               </div>
 
-              <Button variant="primary" className="w-full sm:w-auto px-8 py-4 text-lg shadow-xl shadow-red-600/30" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique Gratuit')}>
-                Demander mon Audit Gratuit
+              <Button variant="primary" className="w-full sm:w-auto px-8 py-4 text-lg shadow-xl shadow-red-600/30" onClick={() => navigate('/contact?subject=Demande d\'Audit Informatique')}>
+                Demander mon Audit
               </Button>
             </div>
           </div>
@@ -977,7 +977,7 @@ export default function App() {
       title = "Contactez notre équipe d'experts IT à Abidjan | Entreprise informatique";
       metaDesc = "Contactez notre agence située à Angré Star 14, Abidjan pour vos projets informatiques et demandes d'audit.";
     } else if (pathName === "/abonnements") {
-      title = "Nos Packs d'Infogérance et Audit Gratuit | Entreprise informatique";
+      title = "Nos Packs d'Infogérance et Audit | Entreprise informatique";
       metaDesc = "Découvrez nos abonnements d'infogérance et de maintenance informatique sur mesure pour PME à Abidjan.";
     }
 
