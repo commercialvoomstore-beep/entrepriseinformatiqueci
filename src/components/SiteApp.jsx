@@ -1940,9 +1940,10 @@ export default function App() {
                 <img
                   src={logoEi}
                   alt="Entreprise informatique"
-                  className="h-14 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
-                  width="150"
-                  height="150"
+                  className="h-16 sm:h-20 w-auto mr-3 rounded-lg shadow-sm bg-white p-1 object-contain"
+                  width="512"
+                  height="512"
+
                 />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
