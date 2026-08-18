@@ -6,7 +6,7 @@ import {
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
-import logoEi from '../assets/ei-hd.png';
+import logoEi from '../assets/ei.png';
 
 export const services = [
   { 
@@ -1857,9 +1857,9 @@ export default function App() {
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
-                className="h-14 sm:h-16 lg:h-20 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1.5 object-contain group-hover:scale-105 transition-transform duration-300"
-                width="1200"
-                height="1200"
+                className="h-12 sm:h-14 lg:h-16 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 group-hover:scale-105 transition-transform duration-300"
+                width="150"
+                height="150"
               />
               <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
@@ -1939,9 +1939,9 @@ export default function App() {
                 <img
                   src={logoEi}
                   alt="Entreprise informatique"
-                  className="h-16 w-auto mr-3 rounded-lg shadow-sm bg-white p-1.5 object-contain"
-                  width="1200"
-                  height="1200"
+                  className="h-14 w-auto mr-3 rounded-lg shadow-sm bg-white p-1"
+                  width="150"
+                  height="150"
                 />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
