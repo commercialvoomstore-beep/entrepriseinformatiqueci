@@ -1839,7 +1839,7 @@ export default function App() {
           animation-play-state: paused;
         }
       `}</style>
-      <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-2 px-4 sm:px-6">
+      <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-3 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <a 
             href="tel:+2250501657777" 
@@ -1850,33 +1850,33 @@ export default function App() {
           </a>
         </div>
       </div>
-      <header className="fixed top-8 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+      <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
-            <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-24 sm:h-28 lg:h-32 lg:flex lg:justify-between">
+            <div className="flex items-center shrink-0 cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
-                className="h-14 sm:h-16 lg:h-[72px] w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
+                className="h-16 sm:h-20 lg:h-24 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
                 width="512"
                 height="512"
 
               />
-              <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="shrink-0 leading-tight text-[13px] min-[380px]:text-base sm:text-base lg:text-base xl:text-xl font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
-            <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
+            <nav className="hidden lg:flex items-center space-x-0 xl:space-x-1">
               {mainNav.map((item) => (
-                <div key={item.href} className="relative group px-3 py-2">
+                 <div key={item.href} className="relative group px-1 lg:px-2 py-2">
                   <button 
                     onClick={() => setCurrentPath(item.href)}
-                    className={`text-sm font-bold transition-colors duration-300 whitespace-nowrap flex items-center ${pathName === item.href || (item.href !== '/' && pathName.startsWith(item.href)) ? 'text-red-600' : 'text-slate-600 hover:text-slate-900'}`}
+                    className={`text-xs lg:text-sm font-bold transition-colors duration-300 whitespace-nowrap flex items-center ${pathName === item.href || (item.href !== '/' && pathName.startsWith(item.href)) ? 'text-red-600' : 'text-slate-600 hover:text-slate-900'}`}
                   >
                     {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-1 text-red-500" />}
                     {item.label}
                   </button>
                   {pathName === item.href && (
-                    <span className="absolute bottom-0 left-3 right-3 h-0.5 bg-red-600 rounded-t-full"></span>
+                    <span className="absolute bottom-0 left-1 lg:left-2 right-1 lg:right-2 h-0.5 bg-red-600 rounded-t-full"></span>
                   )}
                 </div>
               ))}
@@ -1893,7 +1893,7 @@ export default function App() {
               <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
                 <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
               </Button>
-              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-4 py-2.5 text-xs xl:text-sm shadow-red-600/40">Demander un audit</Button>
+              <Button variant="primary" onClick={() => setCurrentPath('/contact')} className="px-2 lg:px-3 2xl:px-4 py-2.5 text-xs 2xl:text-sm shadow-red-600/40 whitespace-nowrap"><span className="hidden 2xl:inline">Demander un audit</span><span className="2xl:hidden">Audit</span></Button>
             </div>
 
             <button className="lg:hidden p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl transition-colors" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
@@ -1905,7 +1905,7 @@ export default function App() {
       </header>
 
       {isMobileMenuOpen && (
-        <div className="lg:hidden fixed top-24 sm:top-28 inset-x-0 bottom-0 z-40 bg-white border-t border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 overflow-y-auto">
+        <div className="lg:hidden fixed top-36 sm:top-40 inset-x-0 bottom-0 z-40 bg-white border-t border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 overflow-y-auto">
           {mainNav.map((item) => (
             <button
               key={item.href}
@@ -1928,7 +1928,7 @@ export default function App() {
       )}
 
 
-      <main className="flex-1 flex flex-col relative z-0 pt-24 sm:pt-28 lg:pt-24">
+      <main className="flex-1 flex flex-col relative z-0 pt-36 sm:pt-40 lg:pt-44">
         {renderContent()}
       </main>
 
