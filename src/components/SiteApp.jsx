@@ -1928,7 +1928,7 @@ export default function App() {
       )}
 
 
-      <main className="flex-1 flex flex-col relative z-0 pt-32 sm:pt-36 lg:pt-36">
+      <main className="flex-1 flex flex-col relative z-0 pt-36 sm:pt-40 lg:pt-44">
         {renderContent()}
       </main>
 
