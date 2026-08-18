@@ -1853,7 +1853,7 @@ export default function App() {
       <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-24 sm:h-28 lg:h-32 lg:flex lg:justify-between">
-            <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
+            <div className="flex items-center shrink-0 cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
@@ -1862,7 +1862,7 @@ export default function App() {
                 height="512"
 
               />
-              <span className="shrink-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl lg:text-2xl xl:text-3xl font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="shrink-0 leading-tight text-[13px] min-[380px]:text-base sm:text-lg lg:text-xl xl:text-2xl font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
