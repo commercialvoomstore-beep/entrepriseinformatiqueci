@@ -1852,7 +1852,7 @@ export default function App() {
       </div>
       <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-20 sm:h-24 lg:flex lg:justify-between">
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-24 sm:h-28 lg:h-32 lg:flex lg:justify-between">
             <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
                 src={logoEi}
