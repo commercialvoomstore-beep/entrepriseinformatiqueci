@@ -1857,12 +1857,12 @@ export default function App() {
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
-                className="h-14 sm:h-16 lg:h-[72px] w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
+                className="h-16 sm:h-20 lg:h-24 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
                 width="512"
                 height="512"
 
               />
-              <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
