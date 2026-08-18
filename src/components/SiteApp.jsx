@@ -1857,7 +1857,7 @@ export default function App() {
               <img
                 src={logoEi}
                 alt="Entreprise informatique"
-                className="h-14 sm:h-16 lg:h-20 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
+                className="h-14 sm:h-16 lg:h-[72px] w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
                 width="512"
                 height="512"
 
