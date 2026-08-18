@@ -6,7 +6,7 @@ import {
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
-import logoEi from '../assets/ei.png';
+import logoEi from '../assets/ei-hd.png';
 
 export const services = [
   { 
