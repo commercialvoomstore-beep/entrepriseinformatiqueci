@@ -1839,7 +1839,7 @@ export default function App() {
           animation-play-state: paused;
         }
       `}</style>
-      <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-2 px-4 sm:px-6">
+      <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-3 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <a 
             href="tel:+2250501657777" 
@@ -1850,9 +1850,9 @@ export default function App() {
           </a>
         </div>
       </div>
-      <header className="fixed top-8 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+      <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-16 sm:h-20 lg:flex lg:justify-between">
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-20 sm:h-24 lg:flex lg:justify-between">
             <div className="flex min-w-0 items-center cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
                 src={logoEi}
