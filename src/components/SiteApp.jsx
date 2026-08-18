@@ -1862,7 +1862,7 @@ export default function App() {
                 height="512"
 
               />
-              <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere]">Entreprise<span className="text-red-600"> informatique</span></span>
+              <span className="min-w-0 leading-tight text-[13px] min-[380px]:text-base sm:text-xl lg:text-2xl xl:text-3xl font-extrabold tracking-tight text-slate-900 [overflow-wrap:anywhere] whitespace-nowrap">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
