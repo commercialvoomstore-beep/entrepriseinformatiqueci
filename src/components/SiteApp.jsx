@@ -1867,16 +1867,16 @@ export default function App() {
 
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
               {mainNav.map((item) => (
-                <div key={item.href} className="relative group px-3 py-2">
+                 <div key={item.href} className="relative group px-2 lg:px-3 py-2">
                   <button 
                     onClick={() => setCurrentPath(item.href)}
-                    className={`text-sm font-bold transition-colors duration-300 whitespace-nowrap flex items-center ${pathName === item.href || (item.href !== '/' && pathName.startsWith(item.href)) ? 'text-red-600' : 'text-slate-600 hover:text-slate-900'}`}
+                    className={`text-xs lg:text-sm font-bold transition-colors duration-300 whitespace-nowrap flex items-center ${pathName === item.href || (item.href !== '/' && pathName.startsWith(item.href)) ? 'text-red-600' : 'text-slate-600 hover:text-slate-900'}`}
                   >
                     {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-1 text-red-500" />}
                     {item.label}
                   </button>
                   {pathName === item.href && (
-                    <span className="absolute bottom-0 left-3 right-3 h-0.5 bg-red-600 rounded-t-full"></span>
+                    <span className="absolute bottom-0 left-2 lg:left-3 right-2 lg:right-3 h-0.5 bg-red-600 rounded-t-full"></span>
                   )}
                 </div>
               ))}
