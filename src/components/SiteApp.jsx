@@ -764,7 +764,7 @@ const HeroSlider = ({ navigate }) => {
   ];
 
   const handleWhatsApp = () => {
-    window.open("https://wa.me/2250501657777?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
+    window.open("https://wa.me/2250501667171?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
   };
 
   return (
@@ -1017,7 +1017,7 @@ export default function App() {
 
 
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/2250501657777?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
+    window.open("https://wa.me/2250501667171?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
   };
 
   const renderContent = () => {
@@ -1522,7 +1522,7 @@ export default function App() {
                 </div>
                 <div className="flex items-start">
                   <div className="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mr-5 shrink-0"><Phone className="w-5 h-5 text-red-600" /></div>
-                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Téléphone (Support)</h4><p className="text-slate-600 text-sm sm:text-base">+225 05 01 65 7777</p></div>
+                  <div><h4 className="font-bold text-slate-900 text-base sm:text-lg mb-1">Téléphone (Support)</h4><p className="text-slate-600 text-sm sm:text-base">+225 05 01 66 7171</p></div>
                 </div>
               </div>
             </FadeIn>
@@ -1842,11 +1842,11 @@ export default function App() {
       <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-3 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
           <a 
-            href="tel:+2250501657777" 
+            href="tel:+2250501667171" 
             className="inline-flex items-center font-medium hover:text-red-400 transition-colors"
-            aria-label="Appeler +225 05 01 65 7777"
+            aria-label="Appeler +225 05 01 66 7171"
           >
-            <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> +225 05 01 65 7777
+            <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> +225 05 01 66 7171
           </a>
         </div>
       </div>
@@ -1884,11 +1884,11 @@ export default function App() {
 
             <div className="hidden lg:flex items-center space-x-3">
               <a 
-                href="tel:+2250501657777" 
+                href="tel:+2250501667171" 
                 className="inline-flex items-center justify-center font-bold text-sm xl:text-sm text-slate-700 hover:text-red-600 transition-colors whitespace-nowrap"
-                aria-label="Appeler +225 05 01 65 7777"
+                aria-label="Appeler +225 05 01 66 7171"
               >
-                <Phone className="w-4 h-4 mr-1.5 shrink-0" /> +225 05 01 65 7777
+                <Phone className="w-4 h-4 mr-1.5 shrink-0" /> +225 05 01 66 7171
               </a>
               <Button variant="whatsapp" onClick={handleWhatsAppClick} className="px-3.5 py-2.5 text-xs xl:text-sm flex items-center">
                 <MessageCircle className="w-4 h-4 mr-1.5 shrink-0" /> WhatsApp
@@ -1972,7 +1972,7 @@ export default function App() {
               <h4 className="text-white font-bold mb-6 uppercase tracking-wider text-sm">Contactez-nous</h4>
               <ul className="space-y-4 text-sm text-slate-400 font-medium">
                 <li className="flex items-start"><MapPin className="w-5 h-5 mr-3 text-red-600 shrink-0 mt-0.5" /> Angré Star 14, Abidjan, Côte d'Ivoire</li>
-                <li className="flex items-center"><Phone className="w-5 h-5 mr-3 text-red-600 shrink-0" /> +225 05 01 65 7777</li>
+                <li className="flex items-center"><Phone className="w-5 h-5 mr-3 text-red-600 shrink-0" /> +225 05 01 66 7171</li>
                 <li className="flex items-start"><Mail className="w-5 h-5 mr-3 mt-0.5 text-red-600 shrink-0" /> <a href="mailto:contact@entrepriseinformatique.ci" className="hover:text-white transition-colors break-all">contact@entrepriseinformatique.ci</a></li>
               </ul>
             </div>
