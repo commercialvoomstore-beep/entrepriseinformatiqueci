@@ -56,7 +56,7 @@ function PlanDuSite() {
               ))}
             </nav>
             <a
-              href="https://wa.me/2250501657777"
+              href="https://wa.me/2250501667171"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-md bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700 transition-colors"
@@ -165,11 +165,11 @@ function PlanDuSite() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <a
-                href="tel:+2250501657777"
+                href="tel:+2250501667171"
                 className="flex items-center gap-3 text-slate-700 hover:text-red-600 transition-colors"
               >
                 <Phone className="w-5 h-5 text-red-600" />
-                <span>+225 05 01 65 7777</span>
+                <span>+225 05 01 66 7171</span>
               </a>
               <a
                 href="mailto:contact@entrepriseinformatique.ci"

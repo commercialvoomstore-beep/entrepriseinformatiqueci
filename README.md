@@ -32,7 +32,7 @@ L'application est une **Single Page Application (SPA)** React avec un routage c�
 | **Vite 8** | Bundler et serveur de développement |
 | **Lucide React** | Icônes vectorielles |
 | **FormSubmit.co** | Envoi des emails du formulaire de contact vers `contact@entrepriseinformatique.ci` |
-| **WhatsApp API** | Boutons de contact direct via `wa.me/2250501657777` |
+| **WhatsApp API** | Boutons de contact direct via `wa.me/2250501667171` |
 | **Unsplash / Pinimg** | Images d'illustration (CDN) |
 | **TanStack Query** | Gestion des données côté client (fourni par le template) |
 
@@ -103,7 +103,7 @@ Le site utilise un **router côté client** (`window.history.pushState`) combin�
 
 ### 5.1 Header et navigation
 
-- **Barre supérieure fixe** : numéro de téléphone `+225 05 01 65 7777` (15 px sur mobile, 14 px sur desktop).
+- **Barre supérieure fixe** : numéro de téléphone `+225 05 01 66 7171` (15 px sur mobile, 14 px sur desktop).
 - **Header fixe** sur desktop, mobile et tablette, avec fond blanc et `backdrop-blur`.
 - **Menu mobile plein écran** (hauteur 100 %, fond blanc, z-index isolé) pour éviter les problèmes de transparence.
 - **Navigation principale** : Accueil, Nos Offres, Nos Services, L'entreprise, Contact.
@@ -181,7 +181,7 @@ Autorise tous les robots majeurs (Googlebot, Bingbot, Twitter, Facebook) et poin
 ### 6.4 Référencement local
 
 - Adresse répétée : **Angré Star 14, Abidjan, Côte d'Ivoire**.
-- Numéro de téléphone local : **+225 05 01 65 7777**.
+- Numéro de téléphone local : **+225 05 01 66 7171**.
 - Email : **contact@entrepriseinformatique.ci**.
 - Contenu optimisé pour les requêtes locales : "Abidjan", "Côte d'Ivoire", "Angré Star 14".
 
@@ -276,9 +276,9 @@ Pour un hébergement Apache classique :
 
 - **Nom** : Entreprise informatique
 - **Adresse** : Angré Star 14, Abidjan, Côte d'Ivoire
-- **Téléphone** : +225 05 01 65 7777
+- **Téléphone** : +225 05 01 66 7171
 - **Email** : contact@entrepriseinformatique.ci
-- **WhatsApp** : +225 05 01 65 7777 (via `wa.me/2250501657777`)
+- **WhatsApp** : +225 05 01 66 7171 (via `wa.me/2250501667171`)
 
 ---
 
