@@ -1450,7 +1450,7 @@ export default function App() {
 
 
         return (
-          <form className="space-y-6" action="https://formsubmit.co/contact@entrepriseinformatique.ci" method="POST" onSubmit={handleSubmit}>
+          <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label className="text-sm font-semibold text-slate-900">Prénom</label>
