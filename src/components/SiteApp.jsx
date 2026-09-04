@@ -1406,29 +1406,25 @@ export default function App() {
           setIsSending(true);
           const { firstName, lastName, company, email, subject, message } = formData;
           try {
-            const res = await fetch('https://formsubmit.co/ajax/contact@entrepriseinformatique.ci', {
+            const res = await fetch('/api/public/contact', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
               body: JSON.stringify({
-                _subject: `[Site web] ${subject}`,
-                _template: 'table',
-                _captcha: 'false',
-                _replyto: email,
-                _autoresponse: `Bonjour ${firstName}, nous avons bien reçu votre demande. Notre équipe vous recontacte très rapidement. — Entreprise informatique, Angré Star 14, Abidjan · +225 05 01 66 7171`,
-
-                Nom: `${firstName} ${lastName}`,
-                Email: email,
-                Entreprise: company,
-                Besoin: subject,
-                Message: message
+                firstName,
+                lastName,
+                company,
+                email,
+                subject,
+                message
               })
             });
-            const data = await res.json();
-            if (res.ok && (data.success === true || data.success === 'true')) {
+            const data = await res.json().catch(() => ({}));
+            if (res.ok && data.success === true) {
               setIsSubmitted(true);
             } else {
               setErrorMsg(data.message || "L'envoi a échoué. Merci de réessayer.");
             }
+
           } catch (err) {
             setErrorMsg("Impossible d'envoyer le message. Vérifiez votre connexion et réessayez.");
           } finally {
@@ -1454,7 +1450,7 @@ export default function App() {
 
 
         return (
-          <form className="space-y-6" action="https://formsubmit.co/contact@entrepriseinformatique.ci" method="POST" onSubmit={handleSubmit}>
+          <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label className="text-sm font-semibold text-slate-900">Prénom</label>
