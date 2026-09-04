@@ -64,11 +64,16 @@ export const Route = createFileRoute('/api/public/contact')({
           })
         } catch (error) {
           console.error('contact notification failed', error)
-          return Response.json(
-            { success: false, message: "L'envoi a échoué. Merci de réessayer." },
-            { status: 502 },
-          )
+          const code = (error as { code?: string })?.code
+          const pending = code === 'domain_not_verified' || code === 'emails_disabled'
+          return Response.json({
+            success: false,
+            message: pending
+              ? "L'envoi automatique n'est pas encore actif. Merci de nous écrire à contact@entrepriseinformatique.ci ou par WhatsApp au +225 05 01 66 7171."
+              : "L'envoi a échoué. Merci de réessayer ou de nous écrire à contact@entrepriseinformatique.ci.",
+          })
         }
+
 
         try {
           await sendTemplateEmail('contact-confirmation', email, {
