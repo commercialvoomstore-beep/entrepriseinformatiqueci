@@ -57,7 +57,7 @@ const Email = ({ firstName, lastName, company, email, subject, message }: Props)
 export const template = {
   component: Email,
   subject: (data: Record<string, any>) =>
-    `[Site web] ${data?.subject || 'Nouvelle demande de contact'}`,
+    `[Site web] ${data?.['subject'] || 'Nouvelle demande de contact'}`,
   displayName: 'Notification de contact (interne)',
   previewData: {
     firstName: 'Jean',
