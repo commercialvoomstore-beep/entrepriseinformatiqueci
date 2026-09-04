@@ -1413,6 +1413,9 @@ export default function App() {
                 _subject: `[Site web] ${subject}`,
                 _template: 'table',
                 _captcha: 'false',
+                _replyto: email,
+                _autoresponse: `Bonjour ${firstName}, nous avons bien reçu votre demande. Notre équipe vous recontacte très rapidement. — Entreprise informatique, Angré Star 14, Abidjan · +225 05 01 66 7171`,
+
                 Nom: `${firstName} ${lastName}`,
                 Email: email,
                 Entreprise: company,
