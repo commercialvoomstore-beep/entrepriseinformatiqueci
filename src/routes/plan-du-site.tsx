@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Mail, Phone, MessageCircle, ArrowRight } from "lucide-react";
 // @ts-expect-error - JSX source file without types
 import { services, articles } from "../components/SiteApp.jsx";
+import { buildHeadForPath } from "../lib/seo-meta";
 
 export const Route = createFileRoute("/plan-du-site")({
   head: () => buildHeadForPath("/plan-du-site"),
