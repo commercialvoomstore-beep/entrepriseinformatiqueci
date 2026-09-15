@@ -7,7 +7,7 @@ export interface PageSeo {
   title: string;
   description: string;
   type: "website" | "article";
-  image?: string;
+  image?: string | undefined;
 }
 
 const STATIC_PAGES: Record<string, PageSeo> = {
