@@ -2,27 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Mail, Phone, MessageCircle, ArrowRight } from "lucide-react";
 // @ts-expect-error - JSX source file without types
 import { services, articles } from "../components/SiteApp.jsx";
+import { buildHeadForPath } from "../lib/seo-meta";
 
 export const Route = createFileRoute("/plan-du-site")({
-  head: () => ({
-    meta: [
-      { title: "Plan du site — Entreprise informatique | Abidjan" },
-      {
-        name: "description",
-        content:
-          "Plan du site complet d'Entreprise informatique : accédez rapidement à toutes nos pages de services, abonnements, articles et contact à Abidjan, Côte d'Ivoire.",
-      },
-      { property: "og:title", content: "Plan du site — Entreprise informatique | Abidjan" },
-      {
-        property: "og:description",
-        content:
-          "Plan du site complet d'Entreprise informatique à Abidjan.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "robots", content: "index, follow" },
-    ],
-  }),
+  head: () => buildHeadForPath("/plan-du-site"),
   component: PlanDuSite,
 });
 
