@@ -225,6 +225,7 @@ export function buildHeadForPath(pathname: string) {
   const meta: Array<Record<string, string>> = [
     { title: seo.title },
     { name: "description", content: seo.description },
+    { name: "keywords", content: SEO_KEYWORDS_CONTENT },
     { property: "og:title", content: seo.title },
     { property: "og:description", content: seo.description },
     { property: "og:type", content: seo.type },
