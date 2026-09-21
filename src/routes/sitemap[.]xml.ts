@@ -34,10 +34,20 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
         ];
 
+        // Date du lundi de la semaine en cours : le sitemap change une fois par semaine,
+        // ce qui signale à Google un contenu rafraîchi chaque semaine.
+        const now = new Date();
+        const monday = new Date(
+          Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()),
+        );
+        monday.setUTCDate(monday.getUTCDate() - ((monday.getUTCDay() + 6) % 7));
+        const lastmod = monday.toISOString().slice(0, 10);
+
         const urls = entries.map((e) =>
           [
             `  <url>`,
             `    <loc>${BASE_URL}${e.path}</loc>`,
+            `    <lastmod>${lastmod}</lastmod>`,
             e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
             e.priority ? `    <priority>${e.priority}</priority>` : null,
             `  </url>`,
