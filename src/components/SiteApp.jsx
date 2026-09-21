@@ -1930,7 +1930,7 @@ export default function App() {
       <main className="flex-1 flex flex-col relative z-0 pt-36 sm:pt-40 lg:pt-44">
         {renderContent()}
 
-        {(pathName === '/' || pathName === '/services') && (
+        {(pathName === '/services' || pathName === '/a-propos') && (
           <section className="bg-slate-50 border-t border-slate-200 py-14 sm:py-16">
             <div className="max-w-5xl mx-auto px-4 sm:px-6">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 tracking-tight">
