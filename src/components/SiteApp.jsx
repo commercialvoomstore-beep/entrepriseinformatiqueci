@@ -1929,6 +1929,46 @@ export default function App() {
 
       <main className="flex-1 flex flex-col relative z-0 pt-36 sm:pt-40 lg:pt-44">
         {renderContent()}
+
+        {(pathName === '/' || pathName === '/services') && (
+          <section className="bg-slate-50 border-t border-slate-200 py-14 sm:py-16">
+            <div className="max-w-5xl mx-auto px-4 sm:px-6">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 tracking-tight">
+                Entreprise informatique à Abidjan : services informatiques, maintenance et infogérance
+              </h2>
+              <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+                <p>
+                  Vous cherchez une <strong>entreprise informatique</strong> fiable ou une <strong>entreprise informatique à Abidjan</strong> proche de vous ?
+                  Entreprise informatique est une <strong>société informatique</strong> ivoirienne (SSII ivoirienne) et un <strong>prestataire de service informatique</strong>
+                  basé à Angré Star 14. Nous intervenons comme <strong>entreprise de services informatiques</strong>, <strong>entreprise de service numérique</strong>,
+                  <strong> intégrateur informatique</strong> et <strong>fournisseur IT</strong> pour les PME, administrations, écoles et commerces en Côte d'Ivoire.
+                </p>
+                <p>
+                  Nos <strong>services informatiques</strong> couvrent l'<strong>assistance informatique</strong>, le <strong>support informatique</strong> et le
+                  <strong> support technique informatique</strong>, le <strong>dépannage informatique</strong> et la <strong>réparation d'ordinateur</strong> —
+                  si vous cherchez un <strong>réparateur d'ordinateur autour de moi</strong> ou un <strong>magasin informatique autour de moi</strong>, nos
+                  techniciens informatiques se déplacent dans tout Abidjan.
+                </p>
+                <p>
+                  Nous sommes aussi une <strong>entreprise de maintenance informatique</strong> : contrats de <strong>maintenance informatique</strong>,
+                  <strong> infogérance informatique</strong>, supervision du <strong>système informatique</strong> et gestion complète de votre parc.
+                  En tant qu'<strong>entreprise de cybersécurité</strong>, nous sécurisons vos données, vos e-mails et vos sauvegardes.
+                </p>
+                <p>
+                  Côté <strong>réseau informatique</strong>, nous concevons et déployons vos <strong>réseaux informatiques</strong> et votre infrastructure :
+                  câblage, Wi-Fi professionnel, téléphonie IP, Starlink et salles serveurs. Une véritable <strong>entreprise infrastructure réseau</strong> et
+                  <strong> entreprise de technologie</strong> à votre service, pour un <strong>usage professionnel</strong> exigeant.
+                </p>
+                <p>
+                  Besoin d'un <strong>informaticien à Abidjan</strong>, d'un <strong>technicien informatique</strong> ou d'un <strong>spécialiste informatique</strong> ?
+                  Que vous cherchiez une <strong>solution informatique</strong> ponctuelle, des <strong>solutions informatiques</strong> complètes,
+                  une <strong>prestation IT</strong> récurrente ou un stage en entreprise informatique, contactez-nous au
+                  <a href="tel:+2250501667171" className="text-red-600 font-bold hover:underline"> +225 05 01 66 7171</a>.
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
       </main>
 
       <footer className="bg-slate-950 text-slate-300 pt-16 sm:pt-20 pb-10 border-t border-slate-800">
