@@ -3,7 +3,7 @@ import type {} from "@tanstack/react-start";
 // @ts-expect-error - JSX source file without types
 import { services, articles } from "../components/SiteApp.jsx";
 
-const BASE_URL = "https://entrepriseinformatique.ci";
+const BASE_URL = "https://www.entrepriseinformatique.ci";
 
 interface SitemapEntry {
   path: string;
@@ -34,10 +34,20 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
         ];
 
+        // Date du lundi de la semaine en cours : le sitemap change une fois par semaine,
+        // ce qui signale à Google un contenu rafraîchi chaque semaine.
+        const now = new Date();
+        const monday = new Date(
+          Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()),
+        );
+        monday.setUTCDate(monday.getUTCDate() - ((monday.getUTCDay() + 6) % 7));
+        const lastmod = monday.toISOString().slice(0, 10);
+
         const urls = entries.map((e) =>
           [
             `  <url>`,
             `    <loc>${BASE_URL}${e.path}</loc>`,
+            `    <lastmod>${lastmod}</lastmod>`,
             e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
             e.priority ? `    <priority>${e.priority}</priority>` : null,
             `  </url>`,

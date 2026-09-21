@@ -1,7 +1,7 @@
 // @ts-expect-error - JSX source file without types
 import { services, articles } from "../components/SiteApp.jsx";
 
-export const BASE_URL = "https://entrepriseinformatique.ci";
+export const BASE_URL = "https://www.entrepriseinformatique.ci";
 
 export interface PageSeo {
   title: string;
