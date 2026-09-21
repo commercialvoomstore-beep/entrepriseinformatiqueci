@@ -41,12 +41,6 @@ const STATIC_PAGES: Record<string, PageSeo> = {
       "Contactez Entreprise informatique à Angré Star 14, Abidjan : +225 05 01 66 7171, contact@entrepriseinformatique.ci ou WhatsApp. Réponse rapide et devis gratuit.",
     type: "website",
   },
-  "/plan-du-site": {
-    title: "Plan du site — Entreprise informatique | Abidjan",
-    description:
-      "Plan du site complet d'Entreprise informatique : services, abonnements, articles et contact à Abidjan, Côte d'Ivoire.",
-    type: "website",
-  },
 };
 
 type ServiceEntry = {
