@@ -3,7 +3,7 @@ import type {} from "@tanstack/react-start";
 // @ts-expect-error - JSX source file without types
 import { services, articles } from "../components/SiteApp.jsx";
 
-const BASE_URL = "https://entrepriseinformatique.ci";
+const BASE_URL = "https://www.entrepriseinformatique.ci";
 
 interface SitemapEntry {
   path: string;
