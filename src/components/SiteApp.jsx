@@ -222,8 +222,8 @@ export const services = [
     desc: "Migration fluide et gestion de vos environnements cloud.", 
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80", 
     alt: "migration cloud entreprise abidjan",
-    seoTitle: "Cloud & Microsoft 365 à Abidjan | Migration | Entreprise informatique",
-    seoDesc: "Migration Exchange Online, Teams, SharePoint, MFA et hébergement Azure pour entreprises à Abidjan. Cloud sécurisé et demander un audit.",
+    seoTitle: "Offres Microsoft 365 & Cloud à Abidjan | Entreprise informatique",
+    seoDesc: "Licences Microsoft 365 Business Basic, Apps for business, Standard et Premium sur devis à Abidjan, avec migration Exchange Online, Teams et SharePoint.",
     longDesc: "À l'ère du travail hybride et de la mobilité, la flexibilité et l'accessibilité de vos outils de travail sont des facteurs clés de succès. Spécialiste de la migration Cloud et Microsoft 365 basé à Angré Star 14, Abidjan, Entreprise informatique simplifie et sécurise votre transition numérique.",
     contentIntro: "Boostez la productivité et la mobilité de vos équipes. Nous gérons de bout en bout la migration de votre messagerie vers Exchange Online, la configuration de Teams et de SharePoint, ainsi que la sécurisation des accès de vos collaborateurs, où qu'ils travaillent.",
     features: [
@@ -871,6 +871,43 @@ const PricingSection = ({ navigate }) => {
     </div>
   );
 };
+
+const M365_OFFERS = [
+  { name: "Microsoft 365 Business Basic", apps: ["Word", "Excel", "PowerPoint", "Outlook", "Exchange", "OneDrive", "SharePoint"], features: ["Applications Office en version web et mobile uniquement", "Messagerie professionnelle Exchange", "1 To de stockage OneDrive par utilisateur", "Collaboration et partage de documents"] },
+  { name: "Microsoft 365 Apps for business", apps: ["Word", "Excel", "PowerPoint", "Outlook", "OneDrive"], features: ["Applications Office de bureau installables", "Jusqu'à 5 PC/Mac, 5 tablettes et 5 smartphones par utilisateur", "1 To de stockage OneDrive par utilisateur", "Sans boîte mail Exchange ni Teams"] },
+  { name: "Microsoft 365 Business Standard", apps: ["Word", "Excel", "PowerPoint", "Outlook", "Exchange", "OneDrive", "SharePoint"], features: ["Applications Office de bureau, web et mobiles", "Messagerie professionnelle Exchange", "Webinaires et outils de rendez-vous clients", "1 To de stockage OneDrive par utilisateur"] },
+  { name: "Microsoft 365 Business Premium", apps: ["Word", "Excel", "PowerPoint", "Outlook", "Exchange", "Intune", "Defender"], features: ["Toutes les fonctionnalités de Business Standard", "Protection avancée contre les cybermenaces", "Gestion et sécurisation des appareils", "Contrôle des accès et protection des données"] },
+];
+
+const Microsoft365Offers = ({ navigate }) => (
+  <section className="not-prose py-4">
+    <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3">Choisissez l'offre Microsoft 365 adaptée à votre entreprise</h2>
+    <p className="text-slate-600 mb-8">Plusieurs formules et durées d'engagement sont possibles : demandez un devis personnalisé selon votre nombre d'utilisateurs.</p>
+    <div className="grid sm:grid-cols-2 gap-6">
+      {M365_OFFERS.map((o) => (
+        <div key={o.name} className="flex flex-col bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm">
+          <div className="bg-red-600 text-white font-bold px-5 py-4 text-lg">{o.name}</div>
+          <div className="flex flex-col flex-1 p-5">
+            <ul className="space-y-3 mb-5">
+              {o.features.map((f) => (
+                <li key={f} className="flex items-start text-slate-700 text-sm">
+                  <CheckCircle2 className="w-5 h-5 text-red-600 mr-3 shrink-0" /><span>{f}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="flex flex-wrap gap-2 mb-6">
+              {o.apps.map((a) => <span key={a} className="text-xs font-semibold bg-slate-100 text-slate-700 rounded-full px-3 py-1">{a}</span>)}
+            </div>
+            <div className="mt-auto">
+              <Button variant="primary" onClick={() => navigate(`/contact?subject=${encodeURIComponent(`Devis ${o.name}`)}`)}>Demander un devis</Button>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+    <p className="text-xs text-slate-500 mt-4">La disponibilité de Teams dépend de la variante de licence choisie.</p>
+  </section>
+);
 
 const AuditSection = ({ navigate }) => {
   return (
@@ -1695,6 +1732,8 @@ export default function App() {
                 )}
               </div>
             ))}
+
+            {serviceMatch.href === "/services/cloud-microsoft-365" && <Microsoft365Offers navigate={setCurrentPath} />}
             
             <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
               <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
