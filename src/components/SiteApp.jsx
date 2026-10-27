@@ -1002,6 +1002,7 @@ export default function App() {
   const [currentPath, setCurrentPathState] = useState(getBrowserPath);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesMenuOpen, setIsServicesMenuOpen] = useState(false);
+  const [hoveredCategory, setHoveredCategory] = useState(null);
   const [isMobileServicesOpen, setIsMobileServicesOpen] = useState(false);
   const allServices = React.useMemo(() => [...services, ...extraServices], []);
 
@@ -1963,7 +1964,7 @@ export default function App() {
         </div>
       </div>
       <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative" onMouseLeave={() => setIsServicesMenuOpen(false)}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative" onMouseLeave={() => { setIsServicesMenuOpen(false); setHoveredCategory(null); }}>
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-24 sm:h-28 lg:h-32 lg:flex lg:justify-between">
             <div className="flex items-center shrink-0 cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
@@ -1984,7 +1985,7 @@ export default function App() {
                  <div
                    key={item.href}
                    className="relative group px-1 lg:px-2 py-2"
-                   onMouseEnter={() => setIsServicesMenuOpen(isServices)}
+                   onMouseEnter={() => { setIsServicesMenuOpen(isServices); if (!isServices) setHoveredCategory(null); }}
                  >
                   <button
                     onClick={() => setCurrentPath(item.href)}
@@ -2028,26 +2029,53 @@ export default function App() {
               className="hidden lg:block absolute left-0 right-0 top-full pt-3 z-50"
               onMouseEnter={() => setIsServicesMenuOpen(true)}
             >
-              <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl p-6 xl:p-8 grid grid-cols-[1.3fr_1fr] gap-8">
-                <div>
-                  <div className="flex items-center justify-between mb-4">
+              <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl overflow-hidden grid grid-cols-[minmax(0,340px)_1fr]">
+                {/* Volet gauche : services généraux + catégories */}
+                <div className="p-6 xl:p-7 border-r border-slate-100 max-h-[70vh] overflow-y-auto">
+                  <div className="flex items-center justify-between mb-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Nos services</span>
                     <button
                       onClick={() => { setCurrentPath('/services'); setIsServicesMenuOpen(false); }}
                       className="text-xs font-bold text-red-600 hover:text-red-700 inline-flex items-center"
                     >
-                      Tous nos services <ArrowRight className="w-3.5 h-3.5 ml-1" />
+                      Tout voir <ArrowRight className="w-3.5 h-3.5 ml-1" />
                     </button>
                   </div>
-                  <div className="grid grid-cols-2 gap-1 max-h-[60vh] overflow-y-auto pr-1">
+
+                  <div className="space-y-0.5">
+                    {serviceCategories.map((cat) => {
+                      const isActive = hoveredCategory === cat.name;
+                      return (
+                        <button
+                          key={cat.name}
+                          onMouseEnter={() => setHoveredCategory(cat.name)}
+                          onClick={() => { setCurrentPath(cat.pillarHref); setIsServicesMenuOpen(false); }}
+                          className={`w-full flex items-center justify-between gap-3 p-2.5 rounded-xl text-left transition-colors ${isActive ? 'bg-red-50' : 'hover:bg-slate-50'}`}
+                        >
+                          <span className="flex items-center gap-3 min-w-0">
+                            <span className={`w-9 h-9 rounded-lg flex items-center justify-center shrink-0 transition-colors ${isActive ? 'bg-red-600' : 'bg-red-50'}`}>
+                              <Server className={`w-4 h-4 transition-colors ${isActive ? 'text-white' : 'text-red-600'}`} />
+                            </span>
+                            <span className={`text-sm font-bold leading-tight transition-colors ${isActive ? 'text-red-600' : 'text-slate-800'}`}>{cat.name}</span>
+                          </span>
+                          <ChevronRight className={`w-4 h-4 shrink-0 transition-colors ${isActive ? 'text-red-600' : 'text-slate-300'}`} />
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <div className="my-3 border-t border-slate-100" />
+
+                  <div className="grid grid-cols-1 gap-0.5">
                     {services.filter((s) => !categoryHrefs.includes(s.href)).map((s) => (
                       <button
                         key={s.href}
+                        onMouseEnter={() => setHoveredCategory(null)}
                         onClick={() => { setCurrentPath(s.href); setIsServicesMenuOpen(false); }}
                         className="group/item flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 text-left transition-colors"
                       >
-                        <span className="w-9 h-9 rounded-lg bg-red-50 flex items-center justify-center shrink-0 group-hover/item:bg-red-600 transition-colors">
-                          <s.icon className="w-4 h-4 text-red-600 group-hover/item:text-white transition-colors" />
+                        <span className="w-9 h-9 rounded-lg bg-slate-100 flex items-center justify-center shrink-0 group-hover/item:bg-red-600 transition-colors">
+                          <s.icon className="w-4 h-4 text-slate-500 group-hover/item:text-white transition-colors" />
                         </span>
                         <span className="text-sm font-bold text-slate-800 group-hover/item:text-red-600 transition-colors leading-tight">{s.label}</span>
                       </button>
@@ -2055,29 +2083,48 @@ export default function App() {
                   </div>
                 </div>
 
-                {serviceCategories.map((cat) => (
-                  <div key={cat.name} className="border-l border-slate-100 pl-6 xl:pl-8">
-                    <button
-                      onClick={() => { setCurrentPath(cat.pillarHref); setIsServicesMenuOpen(false); }}
-                      className="group/cat flex items-center justify-between w-full mb-4 text-left"
-                    >
-                      <span className="text-sm font-extrabold text-slate-900 group-hover/cat:text-red-600 transition-colors">{cat.name}</span>
-                      <ArrowRight className="w-4 h-4 text-red-600 shrink-0" />
-                    </button>
-                    <div className="grid grid-cols-1 gap-0.5 max-h-[60vh] overflow-y-auto pr-1">
-                      {cat.items.map((s) => (
+                {/* Volet droit : sous-pages de la catégorie survolée */}
+                <div className="p-6 xl:p-8 bg-slate-50/60 max-h-[70vh] overflow-y-auto">
+                  {(() => {
+                    const activeCat = serviceCategories.find((c) => c.name === hoveredCategory);
+                    if (!activeCat) {
+                      return (
+                        <div className="h-full min-h-[220px] flex flex-col items-center justify-center text-center px-6">
+                          <div className="w-12 h-12 rounded-2xl bg-white border border-slate-200 flex items-center justify-center mb-4 shadow-sm">
+                            <Server className="w-6 h-6 text-red-500" />
+                          </div>
+                          <p className="text-sm font-semibold text-slate-500 max-w-xs">Survolez une catégorie à gauche pour afficher ses pages.</p>
+                        </div>
+                      );
+                    }
+                    return (
+                      <div>
                         <button
-                          key={s.href}
-                          onClick={() => { setCurrentPath(s.href); setIsServicesMenuOpen(false); }}
-                          className="group/item flex items-center gap-2.5 py-2 px-2.5 rounded-lg hover:bg-slate-50 text-left transition-colors"
+                          onClick={() => { setCurrentPath(activeCat.pillarHref); setIsServicesMenuOpen(false); }}
+                          className="group/head flex items-center justify-between w-full mb-5 text-left"
                         >
-                          <s.icon className="w-4 h-4 text-slate-400 group-hover/item:text-red-600 transition-colors shrink-0" />
-                          <span className="text-[13px] font-semibold text-slate-700 group-hover/item:text-red-600 transition-colors leading-tight">{s.label}</span>
+                          <span>
+                            <span className="block text-base font-extrabold text-slate-900 group-hover/head:text-red-600 transition-colors">{activeCat.name}</span>
+                            <span className="block text-xs text-slate-500 mt-0.5">Voir la page catégorie</span>
+                          </span>
+                          <ArrowRight className="w-4 h-4 text-red-600 shrink-0" />
                         </button>
-                      ))}
-                    </div>
-                  </div>
-                ))}
+                        <div className="grid grid-cols-2 gap-1">
+                          {activeCat.items.map((s) => (
+                            <button
+                              key={s.href}
+                              onClick={() => { setCurrentPath(s.href); setIsServicesMenuOpen(false); }}
+                              className="group/item flex items-center gap-2.5 py-2 px-2.5 rounded-lg hover:bg-white hover:shadow-sm text-left transition-all"
+                            >
+                              <s.icon className="w-4 h-4 text-slate-400 group-hover/item:text-red-600 transition-colors shrink-0" />
+                              <span className="text-[13px] font-semibold text-slate-700 group-hover/item:text-red-600 transition-colors leading-tight">{s.label}</span>
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    );
+                  })()}
+                </div>
               </div>
             </div>
           )}
