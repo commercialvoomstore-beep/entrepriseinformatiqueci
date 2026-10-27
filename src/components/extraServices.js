@@ -5,7 +5,7 @@ import {
   Camera, Cctv, Video, Eye, MapPin, HardDrive, MonitorDot,
   Lock, SatelliteDish,
   Fingerprint, KeyRound, CreditCard, ScanFace, DoorClosed,
-  Siren, AlertTriangle, Home, ShieldAlert, Scan, Antenna,
+  Siren, AlertTriangle, Home, ShieldAlert, Scan, Antenna, ShieldCheck,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
