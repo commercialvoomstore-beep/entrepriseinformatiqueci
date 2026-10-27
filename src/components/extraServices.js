@@ -1,6 +1,7 @@
 import {
   Server, Network, Wifi, Cable, Waypoints, Boxes, Share2,
   Settings, Wrench, Zap,
+  PhoneCall, Phone, PhoneForwarded, Radio, Building2, Globe, Headset,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -15,6 +16,8 @@ const IMG_HARDWARE = "https://images.unsplash.com/photo-1593640408182-31c70c8268
 const IMG_MAINTENANCE = "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=800&q=80";
 const IMG_TECH = "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80";
 const IMG_DESK = "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80";
+const IMG_VOIP = "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80";
+const IMG_SUPPORT = "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80";
 
 export const extraServices = [
   {
@@ -380,6 +383,266 @@ export const extraServices = [
       { q: "Qu'est-ce qu'un SLA dans la maintenance réseau ?", a: "Un SLA (engagement de niveau de service) définit contractuellement des délais de prise en charge et de résolution selon la criticité de l'incident, pour garantir une réactivité claire et mesurable." },
       { q: "Intervenez-vous sur un réseau que vous n'avez pas installé ?", a: "Oui. Nous réalisons d'abord un audit pour documenter l'existant, puis nous assurons la maintenance et la supervision de votre réseau, même s'il a été installé par un autre prestataire." }
     ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Téléphonie IP",
+    pageTitle: "Téléphonie IP pour Entreprises à Abidjan : Communications Modernes",
+    href: "/services/telephonie-ip-professionnelle",
+    icon: PhoneCall,
+    desc: "Déploiement de la téléphonie IP pour des communications d'entreprise modernes et économiques.",
+    image: IMG_VOIP,
+    alt: "telephonie ip entreprise abidjan",
+    seoTitle: "Téléphonie IP pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Déploiement de téléphonie IP pour entreprises à Abidjan : standard moderne, mobilité, intégration métier et coûts réduits. Demander un audit.",
+    longDesc: "La téléphonie IP remplace les lignes classiques par des communications qui passent par votre réseau informatique, pour plus de fonctions et des coûts réduits. Spécialiste de la téléphonie IP à Abidjan et basé à Angré Star 14, Entreprise informatique déploie des solutions fiables et évolutives pour les entreprises de Côte d'Ivoire.",
+    contentIntro: "Nous concevons et mettons en service votre téléphonie IP de bout en bout : standard, postes, mobilité et intégration à vos outils, avec une qualité d'appel maîtrisée sur votre réseau.",
+    features: [
+      "Standard téléphonique moderne — accueil, menus vocaux, files d'attente et renvois intelligents pour une image professionnelle.",
+      "Mobilité des collaborateurs — joignables sur poste fixe, mobile ou softphone, au bureau comme en télétravail.",
+      "Réduction des coûts — appels inter-sites gratuits et tarifs optimisés par rapport aux lignes traditionnelles.",
+      "Qualité de service garantie — réseau configuré (QoS) pour des appels nets et stables."
+    ],
+    faq: [
+      { q: "Qu'est-ce que la téléphonie IP ?", a: "La téléphonie IP permet de passer les appels via le réseau informatique et Internet plutôt que par les lignes téléphoniques classiques, en ajoutant des fonctions avancées (renvois, menus vocaux, messagerie unifiée) et en réduisant les coûts." },
+      { q: "Faut-il changer tout le matériel pour passer à la téléphonie IP ?", a: "Pas forcément. On peut réutiliser une partie de l'existant et combiner postes IP, softphones sur ordinateur et applications mobiles. Un audit détermine ce qui est conservable et ce qui doit évoluer." },
+      { q: "La téléphonie IP est-elle fiable en Côte d'Ivoire ?", a: "Oui, à condition d'un réseau bien dimensionné et d'une connexion Internet adaptée, idéalement avec un lien de secours. Nous configurons la qualité de service pour prioriser la voix et garantir des appels stables." },
+      { q: "Peut-on garder ses numéros actuels ?", a: "Dans la plupart des cas, les numéros existants peuvent être conservés via la portabilité auprès de l'opérateur, afin de ne rien changer pour vos clients." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Téléphonie VoIP",
+    pageTitle: "Téléphonie VoIP : Voix sur IP pour Entreprises à Abidjan",
+    href: "/services/telephonie-voip",
+    icon: Phone,
+    desc: "Solutions VoIP (Voix sur IP) pour des communications flexibles et à faible coût.",
+    image: IMG_CLOUD,
+    alt: "telephonie voip abidjan",
+    seoTitle: "Téléphonie VoIP à Abidjan | Entreprise informatique",
+    seoDesc: "Téléphonie VoIP pour entreprises à Abidjan : voix sur IP, softphones, visioconférence et intégration. Communications flexibles et économiques. Demander un audit.",
+    longDesc: "La VoIP (Voix sur IP) transporte vos appels sous forme de données sur Internet, offrant flexibilité et économies. Spécialiste de la VoIP à Abidjan et basé à Angré Star 14, Entreprise informatique déploie des solutions de voix sur IP adaptées aux PME et grands comptes.",
+    contentIntro: "Nous mettons en place votre solution VoIP (postes, softphones, visioconférence) et sécurisons les flux voix pour des communications claires, où que soient vos équipes.",
+    features: [
+      "Appels voix et vidéo sur IP — communications unifiées depuis un poste, un ordinateur ou un mobile.",
+      "Softphones et applications mobiles — votre ligne professionnelle vous suit partout.",
+      "Sécurisation des flux voix — chiffrement et bonnes pratiques pour protéger vos communications.",
+      "Intégration aux outils collaboratifs — messagerie, présence et visioconférence réunies."
+    ],
+    faq: [
+      { q: "Quelle est la différence entre VoIP et téléphonie IP ?", a: "Les deux termes sont très proches : la VoIP (Voix sur IP) désigne la technologie de transport de la voix sur un réseau IP, tandis que la « téléphonie IP » désigne l'ensemble du service téléphonique d'entreprise qui s'appuie sur cette technologie." },
+      { q: "De quelle connexion Internet ai-je besoin pour la VoIP ?", a: "Une connexion stable avec un débit suffisant et, idéalement, une qualité de service pour prioriser la voix. Pour les entreprises sensibles, un lien de secours (4G/5G ou second opérateur) est recommandé." },
+      { q: "La VoIP permet-elle la visioconférence ?", a: "Oui. La plupart des solutions VoIP modernes intègrent la visioconférence, le partage d'écran et la messagerie instantanée, pour des communications unifiées." },
+      { q: "La qualité des appels est-elle bonne en VoIP ?", a: "Avec un réseau correctement configuré (QoS) et une connexion adaptée, la qualité est excellente, souvent supérieure à la téléphonie analogique, avec une voix HD." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "IPBX",
+    pageTitle: "IPBX : Standard Téléphonique IP pour Entreprises à Abidjan",
+    href: "/services/ipbx",
+    icon: Server,
+    desc: "Mise en place d'un standard téléphonique IPBX, hébergé ou sur site.",
+    image: IMG_SERVEUR,
+    alt: "ipbx standard telephonique abidjan",
+    seoTitle: "IPBX : Standard Téléphonique IP à Abidjan | Entreprise informatique",
+    seoDesc: "IPBX pour entreprises à Abidjan : standard téléphonique IP sur site ou hébergé (Cloud PBX), menus vocaux, files d'attente et renvois. Demander un audit.",
+    longDesc: "L'IPBX est le cœur de la téléphonie d'entreprise moderne : il gère vos appels, vos postes et vos fonctions avancées. Spécialiste de l'IPBX à Abidjan et basé à Angré Star 14, Entreprise informatique déploie des standards téléphoniques IP sur site ou hébergés dans le cloud.",
+    contentIntro: "Nous concevons, installons et configurons votre IPBX selon votre organisation : accueil, services, horaires et renvois, avec une administration simple et évolutive.",
+    features: [
+      "IPBX sur site ou hébergé (Cloud PBX) — selon votre préférence de maîtrise, de budget et de maintenance.",
+      "Fonctions avancées — menus vocaux (SVI), files d'attente, groupes d'appels, messagerie et renvois horaires.",
+      "Évolutivité — ajout de postes et de sites sans refondre le système.",
+      "Administration simplifiée — console de gestion claire pour piloter votre standard au quotidien."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un IPBX ?", a: "Un IPBX (standard téléphonique privé sur IP) est le système qui gère les appels internes et externes d'une entreprise : distribution des appels, menus vocaux, files d'attente, renvois et messagerie, en s'appuyant sur le réseau IP." },
+      { q: "Quelle est la différence entre un IPBX sur site et un Cloud PBX ?", a: "Un IPBX sur site est hébergé dans vos locaux (vous en gardez la maîtrise), tandis qu'un Cloud PBX est hébergé chez un fournisseur, sans matériel à gérer, avec maintenance et mises à jour prises en charge à distance." },
+      { q: "Un IPBX convient-il à une petite entreprise ?", a: "Oui. Les solutions IPBX, notamment en version cloud, sont modulables et accessibles dès quelques postes, avec la possibilité d'évoluer à mesure que l'entreprise grandit." },
+      { q: "Peut-on connecter plusieurs sites à un même IPBX ?", a: "Oui. Un IPBX peut relier plusieurs agences, avec des appels inter-sites gratuits et un plan de numérotation unifié, même pour des équipes réparties sur différents sites." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Installation IPBX",
+    pageTitle: "Installation d'IPBX à Abidjan : Déploiement et Configuration",
+    href: "/services/installation-ipbx",
+    icon: Wrench,
+    desc: "Installation et configuration complète de votre standard téléphonique IPBX.",
+    image: IMG_SUPPORT,
+    alt: "installation ipbx abidjan",
+    seoTitle: "Installation d'IPBX à Abidjan | Entreprise informatique",
+    seoDesc: "Installation d'IPBX à Abidjan : déploiement, configuration des postes, menus vocaux et formation. Standard téléphonique clés en main. Demander un audit.",
+    longDesc: "Réussir l'installation d'un IPBX demande méthode et expérience, de la configuration du standard à la formation des équipes. Spécialiste de l'installation d'IPBX à Abidjan et basé à Angré Star 14, Entreprise informatique met en service votre standard téléphonique IP clés en main.",
+    contentIntro: "Nous prenons en charge toute l'installation : paramétrage du standard, raccordement des postes, scénarios d'appels et formation, pour un système opérationnel dès le premier jour.",
+    features: [
+      "Installation et paramétrage du standard — mise en service de l'IPBX et des lignes opérateur (trunk SIP).",
+      "Configuration des postes et softphones — déclaration et test de chaque utilisateur et de ses droits.",
+      "Scénarios d'appels — menus vocaux, horaires, files d'attente et renvois adaptés à votre organisation.",
+      "Formation et documentation — prise en main par vos équipes et guide d'administration remis."
+    ],
+    faq: [
+      { q: "Combien de temps dure l'installation d'un IPBX ?", a: "La durée dépend du nombre de postes, de sites et de la complexité des scénarios d'appels. Un cadrage préalable permet d'établir un planning précis, avec une mise en service planifiée pour limiter l'interruption." },
+      { q: "L'installation perturbe-t-elle les communications en cours ?", a: "Nous préparons et testons la configuration en amont, puis planifions la bascule (souvent hors heures ouvrées) afin de réduire au maximum l'impact sur votre activité." },
+      { q: "Qu'est-ce qu'un trunk SIP et est-il nécessaire ?", a: "Un trunk SIP est le lien qui relie votre IPBX au réseau téléphonique via Internet. Il remplace les lignes classiques et permet de passer et recevoir des appels externes à moindre coût." },
+      { q: "Assurez-vous le support après l'installation ?", a: "Oui. Nous proposons des contrats de maintenance et de support pour faire évoluer la configuration, ajouter des postes et intervenir rapidement en cas de besoin." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Téléphonie entreprise",
+    pageTitle: "Téléphonie d'Entreprise à Abidjan : Communications Unifiées",
+    href: "/services/telephonie-entreprise",
+    icon: Building2,
+    desc: "Solutions de téléphonie d'entreprise complètes, fiables et évolutives.",
+    image: IMG_DESK,
+    alt: "telephonie entreprise abidjan",
+    seoTitle: "Téléphonie d'Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Téléphonie d'entreprise à Abidjan : standard IP, postes, mobilité, visioconférence et intégration CRM. Communications unifiées. Demander un audit.",
+    longDesc: "Une téléphonie d'entreprise moderne unifie appels, mobilité et outils collaboratifs au service de votre productivité. Spécialiste de la téléphonie d'entreprise à Abidjan et basé à Angré Star 14, Entreprise informatique conçoit des solutions complètes adaptées à votre organisation.",
+    contentIntro: "Du standard aux postes, de la mobilité à l'intégration à vos logiciels métiers, nous bâtissons une téléphonie cohérente, simple à administrer et prête à évoluer avec votre entreprise.",
+    features: [
+      "Standard et postes adaptés — dimensionnement selon vos services, vos horaires et vos besoins d'accueil.",
+      "Communications unifiées — voix, visio, messagerie et présence réunies dans une même expérience.",
+      "Intégration CRM/ERP — remontée de fiche client à l'appel et historisation des échanges.",
+      "Supervision et reporting — statistiques d'appels pour piloter l'accueil et la relation client."
+    ],
+    faq: [
+      { q: "Qu'apporte une téléphonie d'entreprise par rapport à des lignes classiques ?", a: "Elle apporte des fonctions avancées (menus vocaux, files d'attente, renvois, statistiques), la mobilité des collaborateurs, l'intégration aux logiciels métiers et une réduction des coûts, le tout centralisé et évolutif." },
+      { q: "La téléphonie d'entreprise convient-elle au télétravail ?", a: "Oui. Grâce aux softphones et applications mobiles, les collaborateurs utilisent leur ligne professionnelle depuis chez eux ou en déplacement, avec les mêmes fonctions qu'au bureau." },
+      { q: "Peut-on intégrer la téléphonie à notre CRM ?", a: "Oui. L'intégration permet d'afficher automatiquement la fiche d'un client lors d'un appel entrant et d'enregistrer l'historique des échanges, améliorant la relation client." },
+      { q: "La solution est-elle évolutive si notre effectif augmente ?", a: "Oui. L'ajout de postes, de services ou de sites se fait simplement, sans remplacer l'ensemble du système, ce qui accompagne la croissance de l'entreprise." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Téléphonie LAN",
+    pageTitle: "Téléphonie LAN : Voix sur le Réseau Local de l'Entreprise",
+    href: "/services/telephonie-lan",
+    icon: Network,
+    desc: "Déploiement de la téléphonie sur votre réseau local (LAN), postes IP et PoE.",
+    image: IMG_RESEAU,
+    alt: "telephonie lan abidjan",
+    seoTitle: "Téléphonie LAN à Abidjan | Entreprise informatique",
+    seoDesc: "Téléphonie LAN à Abidjan : postes IP sur le réseau local, alimentation PoE, VLAN voix et qualité de service. Voix et données unifiées. Demander un audit.",
+    longDesc: "La téléphonie LAN fait passer la voix par le même réseau local que vos données, avec des postes IP alimentés par le câble réseau. Spécialiste de la téléphonie LAN à Abidjan et basé à Angré Star 14, Entreprise informatique déploie des postes IP performants sur un réseau pensé pour la voix.",
+    contentIntro: "Nous intégrons la téléphonie à votre réseau local avec un VLAN voix dédié, l'alimentation PoE des postes et une qualité de service garantissant des appels nets, sans perturber vos données.",
+    features: [
+      "Postes IP alimentés en PoE — un seul câble réseau pour les données et l'alimentation du téléphone.",
+      "VLAN voix dédié — séparation des flux voix et données pour plus de qualité et de sécurité.",
+      "Qualité de service (QoS) — priorisation de la voix pour éviter coupures et grésillements.",
+      "Câblage et switches adaptés — infrastructure dimensionnée pour supporter la téléphonie sur le LAN."
+    ],
+    faq: [
+      { q: "Qu'est-ce que la téléphonie LAN ?", a: "C'est l'utilisation du réseau local (LAN) de l'entreprise pour transporter la voix : les téléphones IP se branchent sur les prises réseau et communiquent via le même câblage que les ordinateurs." },
+      { q: "Qu'est-ce qu'un VLAN voix et pourquoi est-il recommandé ?", a: "Un VLAN voix est un réseau virtuel dédié aux téléphones, séparé des données. Il améliore la qualité des appels (priorisation) et la sécurité, en isolant le trafic voix du reste du réseau." },
+      { q: "Qu'est-ce que le PoE pour la téléphonie ?", a: "Le PoE (Power over Ethernet) alimente les téléphones IP directement par le câble réseau, sans bloc d'alimentation séparé, ce qui simplifie l'installation et le câblage des postes." },
+      { q: "Mon réseau actuel peut-il supporter la téléphonie LAN ?", a: "Cela dépend des switches et du câblage. Un audit vérifie la compatibilité PoE, la capacité des switches et la qualité du câblage, puis nous adaptons l'infrastructure si nécessaire." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Téléphonie DECT",
+    pageTitle: "Téléphonie DECT : Téléphones Sans Fil Professionnels à Abidjan",
+    href: "/services/telephonie-dect",
+    icon: Radio,
+    desc: "Déploiement de la téléphonie sans fil DECT pour la mobilité dans vos locaux.",
+    image: IMG_SUPPORT,
+    alt: "telephonie dect sans fil abidjan",
+    seoTitle: "Téléphonie DECT à Abidjan | Entreprise informatique",
+    seoDesc: "Téléphonie DECT à Abidjan : combinés sans fil professionnels, bornes multicellulaires et itinérance pour la mobilité interne. Demander un audit.",
+    longDesc: "La téléphonie DECT offre une mobilité sans fil fiable à l'intérieur de vos locaux, idéale pour les équipes qui se déplacent (entrepôts, ateliers, hôtels, santé). Spécialiste de la téléphonie DECT à Abidjan et basé à Angré Star 14, Entreprise informatique déploie des combinés et bornes couvrant l'ensemble de vos espaces.",
+    contentIntro: "Après une étude de couverture, nous installons des bornes DECT et des combinés professionnels offrant une itinérance sans coupure, intégrés à votre standard IP.",
+    features: [
+      "Combinés sans fil professionnels — robustes et autonomes, adaptés aux environnements exigeants.",
+      "Couverture multicellulaire — plusieurs bornes pour couvrir de grands espaces sans zone morte.",
+      "Itinérance sans coupure — déplacement d'une borne à l'autre en gardant l'appel actif.",
+      "Intégration à l'IPBX — les combinés DECT profitent des mêmes fonctions que les postes fixes."
+    ],
+    faq: [
+      { q: "Qu'est-ce que la téléphonie DECT ?", a: "La DECT est une technologie de téléphonie sans fil dédiée aux communications vocales à l'intérieur d'un site. Elle utilise des bornes et des combinés professionnels, distincts du Wi-Fi, pour une voix fiable et une bonne autonomie." },
+      { q: "Quelle est la différence entre la DECT et un téléphone Wi-Fi ?", a: "La DECT utilise une fréquence dédiée à la voix, ce qui offre une grande stabilité et une bonne autonomie des combinés. Le téléphone Wi-Fi partage le réseau de données, ce qui peut convenir mais dépend fortement de la qualité du Wi-Fi." },
+      { q: "La DECT convient-elle à de grands locaux ?", a: "Oui. Une installation multicellulaire (plusieurs bornes) permet de couvrir de vastes espaces — entrepôts, étages, hôtels — avec une itinérance fluide d'une borne à l'autre." },
+      { q: "Les combinés DECT fonctionnent-ils avec un IPBX ?", a: "Oui. Les bases DECT IP s'intègrent à votre standard, de sorte que les combinés sans fil bénéficient des mêmes fonctions (renvois, messagerie, transferts) que les postes fixes." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Standard téléphonique IP",
+    pageTitle: "Standard Téléphonique IP à Abidjan : Accueil et Gestion des Appels",
+    href: "/services/standard-telephonique-ip",
+    icon: PhoneForwarded,
+    desc: "Mise en place d'un standard téléphonique IP avec accueil, menus et files d'attente.",
+    image: IMG_VOIP,
+    alt: "standard telephonique ip abidjan",
+    seoTitle: "Standard Téléphonique IP à Abidjan | Entreprise informatique",
+    seoDesc: "Standard téléphonique IP à Abidjan : accueil vocal, menus (SVI), files d'attente, renvois et statistiques. Image professionnelle. Demander un audit.",
+    longDesc: "Un standard téléphonique IP soigné renvoie une image professionnelle et oriente efficacement chaque appel. Spécialiste du standard téléphonique IP à Abidjan et basé à Angré Star 14, Entreprise informatique conçoit des scénarios d'accueil clairs et une distribution d'appels optimisée.",
+    contentIntro: "Nous configurons votre standard IP selon votre organisation : messages d'accueil, menus vocaux, horaires et files d'attente, pour qu'aucun appel ne soit perdu.",
+    features: [
+      "Accueil vocal personnalisé — messages et menus (SVI) qui orientent l'appelant vers le bon service.",
+      "Files d'attente et distribution — répartition des appels pour réduire l'attente et les pertes.",
+      "Gestion des horaires — annonces et renvois automatiques selon les heures d'ouverture.",
+      "Statistiques d'appels — suivi du volume et de la qualité de l'accueil pour s'améliorer."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un standard téléphonique IP ?", a: "C'est le système qui reçoit et distribue les appels de l'entreprise via le réseau IP : il gère l'accueil vocal, les menus, les files d'attente, les renvois et la messagerie, pour orienter chaque appel efficacement." },
+      { q: "Qu'est-ce qu'un SVI (serveur vocal interactif) ?", a: "Le SVI est le menu vocal qui accueille l'appelant (« tapez 1 pour… ») et l'oriente automatiquement vers le bon service ou la bonne personne, améliorant l'accueil et réduisant la charge du standard." },
+      { q: "Peut-on gérer des horaires d'ouverture automatiquement ?", a: "Oui. Le standard peut diffuser des messages et rediriger les appels différemment selon les horaires (ouverture, fermeture, jours fériés), sans intervention manuelle." },
+      { q: "Peut-on suivre la performance de l'accueil téléphonique ?", a: "Oui. Des statistiques détaillent le nombre d'appels, les temps d'attente et les appels manqués, ce qui permet d'ajuster l'organisation de l'accueil et des files d'attente." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Solution téléphonique entreprise",
+    pageTitle: "Solution Téléphonique d'Entreprise à Abidjan : Choix et Déploiement",
+    href: "/services/solution-telephonique-entreprise",
+    icon: Headset,
+    desc: "Conseil et déploiement de la solution téléphonique la mieux adaptée à votre entreprise.",
+    image: IMG_DESK,
+    alt: "solution telephonique entreprise abidjan",
+    seoTitle: "Solution Téléphonique d'Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Solution téléphonique d'entreprise à Abidjan : audit, choix entre sur site et cloud, déploiement et accompagnement. Sur mesure. Demander un audit.",
+    longDesc: "Choisir la bonne solution téléphonique conditionne la qualité de vos communications et votre budget. Spécialiste des solutions téléphoniques d'entreprise à Abidjan et basé à Angré Star 14, Entreprise informatique vous conseille et déploie la solution la plus adaptée à votre réalité.",
+    contentIntro: "Après une analyse de vos besoins, nous recommandons et déployons la solution la plus pertinente — sur site ou cloud — puis nous vous accompagnons dans la durée.",
+    features: [
+      "Audit et conseil neutre — recommandation basée sur vos usages réels, pas sur une solution imposée.",
+      "Choix sur site ou cloud — selon vos besoins de maîtrise, de budget et de maintenance.",
+      "Déploiement clés en main — installation, configuration, portabilité des numéros et formation.",
+      "Accompagnement dans la durée — maintenance, support et évolutions de votre solution."
+    ],
+    faq: [
+      { q: "Comment choisir entre une solution téléphonique sur site et dans le cloud ?", a: "Le choix dépend de votre besoin de maîtrise, de votre budget et de vos ressources internes. Le cloud évite la gestion du matériel et facilite la mobilité ; le sur site offre davantage de contrôle. Un audit permet de trancher selon votre contexte." },
+      { q: "Faut-il un seul prestataire pour la téléphonie et le réseau ?", a: "C'est souvent préférable : la téléphonie IP dépendant du réseau, un interlocuteur unique garantit une configuration cohérente (QoS, VLAN voix) et une responsabilité claire en cas d'incident." },
+      { q: "Peut-on faire évoluer la solution plus tard ?", a: "Oui. Les solutions modernes sont modulaires : ajout de postes, de sites, de fonctions ou passage au cloud se font progressivement, sans tout remplacer." },
+      { q: "Accompagnez-vous la conduite du changement ?", a: "Oui. Nous formons les utilisateurs et les administrateurs, et remettons une documentation, afin que la nouvelle solution soit réellement adoptée par vos équipes." }
+    ]
+  },
+  {
+    category: "Téléphonie IP (VoIP)",
+    label: "Téléphonie IP Côte d'Ivoire",
+    pageTitle: "Téléphonie IP en Côte d'Ivoire : Déploiement Multi-Sites",
+    href: "/services/telephonie-ip-cote-divoire",
+    icon: Globe,
+    desc: "Déploiement de la téléphonie IP pour les entreprises partout en Côte d'Ivoire.",
+    image: IMG_CLOUD,
+    alt: "telephonie ip cote d'ivoire",
+    seoTitle: "Téléphonie IP Côte d'Ivoire | Entreprise informatique",
+    seoDesc: "Téléphonie IP en Côte d'Ivoire : standard cloud ou sur site, déploiement multi-sites, appels inter-agences gratuits et support local. Demander un audit.",
+    longDesc: "Déployer la téléphonie IP à l'échelle de la Côte d'Ivoire permet de relier vos agences et de réduire fortement vos coûts de communication. Spécialiste de la téléphonie IP en Côte d'Ivoire et basé à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions multi-sites avec un support local.",
+    contentIntro: "Que vos équipes soient à Abidjan ou à l'intérieur du pays, nous unifions votre téléphonie avec un plan de numérotation commun, des appels inter-sites gratuits et un accompagnement de proximité.",
+    features: [
+      "Déploiement multi-sites — relier vos agences d'Abidjan et de l'intérieur du pays sous un même système.",
+      "Appels inter-agences gratuits — communications internes sans surcoût entre tous vos sites.",
+      "Plan de numérotation unifié — une logique d'appel commune et cohérente pour toute l'entreprise.",
+      "Support local réactif — une équipe basée en Côte d'Ivoire pour l'installation et la maintenance."
+    ],
+    faq: [
+      { q: "La téléphonie IP est-elle adaptée au contexte ivoirien ?", a: "Oui, à condition d'un réseau et d'une connexion Internet bien dimensionnés, idéalement avec un lien de secours. Elle est particulièrement intéressante pour relier plusieurs sites et réduire les coûts de communication." },
+      { q: "Peut-on relier plusieurs agences en Côte d'Ivoire ?", a: "Oui. Un même système (souvent en cloud) relie toutes vos agences avec un plan de numérotation unifié et des appels internes gratuits, même entre Abidjan et l'intérieur du pays." },
+      { q: "Que se passe-t-il en cas de coupure Internet sur un site ?", a: "On prévoit des mécanismes de secours : bascule sur un lien 4G/5G, renvoi automatique vers un mobile ou un autre site, afin de maintenir la joignabilité malgré un incident réseau." },
+      { q: "Proposez-vous un support local ?", a: "Oui. Notre équipe est basée à Angré Star 14, Abidjan, et intervient à distance comme sur site pour l'installation, la configuration et la maintenance partout en Côte d'Ivoire." }
+    ]
   }
 ];
 
@@ -391,7 +654,14 @@ export const serviceCategories = [
   {
     name: "Infrastructure & réseaux",
     pillarHref: "/services/reseaux-infrastructure",
+    icon: Server,
     items: extraServices.filter((s) => s.category === "Infrastructure & réseaux"),
+  },
+  {
+    name: "Téléphonie IP (VoIP)",
+    pillarHref: "/services/telephonie-ip",
+    icon: PhoneCall,
+    items: extraServices.filter((s) => s.category === "Téléphonie IP (VoIP)"),
   },
 ];
 

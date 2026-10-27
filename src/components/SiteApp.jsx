@@ -2054,7 +2054,7 @@ export default function App() {
                         >
                           <span className="flex items-center gap-3 min-w-0">
                             <span className={`w-9 h-9 rounded-lg flex items-center justify-center shrink-0 transition-colors ${isActive ? 'bg-red-600' : 'bg-red-50'}`}>
-                              <Server className={`w-4 h-4 transition-colors ${isActive ? 'text-white' : 'text-red-600'}`} />
+                              <cat.icon className={`w-4 h-4 transition-colors ${isActive ? 'text-white' : 'text-red-600'}`} />
                             </span>
                             <span className={`text-sm font-bold leading-tight transition-colors ${isActive ? 'text-red-600' : 'text-slate-800'}`}>{cat.name}</span>
                           </span>
