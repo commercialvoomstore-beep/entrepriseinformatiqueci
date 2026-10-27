@@ -5,6 +5,7 @@ import {
   Camera, Cctv, Video, Eye, MapPin, HardDrive, MonitorDot,
   Lock, SatelliteDish,
   Fingerprint, KeyRound, CreditCard, ScanFace, DoorClosed,
+  Siren, AlertTriangle, Home, ShieldAlert, Scan, Antenna,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -25,6 +26,7 @@ const IMG_CCTV = "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto
 const IMG_SECU = "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80";
 const IMG_STARLINK = "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg";
 const IMG_ACCES = "https://images.unsplash.com/photo-1601933470928-c5c53f08b4f8?auto=format&fit=crop&w=800&q=80";
+const IMG_ALARME = "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80";
 
 export const extraServices = [
   {
@@ -1456,6 +1458,266 @@ export const extraServices = [
       { q: "Le contrôle d'accès IP est-il plus vulnérable aux cyberattaques ?", a: "Comme tout équipement réseau, il doit être sécurisé (VLAN dédié, mots de passe forts, mises à jour). Correctement configuré, il n'est pas plus vulnérable qu'un autre équipement IP de votre infrastructure." },
       { q: "Peut-on superviser plusieurs sites avec un contrôle d'accès IP ?", a: "Oui. Le contrôle d'accès IP se prête particulièrement bien à la supervision multi-sites, avec une administration centralisée des droits et des accès sur l'ensemble de vos locaux." }
     ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Alarme anti-intrusion",
+    pageTitle: "Alarme Anti-Intrusion à Abidjan : Détection et Alerte Immédiate",
+    href: "/services/alarme-anti-intrusion-abidjan",
+    icon: Siren,
+    desc: "Installation d'alarmes anti-intrusion fiables, avec alerte immédiate en cas de détection.",
+    image: IMG_ALARME,
+    alt: "alarme anti-intrusion abidjan",
+    seoTitle: "Alarme Anti-Intrusion à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme anti-intrusion à Abidjan : détecteurs, sirène, alerte smartphone et télésurveillance pour protéger vos locaux. Installation pro. Demander un audit.",
+    longDesc: "Une alarme anti-intrusion bien conçue détecte toute présence anormale et vous alerte instantanément. Spécialiste de l'alarme anti-intrusion à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes fiables, adaptés à vos locaux et à votre budget.",
+    contentIntro: "Nous étudions vos locaux pour positionner les détecteurs aux points stratégiques, puis configurons des alertes immédiates sur votre téléphone en cas de déclenchement, de jour comme de nuit.",
+    features: [
+      "Détecteurs stratégiquement placés — couverture des accès et zones sensibles sans angle mort.",
+      "Alerte immédiate — notification en temps réel sur smartphone dès qu'un détecteur se déclenche.",
+      "Sirène dissuasive — signalement sonore puissant pour faire fuir l'intrus et alerter le voisinage.",
+      "Option télésurveillance — transmission de l'alerte à une centrale pour une intervention rapide."
+    ],
+    faq: [
+      { q: "Comment fonctionne une alarme anti-intrusion ?", a: "Des détecteurs (mouvement, ouverture, bris de vitre) surveillent vos locaux en permanence. Dès qu'une anomalie est détectée pendant que l'alarme est armée, la centrale déclenche la sirène et envoie une alerte sur votre téléphone." },
+      { q: "L'alarme peut-elle être désactivée facilement par un intrus ?", a: "Les centrales professionnelles intègrent une détection de sabotage (ouverture du boîtier, coupure de câble) qui déclenche elle-même une alerte, rendant le système difficile à neutraliser discrètement." },
+      { q: "Peut-on armer l'alarme à distance ?", a: "Oui. La plupart des systèmes modernes permettent d'armer et de désarmer l'alarme depuis une application mobile, en plus du clavier ou du badge sur site." },
+      { q: "Quel est le délai d'installation d'une alarme ?", a: "Pour un local standard, l'installation se fait généralement en une journée. Les projets plus complexes (grandes surfaces, plusieurs bâtiments) sont planifiés par étapes après l'étude." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Système anti-intrusion",
+    pageTitle: "Système Anti-Intrusion Complet pour Entreprises à Abidjan",
+    href: "/services/systeme-anti-intrusion",
+    icon: ShieldAlert,
+    desc: "Conception de systèmes anti-intrusion complets, de la détection à l'alerte.",
+    image: IMG_ALARME,
+    alt: "systeme anti-intrusion abidjan",
+    seoTitle: "Système Anti-Intrusion à Abidjan | Entreprise informatique",
+    seoDesc: "Système anti-intrusion complet à Abidjan : détecteurs, centrale, sirène et intégration à la vidéosurveillance. Solution clés en main. Demander un audit.",
+    longDesc: "Un système anti-intrusion efficace combine plusieurs technologies pour détecter et réagir à toute intrusion. Spécialiste des systèmes anti-intrusion à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions complètes et cohérentes pour vos locaux.",
+    contentIntro: "Nous concevons votre système de A à Z : détecteurs, centrale d'alarme, sirène et intégration éventuelle avec la vidéosurveillance et le contrôle d'accès, pour une sécurité globale et cohérente.",
+    features: [
+      "Architecture complète — détecteurs, centrale, sirène et transmission pensés ensemble.",
+      "Intégration à la vidéosurveillance — vérification visuelle automatique de chaque alerte.",
+      "Batterie de secours — fonctionnement maintenu en cas de coupure électrique.",
+      "Évolutivité — ajout de détecteurs ou de zones sans tout remplacer."
+    ],
+    faq: [
+      { q: "De quoi se compose un système anti-intrusion ?", a: "Il se compose de détecteurs (mouvement, ouverture, bris de vitre), d'une centrale qui traite les informations, d'une sirène, et d'un moyen de transmission (réseau, GSM) pour alerter l'utilisateur ou une télésurveillance." },
+      { q: "Peut-on coupler l'anti-intrusion à la vidéosurveillance ?", a: "Oui. L'intégration permet, lors d'une alerte, de vérifier automatiquement l'image de la caméra correspondante, pour confirmer visuellement l'intrusion avant d'intervenir." },
+      { q: "Le système fonctionne-t-il sans électricité ?", a: "Oui, grâce à une batterie de secours intégrée à la centrale, qui maintient le système actif plusieurs heures en cas de coupure de courant." },
+      { q: "Peut-on zoner le système pour désactiver certaines parties ?", a: "Oui. Le système peut être découpé en zones (bureaux, entrepôt, parking), permettant d'armer certaines parties tout en laissant d'autres zones accessibles selon l'activité." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Installation alarme",
+    pageTitle: "Installation d'Alarme à Abidjan : Pose et Configuration Professionnelle",
+    href: "/services/installation-alarme",
+    icon: Wrench,
+    desc: "Installation professionnelle de votre système d'alarme, de la pose à la mise en service.",
+    image: IMG_SUPPORT,
+    alt: "installation alarme abidjan",
+    seoTitle: "Installation d'Alarme à Abidjan | Entreprise informatique",
+    seoDesc: "Installation d'alarme à Abidjan : pose des détecteurs, configuration de la centrale et formation à l'usage. Travail soigné. Demander un audit.",
+    longDesc: "Une alarme mal installée ou mal réglée perd en fiabilité et en efficacité. Spécialiste de l'installation d'alarme à Angré Star 14, Abidjan, Entreprise informatique assure une pose soignée, une configuration précise et une formation à l'usage.",
+    contentIntro: "De l'étude des zones à couvrir à la formation de vos équipes, nous installons votre système d'alarme clés en main, prêt à protéger vos locaux dès la première nuit.",
+    features: [
+      "Étude et positionnement — repérage des accès et zones sensibles à couvrir.",
+      "Pose soignée — fixation discrète des détecteurs et câblage propre si nécessaire.",
+      "Configuration de la centrale — zones, délais d'entrée/sortie et contacts d'alerte paramétrés.",
+      "Formation à l'usage — prise en main de l'armement, du désarmement et de l'application mobile."
+    ],
+    faq: [
+      { q: "Combien de temps dure l'installation d'une alarme ?", a: "Pour un local standard, l'installation se fait généralement en une journée. La durée dépend du nombre de détecteurs et de la complexité des zones à couvrir." },
+      { q: "Faut-il percer des murs pour installer une alarme ?", a: "Avec une alarme sans fil, aucun câblage n'est nécessaire, ce qui limite les travaux. Une alarme filaire demande un passage de câbles, plus discret mais plus contraignant à poser." },
+      { q: "L'installation inclut-elle le réglage des délais d'entrée et de sortie ?", a: "Oui. Nous configurons des délais adaptés pour vous laisser le temps d'entrer et de désarmer, ou de sortir après avoir armé, sans déclencher d'alerte par erreur." },
+      { q: "Proposez-vous une formation après l'installation ?", a: "Oui. Nous formons vos équipes à l'armement, au désarmement et à l'usage de l'application mobile, afin que le système soit utilisé correctement au quotidien." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Alarme maison",
+    pageTitle: "Alarme Maison à Abidjan : Protégez votre Domicile",
+    href: "/services/alarme-maison",
+    icon: Home,
+    desc: "Installation d'alarmes résidentielles pour protéger votre domicile et votre famille.",
+    image: IMG_ALARME,
+    alt: "alarme maison abidjan",
+    seoTitle: "Alarme Maison à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme maison à Abidjan : détecteurs, sirène, alerte smartphone pour protéger votre domicile et votre famille. Installation professionnelle. Demander un audit.",
+    longDesc: "Protéger son domicile et sa famille en toute tranquillité, même en votre absence, est à la portée de tous. Spécialiste de l'alarme maison à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes résidentiels fiables et simples à utiliser.",
+    contentIntro: "Nous étudions votre domicile pour couvrir les points d'entrée et les zones sensibles, avec une alerte immédiate sur votre téléphone en cas de tentative d'intrusion, où que vous soyez.",
+    features: [
+      "Couverture des points d'entrée — portes, fenêtres et accès sensibles de votre domicile.",
+      "Sirène dissuasive — signal sonore puissant pour faire fuir l'intrus immédiatement.",
+      "Alerte à distance — notification sur votre smartphone, même en déplacement ou en voyage.",
+      "Usage simple — armement et désarmement rapides, adaptés à toute la famille."
+    ],
+    faq: [
+      { q: "L'alarme maison est-elle adaptée aux absences prolongées ?", a: "Oui. Vous recevez une alerte sur votre smartphone en cas de détection, où que vous soyez, et pouvez vérifier l'état de votre domicile même en voyage ou en déplacement prolongé." },
+      { q: "Les enfants peuvent-ils utiliser facilement l'alarme ?", a: "Oui. Les systèmes résidentiels sont conçus pour être simples : un code, un badge ou une application mobile suffisent pour armer ou désarmer l'alarme au quotidien." },
+      { q: "Peut-on ajouter une caméra à l'alarme maison ?", a: "Oui. Coupler l'alarme à une ou plusieurs caméras permet de vérifier visuellement une alerte depuis votre téléphone, pour plus de tranquillité d'esprit." },
+      { q: "L'installation abîme-t-elle les murs ?", a: "Une alarme sans fil évite tout câblage important, avec des détecteurs fixés discrètement, sans gros travaux ni dégâts sur vos murs et encadrements." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Alarme entreprise",
+    pageTitle: "Alarme Entreprise à Abidjan : Protégez Bureaux et Locaux Professionnels",
+    href: "/services/alarme-entreprise",
+    icon: Building2,
+    desc: "Systèmes d'alarme adaptés aux entreprises, bureaux et sites professionnels.",
+    image: IMG_ALARME,
+    alt: "alarme entreprise abidjan",
+    seoTitle: "Alarme Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme entreprise à Abidjan : détection d'intrusion, zones multiples, intégration vidéosurveillance et contrôle d'accès. Demander un audit.",
+    longDesc: "Les locaux professionnels, souvent vides la nuit et le week-end, sont des cibles privilégiées sans protection adaptée. Spécialiste de l'alarme entreprise à Angré Star 14, Abidjan, Entreprise informatique conçoit des systèmes robustes pour bureaux, commerces et sites industriels.",
+    contentIntro: "Nous dimensionnons votre système selon vos horaires d'activité, vos zones sensibles (bureaux, stocks, data room) et vos besoins d'intégration avec la vidéosurveillance et le contrôle d'accès.",
+    features: [
+      "Zones multiples — armement différencié selon les horaires et les espaces de votre entreprise.",
+      "Protection des zones sensibles — bureaux, réserves, salle serveurs sous surveillance renforcée.",
+      "Intégration globale — couplage possible avec vidéosurveillance et contrôle d'accès.",
+      "Notification de l'équipe dirigeante — alerte envoyée aux personnes responsables de la sécurité."
+    ],
+    faq: [
+      { q: "Pourquoi une entreprise a-t-elle besoin d'une alarme dédiée ?", a: "Les locaux professionnels sont souvent vides en dehors des heures de travail, ce qui en fait des cibles privilégiées. Une alarme détecte toute intrusion hors des heures d'activité et alerte immédiatement les responsables." },
+      { q: "Peut-on armer seulement certaines zones de l'entreprise ?", a: "Oui. Le système peut être découpé en zones indépendantes, permettant par exemple d'armer l'entrepôt la nuit tout en laissant le bureau de garde accessible." },
+      { q: "L'alarme peut-elle notifier plusieurs personnes ?", a: "Oui. Plusieurs contacts (dirigeant, responsable sécurité, société de télésurveillance) peuvent être notifiés simultanément en cas de déclenchement." },
+      { q: "Peut-on intégrer l'alarme à notre contrôle d'accès existant ?", a: "Oui, dans la plupart des cas. Nous étudions votre installation existante pour l'intégrer ou la coupler avec le nouveau système d'alarme, afin d'unifier la sécurité de vos locaux." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Alarme professionnelle",
+    pageTitle: "Alarme Professionnelle à Abidjan : Matériel et Service de Qualité",
+    href: "/services/alarme-professionnelle",
+    icon: ShieldCheck,
+    desc: "Systèmes d'alarme professionnels, fiables et certifiés, pour une sécurité durable.",
+    image: IMG_SECU,
+    alt: "alarme professionnelle abidjan",
+    seoTitle: "Alarme Professionnelle à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme professionnelle à Abidjan : matériel certifié, installation experte et maintenance dans la durée pour une sécurité fiable. Demander un audit.",
+    longDesc: "Une alarme professionnelle se distingue par la qualité du matériel et la rigueur de l'installation. Spécialiste des alarmes professionnelles à Angré Star 14, Abidjan, Entreprise informatique sélectionne des équipements fiables et assure un service dans la durée.",
+    contentIntro: "Nous travaillons avec du matériel professionnel reconnu, installé selon les règles de l'art, et accompagné d'un service de maintenance pour garantir la fiabilité de votre système dans le temps.",
+    features: [
+      "Matériel professionnel — équipements fiables, choisis pour leur robustesse et leur durabilité.",
+      "Installation selon les règles de l'art — pose rigoureuse, conforme aux bonnes pratiques du métier.",
+      "Service dans la durée — maintenance, mises à jour et support technique après l'installation.",
+      "Conseil personnalisé — recommandation adaptée à votre activité, pas une solution générique."
+    ],
+    faq: [
+      { q: "Qu'est-ce qui distingue une alarme professionnelle d'une alarme grand public ?", a: "Une alarme professionnelle utilise du matériel plus robuste, une installation réalisée selon les règles de l'art, et bénéficie d'un service de maintenance dans la durée, contrairement à une solution grand public installée soi-même." },
+      { q: "Le matériel professionnel est-il plus coûteux ?", a: "L'investissement initial peut être légèrement supérieur, mais la fiabilité, la durabilité et le service associé en font souvent un choix plus rentable sur la durée, en particulier pour un usage professionnel." },
+      { q: "Proposez-vous un accompagnement après l'installation ?", a: "Oui. Nous proposons des contrats de maintenance pour vérifier régulièrement le bon fonctionnement de votre alarme et intervenir rapidement en cas de besoin." },
+      { q: "Le matériel est-il garanti ?", a: "Oui, le matériel installé bénéficie des garanties constructeur, et nous assurons un suivi technique pour toute question ou intervention après la mise en service." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Détection intrusion",
+    pageTitle: "Détection d'Intrusion : Technologies et Solutions à Abidjan",
+    href: "/services/detection-intrusion",
+    icon: AlertTriangle,
+    desc: "Solutions de détection d'intrusion adaptées à chaque zone de vos locaux.",
+    image: IMG_ALARME,
+    alt: "detection intrusion abidjan",
+    seoTitle: "Détection d'Intrusion à Abidjan | Entreprise informatique",
+    seoDesc: "Détection d'intrusion à Abidjan : détecteurs de mouvement, d'ouverture et de bris de vitre adaptés à chaque zone. Installation pro. Demander un audit.",
+    longDesc: "Chaque zone de vos locaux appelle une technologie de détection adaptée, pour une couverture efficace sans faux positifs. Spécialiste de la détection d'intrusion à Angré Star 14, Abidjan, Entreprise informatique sélectionne et installe les bons détecteurs au bon endroit.",
+    contentIntro: "Nous combinons différentes technologies de détection — mouvement, ouverture, bris de vitre — selon la configuration de vos locaux, pour une couverture fiable et adaptée à chaque zone.",
+    features: [
+      "Détecteurs de mouvement — couverture des pièces et zones de passage.",
+      "Détecteurs d'ouverture — surveillance des portes et fenêtres sensibles.",
+      "Détecteurs de bris de vitre — alerte dès qu'une vitre est brisée, avant même l'entrée.",
+      "Combinaison adaptée — mix de technologies selon la configuration réelle de vos locaux."
+    ],
+    faq: [
+      { q: "Quelles sont les principales technologies de détection d'intrusion ?", a: "Les détecteurs de mouvement (infrarouge), les détecteurs d'ouverture (contacts sur portes et fenêtres) et les détecteurs de bris de vitre sont les plus courants, souvent combinés selon les zones à protéger." },
+      { q: "Comment éviter les fausses alertes ?", a: "En choisissant des détecteurs adaptés à l'environnement (évitant par exemple les animaux domestiques pour le mouvement) et en réglant correctement leur sensibilité lors de l'installation." },
+      { q: "Faut-il un détecteur par pièce ?", a: "Pas nécessairement. Le nombre et le type de détecteurs dépendent de la configuration des lieux et des zones à couvrir en priorité (accès, zones sensibles), définis lors de l'étude." },
+      { q: "Les détecteurs fonctionnent-ils la nuit comme le jour ?", a: "Oui. Les détecteurs de mouvement infrarouges et les détecteurs d'ouverture fonctionnent en continu, de jour comme de nuit, dès que le système est armé." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Détecteur de mouvement",
+    pageTitle: "Détecteur de Mouvement pour Entreprises à Abidjan",
+    href: "/services/detecteur-de-mouvement",
+    icon: Scan,
+    desc: "Installation de détecteurs de mouvement pour sécuriser vos espaces intérieurs et extérieurs.",
+    image: IMG_ALARME,
+    alt: "detecteur de mouvement abidjan",
+    seoTitle: "Détecteur de Mouvement à Abidjan | Entreprise informatique",
+    seoDesc: "Détecteur de mouvement à Abidjan : infrarouge, extérieur, immunité animaux. Détection fiable pour vos locaux et espaces extérieurs. Demander un audit.",
+    longDesc: "Le détecteur de mouvement est l'un des composants les plus courants et les plus efficaces d'un système d'alarme. Spécialiste des détecteurs de mouvement à Angré Star 14, Abidjan, Entreprise informatique sélectionne et installe des modèles fiables, intérieurs comme extérieurs.",
+    contentIntro: "Nous positionnons vos détecteurs de mouvement pour couvrir efficacement les zones de passage, sans multiplier les fausses alertes, avec des modèles adaptés à l'intérieur comme à l'extérieur.",
+    features: [
+      "Détecteurs infrarouges — détection fiable des mouvements dans la zone couverte.",
+      "Modèles extérieurs — résistants aux intempéries, pour surveiller cours et parkings.",
+      "Immunité animaux — réglages évitant les déclenchements intempestifs liés à de petits animaux.",
+      "Portée et angle adaptés — choix du modèle selon la taille et la forme de la zone à couvrir."
+    ],
+    faq: [
+      { q: "Comment fonctionne un détecteur de mouvement ?", a: "Un détecteur de mouvement infrarouge repère la chaleur et le déplacement d'un corps dans son champ de détection, et déclenche une alerte si l'alarme est armée au moment de la détection." },
+      { q: "Peut-on installer un détecteur de mouvement en extérieur ?", a: "Oui. Il existe des modèles spécifiquement conçus pour résister aux intempéries et couvrir des espaces extérieurs comme une cour, un parking ou un jardin." },
+      { q: "Le détecteur se déclenche-t-il au passage d'un animal ?", a: "Les détecteurs équipés d'une fonction d'immunité animaux sont réglés pour ignorer les petits animaux domestiques, limitant les fausses alertes tout en restant sensibles à une présence humaine." },
+      { q: "Quelle portée couvre un détecteur de mouvement ?", a: "Cela dépend du modèle, généralement entre 10 et 15 mètres avec un angle de détection large. Le choix du modèle et son positionnement sont adaptés à la configuration de chaque pièce ou zone." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Alarme périmétrique",
+    pageTitle: "Alarme Périmétrique à Abidjan : Détection avant l'Intrusion",
+    href: "/services/alarme-perimetrique",
+    icon: Antenna,
+    desc: "Systèmes de détection périmétrique pour repérer une intrusion avant qu'elle n'entre.",
+    image: IMG_ALARME,
+    alt: "alarme perimetrique abidjan",
+    seoTitle: "Alarme Périmétrique à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme périmétrique à Abidjan : détection sur clôture et périmètre extérieur, avant toute entrée dans les locaux. Installation pro. Demander un audit.",
+    longDesc: "L'alarme périmétrique détecte une intrusion dès le franchissement de la clôture ou du périmètre, avant même l'entrée dans le bâtiment. Spécialiste de l'alarme périmétrique à Angré Star 14, Abidjan, Entreprise informatique protège les sites étendus (entrepôts, sites industriels, résidences).",
+    contentIntro: "Nous installons une détection sur votre périmètre extérieur — clôture, barrière infrarouge ou détecteurs volumétriques — pour gagner un temps précieux avant qu'un intrus n'atteigne vos bâtiments.",
+    features: [
+      "Détection sur clôture — capteurs signalant toute tentative de franchissement ou d'escalade.",
+      "Barrières infrarouges — faisceaux invisibles détectant tout passage dans le périmètre.",
+      "Alerte précoce — temps de réaction gagné avant que l'intrus n'atteigne le bâtiment.",
+      "Adapté aux grands sites — solution pensée pour entrepôts, sites industriels et grandes propriétés."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'une alarme périmétrique ?", a: "C'est un système de détection installé en limite de propriété (clôture, barrière) qui signale toute tentative d'intrusion avant même que l'intrus n'atteigne le bâtiment, offrant un temps de réaction supplémentaire." },
+      { q: "Pour quel type de site l'alarme périmétrique est-elle recommandée ?", a: "Elle est particulièrement adaptée aux sites étendus avec un périmètre extérieur à protéger : entrepôts, sites industriels, résidences avec terrain, ou tout site où un simple détecteur intérieur arrive trop tard." },
+      { q: "Les conditions météo affectent-elles la détection périmétrique ?", a: "Le vent, la pluie ou de petits animaux peuvent, selon la technologie, générer de fausses alertes. Nous sélectionnons et réglons le matériel pour limiter ce risque selon votre environnement." },
+      { q: "Peut-on coupler l'alarme périmétrique à des caméras ?", a: "Oui. Associer la détection périmétrique à des caméras orientées sur le point détecté permet de vérifier visuellement l'alerte avant d'intervenir." }
+    ]
+  },
+  {
+    category: "Alarme anti-intrusion",
+    label: "Sécurité électronique",
+    pageTitle: "Sécurité Électronique pour Entreprises à Abidjan",
+    href: "/services/securite-electronique",
+    icon: ShieldCheck,
+    desc: "Solutions globales de sécurité électronique : alarme, vidéosurveillance et contrôle d'accès.",
+    image: IMG_SECU,
+    alt: "securite electronique entreprise abidjan",
+    seoTitle: "Sécurité Électronique à Abidjan | Entreprise informatique",
+    seoDesc: "Sécurité électronique à Abidjan : alarme anti-intrusion, vidéosurveillance et contrôle d'accès intégrés en une seule solution. Demander un audit.",
+    longDesc: "La sécurité électronique combine plusieurs technologies — alarme, vidéosurveillance, contrôle d'accès — pour une protection globale et cohérente. Spécialiste de la sécurité électronique à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions intégrées pour vos locaux.",
+    contentIntro: "Nous concevons une architecture de sécurité électronique globale, où alarme, caméras et contrôle d'accès communiquent entre eux, pour une protection plus efficace et une gestion simplifiée.",
+    features: [
+      "Vision globale de la sécurité — alarme, vidéosurveillance et contrôle d'accès pensés ensemble.",
+      "Interopérabilité des systèmes — une alerte sur l'un déclenche une action sur les autres.",
+      "Supervision centralisée — une seule interface pour piloter l'ensemble de votre sécurité.",
+      "Accompagnement global — un seul interlocuteur pour l'étude, l'installation et la maintenance."
+    ],
+    faq: [
+      { q: "Qu'est-ce que la sécurité électronique ?", a: "C'est l'ensemble des technologies électroniques dédiées à la sécurité d'un site : alarme anti-intrusion, vidéosurveillance et contrôle d'accès, pouvant fonctionner de façon coordonnée pour une protection globale." },
+      { q: "Pourquoi combiner alarme, caméras et contrôle d'accès ?", a: "Combinés, ces systèmes se renforcent mutuellement : une alarme déclenchée peut activer l'enregistrement d'une caméra, et le contrôle d'accès peut verrouiller certaines zones automatiquement, pour une réponse plus efficace." },
+      { q: "Est-il possible de tout piloter depuis une seule application ?", a: "Oui. Lorsque les systèmes sont conçus pour s'interfacer, une interface unique permet de superviser alarme, caméras et accès, simplifiant la gestion quotidienne de la sécurité." },
+      { q: "Un seul prestataire peut-il gérer tous ces systèmes ?", a: "Oui, c'est même recommandé : un interlocuteur unique garantit une cohérence technique entre les systèmes et une responsabilité claire en cas d'incident ou de panne." }
+    ]
   }
 ];
 
@@ -1493,6 +1755,12 @@ export const serviceCategories = [
     pillarHref: "/services/controle-acces",
     icon: Fingerprint,
     items: extraServices.filter((s) => s.category === "Contrôle d'accès"),
+  },
+  {
+    name: "Alarme anti-intrusion",
+    pillarHref: "/services/alarme-anti-intrusion",
+    icon: Siren,
+    items: extraServices.filter((s) => s.category === "Alarme anti-intrusion"),
   },
 ];
 

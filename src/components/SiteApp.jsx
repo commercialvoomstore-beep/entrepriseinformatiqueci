@@ -5,7 +5,7 @@ import {
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
   Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
-  Fingerprint
+  Fingerprint, Siren
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -755,6 +755,47 @@ export const services = [
       {
         q: "Que se passe-t-il en cas de coupure électrique ?",
         a: "Les installations sont dimensionnées avec des solutions de secours (batteries, mode dégradé) pour garantir la sécurité des personnes (ouverture en cas d'urgence) tout en maintenant le contrôle des accès dès le retour du courant."
+      }
+    ]
+  },
+  {
+    label: "Alarme anti-intrusion",
+    pageTitle: "Alarme Anti-Intrusion pour Entreprises à Angré Star 14, Abidjan",
+    href: "/services/alarme-anti-intrusion",
+    icon: Siren,
+    desc: "Installation de systèmes d'alarme anti-intrusion pour protéger vos locaux.",
+    image: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80",
+    alt: "alarme anti-intrusion entreprise cote d'ivoire",
+    seoTitle: "Alarme Anti-Intrusion pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme anti-intrusion à Abidjan : détecteurs de mouvement, sirène, alerte à distance et télésurveillance pour protéger vos locaux. Demander un audit.",
+    longDesc: "Dissuader et détecter toute intrusion dans vos locaux, de jour comme de nuit, est essentiel pour protéger vos biens et vos équipes. Spécialiste de l'alarme anti-intrusion à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de détection fiables pour les entreprises et les particuliers de Côte d'Ivoire.",
+    contentIntro: "Du simple détecteur de mouvement à l'alarme périmétrique complète, nous concevons un système adapté à vos locaux, avec alerte immédiate sur votre téléphone en cas de déclenchement, de jour comme de nuit.",
+    features: [
+      "Détecteurs de mouvement et d'ouverture — couverture des pièces, portes et fenêtres sensibles de vos locaux.",
+      "Sirène intérieure et extérieure — dissuasion immédiate et signalement sonore en cas d'intrusion détectée.",
+      "Alerte à distance — notification instantanée sur votre smartphone, avec possibilité de télésurveillance.",
+      "Mise en service centralisée — armement et désarmement simples, par clavier, badge ou application mobile."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un système d'alarme anti-intrusion ?",
+        a: "Un système d'alarme anti-intrusion détecte une présence non autorisée dans un local (par mouvement, ouverture de porte ou bris de vitre) et déclenche une réponse — sirène, alerte sur smartphone, voire transmission à une société de télésurveillance."
+      },
+      {
+        q: "Quelle est la différence entre une alarme filaire et une alarme sans fil ?",
+        a: "Une alarme filaire relie chaque détecteur par câble à la centrale, ce qui est très fiable mais demande des travaux. Une alarme sans fil communique par radio, ce qui simplifie fortement l'installation, notamment dans les bâtiments existants."
+      },
+      {
+        q: "Puis-je recevoir une alerte sur mon téléphone en cas d'intrusion ?",
+        a: "Oui. Les systèmes modernes envoient une notification immédiate sur votre smartphone dès qu'un détecteur se déclenche, avec la possibilité de visualiser vos caméras si le système est couplé à la vidéosurveillance."
+      },
+      {
+        q: "L'alarme peut-elle être couplée à la vidéosurveillance ?",
+        a: "Oui. Associer l'alarme anti-intrusion à des caméras permet de vérifier visuellement une alerte en temps réel et de conserver une preuve en cas d'intrusion avérée."
+      },
+      {
+        q: "Que se passe-t-il en cas de coupure de courant ou de coupure de ligne ?",
+        a: "Les centrales d'alarme intègrent une batterie de secours qui maintient le système actif plusieurs heures en cas de coupure électrique, et certains systèmes utilisent une double transmission (réseau et GSM) pour rester joignables même en cas de coupure de ligne."
       }
     ]
   }
