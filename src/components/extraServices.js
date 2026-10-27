@@ -7,6 +7,7 @@ import {
   Fingerprint, KeyRound, CreditCard, ScanFace, DoorClosed,
   Siren, AlertTriangle, Home, ShieldAlert, Scan, Antenna, ShieldCheck,
   Flame, Thermometer, BellRing, AlertCircle, Hand,
+  Terminal, Layers, Save, Monitor, Database, Cpu,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -29,6 +30,7 @@ const IMG_STARLINK = "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420a
 const IMG_ACCES = "https://images.unsplash.com/photo-1601933470928-c5c53f08b4f8?auto=format&fit=crop&w=800&q=80";
 const IMG_ALARME = "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80";
 const IMG_INCENDIE = "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80";
+const IMG_SYSTEMES = "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80";
 
 export const extraServices = [
   {
@@ -1980,6 +1982,344 @@ export const extraServices = [
       { q: "Que faire si un détecteur se déclenche à tort fréquemment ?", a: "Nous diagnostiquons la cause (encrassement, mauvais emplacement, environnement inadapté) et procédons à un nettoyage, un réglage ou un remplacement du détecteur concerné." },
       { q: "Intervenez-vous sur un système installé par un autre prestataire ?", a: "Oui. Après un état des lieux de l'installation existante, nous pouvons en assurer la maintenance et proposer, si besoin, des mises à niveau pour la mettre en conformité." }
     ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Serveur informatique",
+    pageTitle: "Serveur Informatique pour Entreprises à Abidjan",
+    href: "/services/serveur-informatique",
+    icon: Server,
+    desc: "Fourniture et installation de serveurs informatiques adaptés à votre activité.",
+    image: IMG_SYSTEMES,
+    alt: "serveur informatique entreprise abidjan",
+    seoTitle: "Serveur Informatique à Abidjan | Entreprise informatique",
+    seoDesc: "Serveur informatique à Abidjan : choix, fourniture et installation adaptés à votre activité, physique ou virtualisé. Demander un audit.",
+    longDesc: "Choisir le bon serveur, c'est poser les fondations de tout votre système d'information. Spécialiste des serveurs informatiques à Angré Star 14, Abidjan, Entreprise informatique conseille et installe des serveurs dimensionnés pour votre activité, aujourd'hui et demain.",
+    contentIntro: "Nous analysons vos besoins réels (nombre d'utilisateurs, applications, croissance prévue) pour recommander et installer un serveur adapté, physique ou virtualisé, sans surdimensionnement inutile.",
+    features: [
+      "Audit des besoins — dimensionnement du serveur selon vos applications et votre nombre d'utilisateurs.",
+      "Fourniture et installation — matériel sélectionné parmi les meilleurs constructeurs, configuré sur place.",
+      "Serveur physique ou virtualisé — choix adapté à votre budget et à vos contraintes d'évolutivité.",
+      "Sécurisation dès l'installation — mises à jour, antivirus et sauvegarde configurés dès la mise en service."
+    ],
+    faq: [
+      { q: "Quel type de serveur choisir pour une PME ?", a: "Cela dépend du nombre d'utilisateurs, des applications utilisées et du budget. Un audit permet de recommander un serveur physique dédié ou une solution virtualisée, dimensionnée pour vos besoins actuels et futurs." },
+      { q: "Faut-il un serveur même pour une petite entreprise ?", a: "Dès que plusieurs collaborateurs partagent des fichiers, des applications métiers ou nécessitent une sauvegarde centralisée, un serveur apporte fiabilité et sécurité, même pour une petite structure." },
+      { q: "Combien de temps dure la mise en service d'un serveur ?", a: "Pour un serveur standard, l'installation et la configuration se font généralement en quelques jours après validation du dimensionnement, selon la complexité des applications à migrer." },
+      { q: "Le serveur est-il évolutif si mon entreprise grandit ?", a: "Oui. Un dimensionnement avec marge et, le cas échéant, une architecture virtualisée permettent d'ajouter des ressources ou des services sans tout remplacer." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Installation serveur",
+    pageTitle: "Installation de Serveur à Abidjan : Mise en Service Professionnelle",
+    href: "/services/installation-serveur",
+    icon: Wrench,
+    desc: "Installation professionnelle de votre serveur, de la configuration à la mise en service.",
+    image: IMG_SUPPORT,
+    alt: "installation serveur abidjan",
+    seoTitle: "Installation de Serveur à Abidjan | Entreprise informatique",
+    seoDesc: "Installation de serveur à Abidjan : configuration système, migration des données et sécurisation. Mise en service sans interruption. Demander un audit.",
+    longDesc: "Une installation de serveur rigoureuse évite bien des incidents futurs. Spécialiste de l'installation de serveurs à Angré Star 14, Abidjan, Entreprise informatique configure et met en service votre serveur selon les bonnes pratiques, avec un impact minimal sur votre activité.",
+    contentIntro: "Nous prenons en charge l'installation complète : système d'exploitation, rôles et services, migration des données existantes et tests, pour une bascule maîtrisée vers votre nouveau serveur.",
+    features: [
+      "Installation du système — configuration de base sécurisée et optimisée pour votre usage.",
+      "Migration des données — transfert de vos fichiers et applications depuis l'ancien environnement.",
+      "Tests et validation — vérification du bon fonctionnement avant la mise en production.",
+      "Documentation remise — schéma de l'installation et accès pour une administration future facilitée."
+    ],
+    faq: [
+      { q: "L'installation d'un serveur interrompt-elle l'activité ?", a: "Nous planifions la bascule (souvent hors heures ouvrées) et testons l'environnement avant la mise en production, afin de limiter au maximum l'impact sur votre activité." },
+      { q: "Peut-on migrer les données de l'ancien serveur ?", a: "Oui. Nous migrons vos fichiers, applications et configurations vers le nouveau serveur, en vérifiant l'intégrité des données avant de basculer définitivement." },
+      { q: "L'installation inclut-elle la sécurisation du serveur ?", a: "Oui. Mises à jour, pare-feu, antivirus et sauvegarde sont configurés dès l'installation, pour un serveur protégé dès sa mise en service." },
+      { q: "Combien de temps dure l'installation d'un serveur ?", a: "Cela dépend de la complexité de l'environnement et du volume de données à migrer. Un cadrage préalable permet d'établir un planning précis." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Administration serveur",
+    pageTitle: "Administration de Serveur à Abidjan : Suivi et Optimisation",
+    href: "/services/administration-serveur",
+    icon: Settings,
+    desc: "Administration proactive de vos serveurs : supervision, mises à jour et optimisation.",
+    image: IMG_SERVEUR,
+    alt: "administration serveur abidjan",
+    seoTitle: "Administration de Serveur à Abidjan | Entreprise informatique",
+    seoDesc: "Administration de serveur à Abidjan : supervision continue, mises à jour, optimisation des performances et gestion des droits. Demander un audit.",
+    longDesc: "Un serveur bien administré reste performant, sécurisé et fiable dans la durée. Spécialiste de l'administration de serveurs à Angré Star 14, Abidjan, Entreprise informatique assure le suivi quotidien de vos serveurs, pour qu'ils restent à la hauteur de vos besoins.",
+    contentIntro: "Nous supervisons vos serveurs en continu, appliquons les correctifs nécessaires, optimisons les performances et gérons les droits d'accès, afin que votre infrastructure reste fiable sans mobiliser vos équipes.",
+    features: [
+      "Supervision continue — surveillance des ressources, des espaces disques et des services critiques.",
+      "Mises à jour et correctifs — application régulière des patchs de sécurité et de performance.",
+      "Gestion des droits d'accès — attribution et révision des permissions utilisateurs sur le serveur.",
+      "Optimisation des performances — ajustements réguliers pour éviter ralentissements et saturations."
+    ],
+    faq: [
+      { q: "Qu'inclut l'administration d'un serveur ?", a: "Elle inclut la supervision, les mises à jour, la gestion des sauvegardes, des droits d'accès, l'optimisation des performances et le dépannage en cas d'incident, pour maintenir le serveur fiable et sécurisé." },
+      { q: "Faut-il une administration continue ou ponctuelle ?", a: "Une administration continue (contrat de supervision régulier) permet de prévenir les incidents avant qu'ils n'impactent l'activité, contrairement à une intervention ponctuelle uniquement en cas de panne." },
+      { q: "Pouvez-vous administrer un serveur que nous n'avons pas installé ?", a: "Oui. Après un audit de l'installation existante, nous assurons l'administration de serveurs déjà en place, quel que soit le prestataire initial." },
+      { q: "Comment savoir si mon serveur est bien administré ?", a: "Des signes d'alerte existent : lenteurs récurrentes, absence de mises à jour, sauvegardes non vérifiées ou droits d'accès mal maîtrisés. Un audit objective l'état réel de votre administration actuelle." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Serveur Windows",
+    pageTitle: "Serveur Windows pour Entreprises à Abidjan",
+    href: "/services/serveur-windows",
+    icon: Monitor,
+    desc: "Installation et administration de serveurs Windows Server et Active Directory.",
+    image: IMG_SYSTEMES,
+    alt: "serveur windows entreprise abidjan",
+    seoTitle: "Serveur Windows à Abidjan | Entreprise informatique",
+    seoDesc: "Serveur Windows à Abidjan : installation, Active Directory, GPO et intégration Microsoft 365. Administration professionnelle. Demander un audit.",
+    longDesc: "Windows Server s'impose naturellement pour les entreprises déjà équipées en environnement Microsoft. Spécialiste des serveurs Windows à Angré Star 14, Abidjan, Entreprise informatique installe et administre des environnements Windows Server robustes et bien intégrés.",
+    contentIntro: "Nous installons et configurons votre serveur Windows, avec Active Directory pour la gestion centralisée des comptes et des droits, en cohérence avec votre environnement Microsoft 365 existant.",
+    features: [
+      "Installation Windows Server — configuration selon les rôles nécessaires (fichiers, impression, applications).",
+      "Active Directory — annuaire centralisé pour la gestion des comptes, groupes et droits d'accès.",
+      "Stratégies de groupe (GPO) — application automatisée de règles de sécurité et de configuration.",
+      "Intégration Microsoft 365 — cohérence entre votre serveur local et vos outils cloud Microsoft."
+    ],
+    faq: [
+      { q: "Pourquoi choisir un serveur Windows plutôt que Linux ?", a: "Windows Server s'intègre naturellement avec les environnements Microsoft 365 et les applications métiers conçues pour Windows, et offre une administration via Active Directory bien connue des équipes IT." },
+      { q: "Qu'est-ce qu'Active Directory ?", a: "Active Directory est l'annuaire centralisé de Windows Server qui gère les comptes utilisateurs, les groupes et les droits d'accès à l'ensemble des ressources du réseau, depuis un point unique." },
+      { q: "Qu'est-ce qu'une GPO (stratégie de groupe) ?", a: "Une GPO est une règle appliquée automatiquement à des utilisateurs ou des postes via Active Directory, par exemple pour imposer une politique de mot de passe, restreindre certains accès ou déployer une configuration standard." },
+      { q: "Un serveur Windows fonctionne-t-il bien avec Microsoft 365 ?", a: "Oui. Windows Server et Microsoft 365 s'intègrent naturellement, notamment via la synchronisation des comptes Active Directory, pour une gestion cohérente entre votre infrastructure locale et le cloud." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Serveur Linux",
+    pageTitle: "Serveur Linux pour Entreprises à Abidjan",
+    href: "/services/serveur-linux",
+    icon: Terminal,
+    desc: "Installation et administration de serveurs Linux pour applications et hébergement.",
+    image: IMG_SYSTEMES,
+    alt: "serveur linux entreprise abidjan",
+    seoTitle: "Serveur Linux à Abidjan | Entreprise informatique",
+    seoDesc: "Serveur Linux à Abidjan : installation, administration et sécurisation pour applications, bases de données et hébergement web. Demander un audit.",
+    longDesc: "Linux reste une référence pour l'hébergement web, les bases de données et de nombreuses applications métiers, pour sa stabilité et sa robustesse. Spécialiste des serveurs Linux à Angré Star 14, Abidjan, Entreprise informatique installe et administre des environnements Linux fiables.",
+    contentIntro: "Nous installons et configurons votre serveur Linux selon vos besoins (applications, bases de données, hébergement web), avec une sécurisation rigoureuse et une administration à distance efficace.",
+    features: [
+      "Choix de la distribution — sélection adaptée à votre usage (Ubuntu, Debian, Rocky Linux, etc.).",
+      "Configuration des services — serveur web, base de données ou applications métiers installés et optimisés.",
+      "Sécurisation en profondeur — durcissement du système, pare-feu et accès SSH sécurisé.",
+      "Administration à distance — suivi et maintenance efficaces en ligne de commande."
+    ],
+    faq: [
+      { q: "Pourquoi choisir Linux pour un serveur d'entreprise ?", a: "Linux est réputé pour sa stabilité, sa sécurité et sa légèreté en ressources, ce qui en fait un excellent choix pour l'hébergement web, les bases de données et de nombreuses applications métiers." },
+      { q: "Quelle distribution Linux choisir ?", a: "Le choix dépend de l'usage et des applications à héberger. Nous recommandons la distribution la plus adaptée (Ubuntu Server, Debian, Rocky Linux, etc.) selon vos besoins de support et de compatibilité." },
+      { q: "Un serveur Linux est-il plus sécurisé qu'un serveur Windows ?", a: "Aucun système n'est intrinsèquement invulnérable ; la sécurité dépend surtout de la configuration et de la maintenance. Linux présente néanmoins une surface d'attaque souvent plus réduite pour certains usages, notamment l'hébergement de services." },
+      { q: "Peut-on administrer un serveur Linux à distance en toute sécurité ?", a: "Oui. L'administration se fait généralement via SSH, avec authentification par clé et restrictions d'accès, permettant une gestion à distance sécurisée et efficace." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Virtualisation serveur",
+    pageTitle: "Virtualisation de Serveur à Abidjan : Optimisez vos Ressources",
+    href: "/services/virtualisation-serveur",
+    icon: Layers,
+    desc: "Virtualisation de vos serveurs pour optimiser les ressources et simplifier la reprise d'activité.",
+    image: IMG_TECH,
+    alt: "virtualisation serveur abidjan",
+    seoTitle: "Virtualisation de Serveur à Abidjan | Entreprise informatique",
+    seoDesc: "Virtualisation de serveur à Abidjan : plusieurs serveurs virtuels sur une machine physique, snapshots et reprise rapide. Demander un audit.",
+    longDesc: "La virtualisation permet de faire tourner plusieurs serveurs virtuels sur une seule machine physique, pour optimiser vos ressources et simplifier la continuité d'activité. Spécialiste de la virtualisation à Angré Star 14, Abidjan, Entreprise informatique déploie des infrastructures virtualisées performantes.",
+    contentIntro: "Nous concevons votre infrastructure virtualisée (VMware, Hyper-V ou Proxmox) pour héberger plusieurs serveurs sur un matériel optimisé, avec des sauvegardes par snapshot et une reprise d'activité facilitée.",
+    features: [
+      "Consolidation des serveurs — plusieurs machines virtuelles sur un seul serveur physique performant.",
+      "Snapshots et sauvegardes rapides — restauration d'un serveur virtuel en quelques minutes.",
+      "Isolation des environnements — chaque serveur virtuel fonctionne indépendamment des autres.",
+      "Reprise d'activité facilitée — migration et restauration des machines virtuelles simplifiées."
+    ],
+    faq: [
+      { q: "Qu'est-ce que la virtualisation de serveur ?", a: "La virtualisation permet de faire fonctionner plusieurs serveurs virtuels indépendants sur une seule machine physique, chacun avec son propre système d'exploitation, optimisant ainsi les ressources matérielles disponibles." },
+      { q: "Quels sont les avantages de la virtualisation ?", a: "Elle réduit le nombre de machines physiques nécessaires, facilite les sauvegardes (via snapshots), simplifie la reprise après incident et permet d'allouer les ressources plus efficacement selon les besoins réels." },
+      { q: "Quelle solution de virtualisation recommandez-vous ?", a: "Le choix dépend de votre budget et de votre environnement (VMware, Microsoft Hyper-V, Proxmox). Nous recommandons la solution la plus adaptée selon vos contraintes techniques et financières." },
+      { q: "La virtualisation est-elle accessible aux PME ?", a: "Oui. Même avec un serveur unique, la virtualisation apporte des bénéfices concrets (isolation des services, snapshots, flexibilité) accessibles à des budgets de PME." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "NAS entreprise",
+    pageTitle: "NAS pour Entreprises à Abidjan : Stockage Centralisé et Sécurisé",
+    href: "/services/nas-entreprise",
+    icon: HardDrive,
+    desc: "Installation de solutions NAS pour centraliser et sécuriser le stockage de vos fichiers.",
+    image: IMG_HARDWARE,
+    alt: "nas entreprise abidjan",
+    seoTitle: "NAS Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "NAS entreprise à Abidjan : stockage centralisé, RAID, sauvegarde et accès à distance sécurisé. Installation professionnelle. Demander un audit.",
+    longDesc: "Un NAS (stockage en réseau) centralise vos fichiers dans un espace partagé, sécurisé et accessible à toute l'équipe. Spécialiste des solutions NAS à Angré Star 14, Abidjan, Entreprise informatique installe et configure des systèmes de stockage fiables et évolutifs.",
+    contentIntro: "Nous dimensionnons et installons votre NAS avec une configuration RAID pour la tolérance aux pannes, des droits d'accès par dossier et, si besoin, un accès sécurisé à distance pour vos équipes mobiles.",
+    features: [
+      "Stockage centralisé — un seul espace partagé pour tous les fichiers de l'entreprise.",
+      "Protection RAID — tolérance aux pannes de disque, sans perte de données.",
+      "Droits d'accès par dossier — chaque collaborateur accède uniquement aux ressources qui le concernent.",
+      "Accès distant sécurisé — consultation de vos fichiers depuis l'extérieur, en toute sécurité."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un NAS ?", a: "Un NAS (Network Attached Storage) est un serveur de stockage dédié, connecté au réseau, qui centralise les fichiers de l'entreprise dans un espace partagé accessible à tous les collaborateurs autorisés." },
+      { q: "Qu'est-ce que le RAID et pourquoi est-il important ?", a: "Le RAID répartit les données sur plusieurs disques durs pour se protéger contre la panne de l'un d'entre eux. En cas de défaillance d'un disque, les données restent accessibles, le temps de le remplacer." },
+      { q: "Le NAS remplace-t-il un serveur classique ?", a: "Pour le stockage de fichiers et certaines applications légères, un NAS peut suffire. Pour des applications métiers complexes ou Active Directory, un serveur dédié reste généralement préférable." },
+      { q: "Peut-on accéder au NAS depuis l'extérieur de l'entreprise ?", a: "Oui, avec une configuration sécurisée (VPN ou accès chiffré dédié), vos collaborateurs peuvent consulter leurs fichiers à distance en toute sécurité." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Sauvegarde informatique",
+    pageTitle: "Sauvegarde Informatique pour Entreprises à Abidjan",
+    href: "/services/sauvegarde-informatique",
+    icon: Save,
+    desc: "Sauvegarde automatisée de vos données informatiques, locale et externalisée.",
+    image: IMG_SERVEUR,
+    alt: "sauvegarde informatique entreprise abidjan",
+    seoTitle: "Sauvegarde Informatique à Abidjan | Entreprise informatique",
+    seoDesc: "Sauvegarde informatique à Abidjan : sauvegardes automatisées, locales et externalisées, tests de restauration réguliers. Demander un audit.",
+    longDesc: "Perdre ses données à cause d'une panne, d'un vol ou d'un ransomware peut coûter très cher à une entreprise. Spécialiste de la sauvegarde informatique à Angré Star 14, Abidjan, Entreprise informatique met en place des stratégies de sauvegarde fiables et automatisées.",
+    contentIntro: "Nous automatisons la sauvegarde de vos postes, serveurs et applications critiques, avec une copie locale pour une restauration rapide et une copie externalisée pour la résilience face aux sinistres majeurs.",
+    features: [
+      "Sauvegardes automatisées — planification quotidienne sans intervention manuelle de vos équipes.",
+      "Double copie (locale et externalisée) — restauration rapide et protection contre les sinistres majeurs.",
+      "Tests de restauration réguliers — vérification que les sauvegardes sont réellement exploitables.",
+      "Rétention adaptée — conservation de plusieurs versions pour revenir en arrière si nécessaire."
+    ],
+    faq: [
+      { q: "Quelle est la différence entre une sauvegarde locale et externalisée ?", a: "La sauvegarde locale permet une restauration rapide en cas d'incident mineur, mais reste vulnérable aux sinistres physiques du site. La sauvegarde externalisée (cloud ou site distant) protège contre les sinistres majeurs (incendie, vol, ransomware)." },
+      { q: "À quelle fréquence sauvegarder ses données ?", a: "Pour la plupart des entreprises, une sauvegarde quotidienne automatisée offre un bon équilibre. Les données les plus critiques peuvent justifier une fréquence plus élevée." },
+      { q: "Comment savoir si mes sauvegardes fonctionnent réellement ?", a: "Seul un test de restauration régulier le garantit. Une sauvegarde jamais testée peut s'avérer incomplète ou corrompue le jour où elle est nécessaire." },
+      { q: "La sauvegarde protège-t-elle contre les ransomwares ?", a: "Une sauvegarde correctement isolée et, idéalement, immuable (non modifiable pendant une période définie) constitue l'une des meilleures protections contre les ransomwares, qui ciblent souvent les sauvegardes en priorité." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Solution de sauvegarde",
+    pageTitle: "Solution de Sauvegarde pour Entreprises à Abidjan",
+    href: "/services/solution-de-sauvegarde",
+    icon: Database,
+    desc: "Conception de solutions de sauvegarde sur mesure, adaptées à la criticité de vos données.",
+    image: IMG_SERVEUR,
+    alt: "solution de sauvegarde abidjan",
+    seoTitle: "Solution de Sauvegarde à Abidjan | Entreprise informatique",
+    seoDesc: "Solution de sauvegarde à Abidjan : RTO/RPO définis, sauvegardes immuables et plan de reprise d'activité sur mesure. Demander un audit.",
+    longDesc: "Chaque entreprise a des besoins de sauvegarde différents selon la criticité de ses données et de ses applications. Spécialiste des solutions de sauvegarde à Angré Star 14, Abidjan, Entreprise informatique conçoit une stratégie sur mesure, alignée sur vos contraintes réelles.",
+    contentIntro: "Nous définissons avec vous des objectifs de délai et de perte de données acceptables (RTO/RPO), puis concevons une solution de sauvegarde — locale, cloud ou hybride — dimensionnée pour les atteindre.",
+    features: [
+      "Définition des RTO/RPO — objectifs de délai et de perte de données maximale adaptés à chaque système.",
+      "Sauvegardes immuables — protection renforcée contre la suppression ou la modification malveillante.",
+      "Solution hybride — combinaison locale et cloud selon la criticité de chaque donnée.",
+      "Plan de reprise associé — procédure claire pour restaurer rapidement vos systèmes après incident."
+    ],
+    faq: [
+      { q: "Que signifient RTO et RPO ?", a: "Le RTO (Recovery Time Objective) est le délai maximal acceptable pour remettre un système en service après un incident. Le RPO (Recovery Point Objective) est la quantité maximale de données que l'entreprise accepte de perdre, mesurée en temps depuis la dernière sauvegarde." },
+      { q: "Toutes les données méritent-elles le même niveau de sauvegarde ?", a: "Non. Les données et applications critiques justifient une sauvegarde plus fréquente et des RTO/RPO plus stricts, tandis que des données moins sensibles peuvent se contenter d'une sauvegarde classique, pour maîtriser les coûts." },
+      { q: "Qu'est-ce qu'une sauvegarde immuable ?", a: "Une sauvegarde immuable ne peut être ni modifiée ni supprimée pendant une période définie, même par un administrateur ou un logiciel malveillant, ce qui la protège efficacement contre les ransomwares." },
+      { q: "Une solution de sauvegarde hybride est-elle plus coûteuse ?", a: "Elle demande un investissement initial, mais permet souvent d'optimiser les coûts en réservant le cloud aux données réellement critiques, tout en gardant une restauration rapide en local pour les incidents courants." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Cybersécurité entreprise",
+    pageTitle: "Cybersécurité d'Entreprise à Abidjan : Protection Globale",
+    href: "/services/cybersecurite-entreprise",
+    icon: ShieldCheck,
+    desc: "Stratégies de cybersécurité complètes pour protéger vos systèmes et vos données.",
+    image: IMG_SECU,
+    alt: "cybersecurite entreprise abidjan",
+    seoTitle: "Cybersécurité d'Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Cybersécurité d'entreprise à Abidjan : pare-feu, EDR, sauvegarde et sensibilisation des équipes. Protection globale. Demander un audit.",
+    longDesc: "La cybersécurité d'entreprise combine plusieurs couches de protection pour réduire les risques face aux menaces actuelles. Spécialiste de la cybersécurité à Angré Star 14, Abidjan, Entreprise informatique protège vos systèmes, vos données et vos collaborateurs.",
+    contentIntro: "Nous combinons pare-feu, protection des postes, sauvegarde et sensibilisation des équipes pour réduire votre surface d'attaque et limiter l'impact d'un incident, s'il devait survenir malgré tout.",
+    features: [
+      "Protection périmétrique — pare-feu nouvelle génération filtrant le trafic entrant et sortant.",
+      "Protection des postes et serveurs — solutions EDR détectant les comportements malveillants en temps réel.",
+      "Sauvegarde et plan de reprise — garantie de pouvoir repartir rapidement en cas d'incident.",
+      "Sensibilisation des collaborateurs — réduction du risque humain, première cause de compromission."
+    ],
+    faq: [
+      { q: "Par où commencer une démarche de cybersécurité en entreprise ?", a: "Un audit de sécurité permet d'identifier vos vulnérabilités prioritaires (postes, serveurs, sauvegardes, pratiques des utilisateurs) et de bâtir un plan d'action réaliste, adapté à votre budget." },
+      { q: "Un pare-feu suffit-il à protéger mon entreprise ?", a: "Non. Le pare-feu est une brique essentielle mais doit être complété par la protection des postes (EDR), des sauvegardes fiables et la sensibilisation des collaborateurs, pour une protection réellement efficace." },
+      { q: "Quel est le coût d'une stratégie de cybersécurité pour une PME ?", a: "Le coût dépend du périmètre couvert et du niveau de protection souhaité. Un audit permet d'établir un plan priorisé, pour investir d'abord sur les protections les plus critiques selon votre budget." },
+      { q: "La cybersécurité concerne-t-elle aussi les petites entreprises ?", a: "Oui, et c'est même crucial : les PME sont des cibles fréquentes car elles disposent souvent de moins de protections que les grands groupes, ce qui en fait des cibles privilégiées pour les cybercriminels." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Firewall entreprise",
+    pageTitle: "Firewall (Pare-feu) pour Entreprises à Abidjan",
+    href: "/services/firewall-entreprise",
+    icon: ShieldAlert,
+    desc: "Installation et configuration de pare-feu nouvelle génération pour sécuriser votre réseau.",
+    image: IMG_SECU,
+    alt: "firewall entreprise abidjan",
+    seoTitle: "Firewall Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Firewall entreprise à Abidjan : pare-feu nouvelle génération (NGFW), filtrage, VPN intégré et supervision. Installation pro. Demander un audit.",
+    longDesc: "Le pare-feu est la première ligne de défense de votre réseau contre les menaces venues d'Internet. Spécialiste des firewalls d'entreprise à Angré Star 14, Abidjan, Entreprise informatique installe et configure des pare-feu nouvelle génération adaptés à votre trafic.",
+    contentIntro: "Nous dimensionnons, installons et configurons votre pare-feu selon votre trafic et vos besoins (filtrage, VPN, segmentation), avec une supervision pour détecter toute anomalie.",
+    features: [
+      "Pare-feu nouvelle génération (NGFW) — filtrage avancé du trafic entrant et sortant.",
+      "VPN intégré — accès distant sécurisé pour le télétravail et l'interconnexion de sites.",
+      "Segmentation du réseau — règles appliquées par zone pour limiter la propagation d'un incident.",
+      "Supervision et journalisation — suivi du trafic et alertes en cas d'activité suspecte."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un pare-feu nouvelle génération (NGFW) ?", a: "Un NGFW va au-delà du filtrage classique par ports et adresses IP : il analyse le contenu du trafic, détecte les menaces applicatives et intègre souvent des fonctions VPN et de prévention d'intrusion." },
+      { q: "Mon entreprise a-t-elle besoin d'un pare-feu professionnel ?", a: "Oui, dès que votre réseau héberge des données sensibles ou des applications critiques. Un pare-feu professionnel offre une protection bien supérieure à celle d'un routeur grand public." },
+      { q: "Le pare-feu peut-il gérer les accès VPN ?", a: "Oui. La plupart des pare-feu d'entreprise intègrent une fonction VPN, permettant de sécuriser les accès distants et l'interconnexion entre sites depuis le même équipement." },
+      { q: "Comment savoir si mon pare-feu actuel est suffisant ?", a: "Un audit de sécurité évalue la configuration et les capacités de votre pare-feu actuel face aux menaces actuelles, et recommande une mise à niveau si nécessaire." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "VPN entreprise",
+    pageTitle: "VPN Entreprise à Abidjan : Accès Distant Sécurisé",
+    href: "/services/vpn-entreprise",
+    icon: Lock,
+    desc: "Mise en place de VPN d'entreprise pour sécuriser les accès distants de vos collaborateurs.",
+    image: IMG_CLOUD,
+    alt: "vpn entreprise abidjan",
+    seoTitle: "VPN Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "VPN entreprise à Abidjan : accès distant sécurisé pour le télétravail, authentification forte et chiffrement. Demander un audit.",
+    longDesc: "Le VPN d'entreprise permet à vos collaborateurs d'accéder en toute sécurité aux ressources de l'entreprise, où qu'ils soient. Spécialiste du VPN d'entreprise à Angré Star 14, Abidjan, Entreprise informatique configure des accès distants chiffrés et fiables pour le télétravail et la mobilité.",
+    contentIntro: "Nous configurons un VPN d'entreprise permettant à vos collaborateurs en télétravail ou en déplacement d'accéder en toute sécurité aux fichiers et applications internes, avec une authentification renforcée.",
+    features: [
+      "Accès distant chiffré — connexion sécurisée au réseau de l'entreprise depuis n'importe où.",
+      "Authentification renforcée — MFA pour limiter les risques en cas d'identifiants compromis.",
+      "Compatible tous appareils — ordinateurs, smartphones et tablettes des collaborateurs nomades.",
+      "Gestion centralisée des accès — attribution et révocation simples des droits de connexion."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un VPN d'entreprise ?", a: "Un VPN d'entreprise (VPN nomade ou client) permet à un collaborateur isolé, en télétravail ou en déplacement, de se connecter de façon chiffrée au réseau de l'entreprise, comme s'il était physiquement sur place." },
+      { q: "Le VPN d'entreprise est-il différent du VPN site à site ?", a: "Oui. Le VPN d'entreprise relie un utilisateur isolé au réseau de l'entreprise, tandis que le VPN site à site relie en permanence les réseaux de deux sites entre eux." },
+      { q: "Faut-il une authentification supplémentaire pour se connecter au VPN ?", a: "C'est fortement recommandé. L'authentification multifacteur (MFA) réduit considérablement le risque qu'un mot de passe compromis suffise à accéder au réseau de l'entreprise." },
+      { q: "Le VPN ralentit-il la connexion des collaborateurs ?", a: "Un VPN correctement dimensionné a un impact minime sur la navigation quotidienne. Les performances dépendent surtout de la qualité de la connexion Internet de l'utilisateur et du dimensionnement de l'équipement VPN." }
+    ]
+  },
+  {
+    category: "Serveurs & systèmes",
+    label: "Infrastructure IT",
+    pageTitle: "Infrastructure IT pour Entreprises à Abidjan",
+    href: "/services/infrastructure-it",
+    icon: Boxes,
+    desc: "Conception globale de votre infrastructure IT : serveurs, réseau, sécurité et sauvegarde.",
+    image: IMG_SYSTEMES,
+    alt: "infrastructure it entreprise abidjan",
+    seoTitle: "Infrastructure IT à Abidjan | Entreprise informatique",
+    seoDesc: "Infrastructure IT à Abidjan : serveurs, réseau, sécurité et sauvegarde conçus comme un système cohérent. Audit et accompagnement. Demander un audit.",
+    longDesc: "Une infrastructure IT solide repose sur la cohérence entre serveurs, réseau, sécurité et sauvegarde, pensés ensemble plutôt qu'empilés au fil du temps. Spécialiste de l'infrastructure IT à Angré Star 14, Abidjan, Entreprise informatique conçoit des architectures globales et évolutives pour les entreprises de Côte d'Ivoire.",
+    contentIntro: "Nous réalisons un audit complet de votre système d'information, puis concevons ou faisons évoluer votre infrastructure IT de façon cohérente, en tenant compte de votre budget et de votre croissance future.",
+    features: [
+      "Audit global de l'existant — évaluation des serveurs, du réseau, de la sécurité et des sauvegardes actuels.",
+      "Architecture cohérente — chaque brique (serveurs, réseau, sécurité) conçue en cohérence avec les autres.",
+      "Accompagnement dans la durée — infogérance et support pour faire vivre votre infrastructure.",
+      "Évolutivité maîtrisée — une infrastructure conçue pour accompagner la croissance de votre entreprise."
+    ],
+    faq: [
+      { q: "Qu'est-ce que l'infrastructure IT d'une entreprise ?", a: "C'est l'ensemble cohérent des serveurs, du réseau, des postes de travail, de la sécurité et des sauvegardes qui font fonctionner le système d'information de l'entreprise au quotidien." },
+      { q: "Pourquoi faire auditer son infrastructure IT existante ?", a: "Un audit objective l'état réel de votre infrastructure (vétusté, failles de sécurité, goulots d'étranglement) et permet de prioriser les investissements plutôt que d'agir au coup par coup." },
+      { q: "Faut-il tout refaire ou peut-on faire évoluer l'existant ?", a: "Dans la plupart des cas, l'infrastructure existante peut évoluer par étapes plutôt qu'être entièrement reconstruite, en priorisant les éléments les plus critiques ou les plus vulnérables." },
+      { q: "Proposez-vous un accompagnement après la mise en place ?", a: "Oui. Nous proposons des contrats d'infogérance et de supervision pour faire vivre votre infrastructure IT dans la durée, au-delà de sa seule conception initiale." }
+    ]
   }
 ];
 
@@ -2029,6 +2369,12 @@ export const serviceCategories = [
     pillarHref: "/services/securite-incendie",
     icon: Flame,
     items: extraServices.filter((s) => s.category === "Sécurité incendie"),
+  },
+  {
+    name: "Serveurs & systèmes",
+    pillarHref: "/services/serveurs-systemes",
+    icon: Cpu,
+    items: extraServices.filter((s) => s.category === "Serveurs & systèmes"),
   },
 ];
 

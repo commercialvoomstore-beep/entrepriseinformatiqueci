@@ -5,7 +5,7 @@ import {
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
   Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
-  Fingerprint, Siren, Flame
+  Fingerprint, Siren, Flame, Cpu
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -837,6 +837,47 @@ export const services = [
       {
         q: "À quelle fréquence faut-il entretenir un système de détection incendie ?",
         a: "Une vérification périodique (généralement annuelle, parfois plus fréquente selon l'environnement) est recommandée pour garantir que détecteurs, centrale et déclencheurs fonctionnent correctement le jour où ils sont nécessaires."
+      }
+    ]
+  },
+  {
+    label: "Serveurs & systèmes",
+    pageTitle: "Serveurs & Systèmes pour Entreprises à Angré Star 14, Abidjan",
+    href: "/services/serveurs-systemes",
+    icon: Cpu,
+    desc: "Installation, administration et sécurisation de vos serveurs et systèmes d'entreprise.",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    alt: "serveurs et systemes entreprise cote d'ivoire",
+    seoTitle: "Serveurs & Systèmes pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Serveurs et systèmes à Abidjan : installation, administration, virtualisation, sauvegarde et sécurité. Infrastructure IT fiable. Demander un audit.",
+    longDesc: "Vos serveurs et systèmes hébergent vos applications, vos données et vos échanges critiques : leur fiabilité conditionne toute votre activité. Spécialiste des serveurs et systèmes à Angré Star 14, Abidjan, Entreprise informatique installe, administre et sécurise votre infrastructure pour les entreprises de Côte d'Ivoire.",
+    contentIntro: "Du choix du serveur à sa virtualisation, de la sauvegarde quotidienne à la protection par pare-feu, nous bâtissons une infrastructure de serveurs et systèmes robuste, administrée dans la durée et adaptée à votre budget.",
+    features: [
+      "Installation et administration de serveurs — Windows, Linux ou environnements virtualisés, configurés selon vos besoins.",
+      "Virtualisation et stockage NAS — optimisation des ressources et centralisation sécurisée de vos fichiers.",
+      "Sauvegarde et plan de continuité — protection de vos données contre la perte, la panne ou le ransomware.",
+      "Sécurité périmétrique — pare-feu, VPN et bonnes pratiques pour protéger votre infrastructure IT."
+    ],
+    faq: [
+      {
+        q: "Pourquoi une entreprise a-t-elle besoin d'un serveur dédié ?",
+        a: "Un serveur centralise les fichiers, les applications et les sauvegardes de l'entreprise, offrant une gestion des droits d'accès, une meilleure sécurité et de meilleures performances qu'un partage sur des postes individuels."
+      },
+      {
+        q: "Faut-il choisir un serveur Windows ou Linux ?",
+        a: "Le choix dépend de vos applications métiers et de votre environnement existant. Windows Server s'intègre naturellement avec Microsoft 365 et Active Directory, tandis que Linux est souvent préféré pour l'hébergement web, les bases de données et certaines applications spécifiques."
+      },
+      {
+        q: "Qu'est-ce que la virtualisation de serveur ?",
+        a: "La virtualisation permet de faire fonctionner plusieurs serveurs virtuels sur une seule machine physique, optimisant les ressources matérielles, facilitant les sauvegardes et simplifiant la reprise après incident."
+      },
+      {
+        q: "Comment protéger ses serveurs contre les cyberattaques ?",
+        a: "La protection combine plusieurs couches : pare-feu, mises à jour régulières, sauvegardes externalisées, antivirus professionnel et surveillance continue, pour réduire les risques et limiter l'impact d'un incident."
+      },
+      {
+        q: "À quelle fréquence faut-il sauvegarder ses serveurs ?",
+        a: "La fréquence dépend de la criticité de vos données. Pour la plupart des entreprises, une sauvegarde quotidienne automatisée, avec tests de restauration réguliers, offre un bon équilibre entre sécurité et coût."
       }
     ]
   }
