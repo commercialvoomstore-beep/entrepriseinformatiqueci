@@ -4,7 +4,7 @@ import {
   Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
-  Activity, Search, Award, Users, Check, Target, Camera
+  Activity, Search, Award, Users, Check, Target, Camera, Waypoints
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -672,6 +672,47 @@ export const services = [
       {
         q: "Combien de temps les enregistrements sont-ils conservés ?",
         a: "La durée de conservation dépend de la capacité de stockage du NVR, du nombre de caméras et de la qualité d'enregistrement. Elle se définit lors de l'étude, en fonction de vos besoins et des contraintes réglementaires."
+      }
+    ]
+  },
+  {
+    label: "Interconnexion de sites",
+    pageTitle: "Interconnexion de Sites pour Entreprises à Angré Star 14, Abidjan",
+    href: "/services/interconnexion-sites",
+    icon: Waypoints,
+    desc: "Reliez vos agences et sites distants en un réseau unique, sécurisé et performant.",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+    alt: "interconnexion de sites entreprise cote d'ivoire",
+    seoTitle: "Interconnexion de Sites pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Interconnexion de sites à Abidjan et en Côte d'Ivoire : VPN site à site, liaisons radio Point-to-Point et Starlink. Reliez vos agences. Demander un audit.",
+    longDesc: "Relier plusieurs sites en un seul réseau cohérent est essentiel pour les entreprises multi-agences. Spécialiste de l'interconnexion de sites à Angré Star 14, Abidjan, Entreprise informatique conçoit des liaisons sécurisées et performantes entre vos locaux, partout en Côte d'Ivoire.",
+    contentIntro: "Qu'il s'agisse de relier deux bureaux dans Abidjan ou des agences réparties dans le pays, nous choisissons la meilleure technologie — VPN site à site, liaison radio Point-to-Point ou Starlink — pour un réseau multi-sites fluide et fiable.",
+    features: [
+      "VPN site à site — interconnexion chiffrée de vos sites via Internet, pour partager ressources et applications en toute sécurité.",
+      "Liaisons radio Point-to-Point — pont sans fil haut débit entre bâtiments proches, sans travaux de génie civil.",
+      "Connectivité Starlink — liaison satellite pour relier des sites isolés ou mal desservis par les opérateurs terrestres.",
+      "Réseau multi-sites unifié — plan d'adressage, routage et sécurité centralisés pour une gestion simple de l'ensemble."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que l'interconnexion de sites ?",
+        a: "L'interconnexion de sites consiste à relier plusieurs locaux d'une même entreprise (siège, agences, entrepôts) en un réseau unique, afin que leurs utilisateurs partagent les mêmes ressources, applications et services comme s'ils étaient au même endroit."
+      },
+      {
+        q: "Quelles technologies permettent de relier des sites distants ?",
+        a: "Selon la distance et l'environnement : le VPN site à site (via Internet), les liaisons radio Point-to-Point (pont sans fil entre bâtiments), la fibre dédiée, ou encore le satellite (Starlink) pour les sites isolés. Le choix dépend du débit, de la distance et du budget."
+      },
+      {
+        q: "Qu'est-ce qu'un VPN site à site ?",
+        a: "Un VPN site à site crée un tunnel chiffré entre les réseaux de plusieurs sites via Internet, leur permettant de communiquer de façon sécurisée comme s'ils formaient un seul réseau local."
+      },
+      {
+        q: "Peut-on relier un site isolé sans réseau opérateur ?",
+        a: "Oui. Lorsqu'aucune liaison terrestre fiable n'est disponible, une connexion satellite comme Starlink permet de raccorder un site isolé au reste du réseau de l'entreprise, avec un bon débit."
+      },
+      {
+        q: "Intervenez-vous partout en Côte d'Ivoire ?",
+        a: "Oui. Basés à Angré Star 14, Abidjan, nous concevons et déployons des interconnexions de sites pour des entreprises situées partout en Côte d'Ivoire, y compris entre Abidjan et l'intérieur du pays."
       }
     ]
   }

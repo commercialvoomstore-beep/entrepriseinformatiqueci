@@ -3,6 +3,7 @@ import {
   Settings, Wrench, Zap,
   PhoneCall, Phone, PhoneForwarded, Radio, Building2, Globe, Headset,
   Camera, Cctv, Video, Eye, MapPin, HardDrive, MonitorDot,
+  Lock, SatelliteDish,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -21,6 +22,7 @@ const IMG_VOIP = "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?a
 const IMG_SUPPORT = "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80";
 const IMG_CCTV = "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80";
 const IMG_SECU = "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80";
+const IMG_STARLINK = "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg";
 
 export const extraServices = [
   {
@@ -906,6 +908,318 @@ export const extraServices = [
       { q: "Que faire si une caméra ne fonctionne plus ?", a: "Nous diagnostiquons la panne (alimentation, câble, caméra ou NVR) et procédons à la réparation ou au remplacement du matériel concerné, pour rétablir rapidement la surveillance." },
       { q: "Intervenez-vous sur un système installé par un autre prestataire ?", a: "Oui. Après un état des lieux de l'installation existante, nous pouvons en assurer la maintenance et proposer, si besoin, des améliorations ou des mises à niveau." }
     ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Interconnexion de sites",
+    pageTitle: "Interconnexion de Sites : Relier vos Locaux en un Réseau Unique",
+    href: "/services/interconnexion-de-sites-entreprise",
+    icon: Waypoints,
+    desc: "Reliez plusieurs locaux en un réseau unique, sécurisé et simple à administrer.",
+    image: IMG_CLOUD,
+    alt: "interconnexion de sites entreprise",
+    seoTitle: "Interconnexion de Sites d'Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Interconnexion de sites à Abidjan : relier siège, agences et entrepôts en un réseau unique via VPN, radio ou fibre. Partage sécurisé. Demander un audit.",
+    longDesc: "Relier vos différents locaux en un seul réseau permet de partager applications, fichiers et services de manière transparente. Spécialiste de l'interconnexion de sites à Angré Star 14, Abidjan, Entreprise informatique conçoit des liaisons sécurisées entre vos sites.",
+    contentIntro: "Nous analysons la distance, le débit nécessaire et l'environnement pour choisir la meilleure technologie de liaison, puis déployons un réseau multi-sites unifié et sécurisé.",
+    features: [
+      "Choix de la liaison adaptée — VPN, radio Point-to-Point, fibre ou satellite selon vos contraintes.",
+      "Partage de ressources — applications, serveurs et fichiers accessibles depuis tous vos sites.",
+      "Sécurité de bout en bout — chiffrement des échanges et segmentation du réseau.",
+      "Administration centralisée — un réseau unifié, plus simple à superviser et à faire évoluer."
+    ],
+    faq: [
+      { q: "Pourquoi interconnecter ses sites ?", a: "Pour que tous vos locaux partagent les mêmes ressources (serveurs, applications, téléphonie, fichiers) de façon sécurisée, éviter les doublons et simplifier l'administration, comme si tous les utilisateurs étaient sur un même réseau." },
+      { q: "Quelle technologie choisir pour relier deux sites ?", a: "Cela dépend de la distance et de l'environnement : VPN via Internet (économique et flexible), liaison radio Point-to-Point (bâtiments proches), fibre dédiée (haut débit) ou satellite (sites isolés). Une étude définit la meilleure option." },
+      { q: "L'interconnexion est-elle sécurisée ?", a: "Oui. Les échanges entre sites sont chiffrés (VPN) et le réseau est segmenté, afin de protéger les données qui circulent entre vos locaux." },
+      { q: "Peut-on ajouter un nouveau site plus tard ?", a: "Oui. Une architecture bien pensée permet d'ajouter facilement un nouveau site au réseau existant, avec le même niveau de sécurité et d'intégration." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Interconnexion réseau",
+    pageTitle: "Interconnexion Réseau : Relier vos Réseaux en Toute Sécurité",
+    href: "/services/interconnexion-reseau",
+    icon: Network,
+    desc: "Interconnexion de réseaux d'entreprise, sécurisée et performante.",
+    image: IMG_RESEAU,
+    alt: "interconnexion reseau entreprise abidjan",
+    seoTitle: "Interconnexion Réseau à Abidjan | Entreprise informatique",
+    seoDesc: "Interconnexion réseau à Abidjan : relier vos réseaux et sites via VPN, routage et liaisons dédiées. Performances et sécurité. Demander un audit.",
+    longDesc: "L'interconnexion réseau relie plusieurs réseaux d'entreprise pour qu'ils communiquent de façon fluide et sécurisée. Spécialiste de l'interconnexion réseau à Angré Star 14, Abidjan, Entreprise informatique met en place le routage et les liaisons nécessaires entre vos réseaux.",
+    contentIntro: "Nous configurons le routage, les VPN et les équipements pour interconnecter vos réseaux, en garantissant performance, sécurité et facilité d'administration.",
+    features: [
+      "Routage inter-réseaux — configuration des routeurs pour faire communiquer vos réseaux efficacement.",
+      "VPN sécurisés — tunnels chiffrés entre réseaux distants via Internet.",
+      "Segmentation et sécurité — séparation des flux et contrôle des accès entre réseaux.",
+      "Supervision — suivi de l'état des liaisons pour anticiper les incidents."
+    ],
+    faq: [
+      { q: "Qu'est-ce que l'interconnexion réseau ?", a: "C'est le fait de relier plusieurs réseaux (de sites, de services ou de partenaires) pour qu'ils puissent échanger des données de façon contrôlée et sécurisée, via du routage et, souvent, des tunnels VPN." },
+      { q: "Quelle différence avec l'interconnexion de sites ?", a: "L'interconnexion de sites est un cas d'usage de l'interconnexion réseau, centré sur les locaux d'une même entreprise. L'interconnexion réseau est un terme plus large qui peut aussi concerner des réseaux internes, partenaires ou cloud." },
+      { q: "Comment garantir la sécurité entre réseaux interconnectés ?", a: "Par le chiffrement (VPN), la segmentation (VLAN, pare-feu), le contrôle des accès et la supervision, afin que seuls les flux autorisés circulent entre les réseaux." },
+      { q: "Peut-on interconnecter son réseau avec un cloud ?", a: "Oui. On peut relier le réseau de l'entreprise à des ressources cloud via des liaisons sécurisées (VPN ou liaisons dédiées), pour un accès fluide aux applications hébergées." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Réseau inter-sites",
+    pageTitle: "Réseau Inter-Sites : Une Infrastructure Unifiée pour vos Agences",
+    href: "/services/reseau-inter-sites",
+    icon: Share2,
+    desc: "Création d'un réseau inter-sites unifié pour vos agences et bureaux.",
+    image: IMG_TECH,
+    alt: "reseau inter-sites agences abidjan",
+    seoTitle: "Réseau Inter-Sites à Abidjan | Entreprise informatique",
+    seoDesc: "Réseau inter-sites à Abidjan : infrastructure unifiée reliant vos agences, plan d'adressage commun et sécurité centralisée. Demander un audit.",
+    longDesc: "Un réseau inter-sites unifie l'ensemble de vos agences sous une même infrastructure, cohérente et sécurisée. Spécialiste du réseau inter-sites à Angré Star 14, Abidjan, Entreprise informatique conçoit des architectures multi-sites simples à exploiter.",
+    contentIntro: "Nous bâtissons un réseau inter-sites avec un plan d'adressage commun, un routage optimisé et une sécurité centralisée, pour que vos agences fonctionnent comme un tout.",
+    features: [
+      "Plan d'adressage commun — une logique réseau cohérente sur l'ensemble de vos sites.",
+      "Routage optimisé — chemins efficaces entre agences pour de bonnes performances.",
+      "Sécurité centralisée — politiques de sécurité appliquées uniformément à tous les sites.",
+      "Services partagés — serveurs, téléphonie et applications accessibles partout."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un réseau inter-sites ?", a: "C'est un réseau qui relie plusieurs sites d'une entreprise sous une infrastructure unifiée, avec un plan d'adressage et des règles communes, afin que tous les sites partagent ressources et services de façon transparente." },
+      { q: "Faut-il un plan d'adressage commun ?", a: "Oui, c'est fortement recommandé. Un plan d'adressage cohérent évite les conflits d'adresses entre sites et simplifie le routage, la sécurité et l'administration de l'ensemble." },
+      { q: "Comment assurer de bonnes performances entre sites ?", a: "En choisissant des liaisons adaptées au débit nécessaire, en optimisant le routage et, si besoin, en appliquant une qualité de service pour prioriser les flux critiques (téléphonie, applications métiers)." },
+      { q: "Un réseau inter-sites est-il adapté aux PME ?", a: "Oui. Dès qu'une entreprise a deux sites ou plus à faire travailler ensemble, un réseau inter-sites bien conçu apporte simplicité, sécurité et efficacité, quelle que soit sa taille." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "VPN site à site",
+    pageTitle: "VPN Site à Site : Interconnexion Sécurisée via Internet",
+    href: "/services/vpn-site-a-site",
+    icon: Lock,
+    desc: "Mise en place de VPN site à site pour relier vos locaux de façon chiffrée.",
+    image: IMG_SECU,
+    alt: "vpn site a site entreprise abidjan",
+    seoTitle: "VPN Site à Site à Abidjan | Entreprise informatique",
+    seoDesc: "VPN site à site à Abidjan : tunnels chiffrés entre vos sites via Internet, accès sécurisé aux ressources et télétravail. Demander un audit.",
+    longDesc: "Le VPN site à site est la solution économique et flexible pour relier des locaux distants en toute sécurité, en passant par Internet. Spécialiste du VPN site à site à Angré Star 14, Abidjan, Entreprise informatique déploie des tunnels chiffrés fiables entre vos sites.",
+    contentIntro: "Nous configurons des tunnels VPN chiffrés entre vos pare-feu ou routeurs, pour que vos sites communiquent comme un seul réseau, avec un bon niveau de sécurité et un coût maîtrisé.",
+    features: [
+      "Tunnels chiffrés — échanges protégés entre vos sites via Internet (IPsec).",
+      "Coût maîtrisé — s'appuie sur vos connexions Internet existantes, sans liaison dédiée coûteuse.",
+      "Accès aux ressources — serveurs et applications d'un site accessibles depuis les autres.",
+      "Compatibilité télétravail — accès distant sécurisé pour les collaborateurs nomades."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un VPN site à site ?", a: "C'est une liaison chiffrée (généralement IPsec) établie entre les équipements de deux sites via Internet, permettant à leurs réseaux de communiquer de façon sécurisée, comme s'ils étaient directement connectés." },
+      { q: "Quelle est la différence entre VPN site à site et VPN nomade ?", a: "Le VPN site à site relie en permanence les réseaux de deux sites entre eux. Le VPN nomade (ou client) permet à un utilisateur isolé (en télétravail) de se connecter de façon sécurisée au réseau de l'entreprise depuis son ordinateur." },
+      { q: "Le VPN site à site est-il fiable sur une connexion grand public ?", a: "Il fonctionne sur la plupart des connexions Internet, mais la stabilité dépend de leur qualité. Pour des usages critiques, on recommande des connexions professionnelles ou un lien de secours." },
+      { q: "Faut-il des équipements spécifiques ?", a: "Il faut des pare-feu ou routeurs compatibles VPN de chaque côté. Nous pouvons utiliser vos équipements existants s'ils le permettent, ou en fournir des adaptés." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Liaison Point to Point",
+    pageTitle: "Liaison Point-to-Point : Pont Sans Fil Haut Débit entre Bâtiments",
+    href: "/services/liaison-point-to-point",
+    icon: Waypoints,
+    desc: "Pont sans fil Point-to-Point haut débit pour relier deux bâtiments proches.",
+    image: IMG_TECH,
+    alt: "liaison point to point abidjan",
+    seoTitle: "Liaison Point-to-Point à Abidjan | Entreprise informatique",
+    seoDesc: "Liaison Point-to-Point à Abidjan : pont radio sans fil haut débit entre deux bâtiments, sans travaux de génie civil. Rapide à déployer. Demander un audit.",
+    longDesc: "La liaison Point-to-Point crée un pont sans fil haut débit entre deux bâtiments, sans tranchée ni câble à tirer. Spécialiste des liaisons Point-to-Point à Angré Star 14, Abidjan, Entreprise informatique déploie des ponts radio fiables et rapides à mettre en œuvre.",
+    contentIntro: "Lorsque deux sites sont en visibilité directe, une liaison radio Point-to-Point relie leurs réseaux à haut débit, pour un coût et des délais bien inférieurs à une liaison câblée.",
+    features: [
+      "Pont sans fil haut débit — liaison radio directe entre deux points en visibilité.",
+      "Sans génie civil — pas de tranchée ni de câble à tirer entre les bâtiments.",
+      "Déploiement rapide — mise en service en quelques jours après étude de visibilité.",
+      "Alternative à la fibre — solution économique quand le câblage est impossible ou trop coûteux."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'une liaison Point-to-Point ?", a: "C'est une liaison radio directe entre deux antennes installées sur deux bâtiments en visibilité, créant un pont réseau sans fil à haut débit sans câble entre les sites." },
+      { q: "Quelle distance peut couvrir une liaison Point-to-Point ?", a: "Selon le matériel et l'environnement, de quelques centaines de mètres à plusieurs kilomètres, à condition d'une visibilité dégagée entre les deux points (sans obstacle majeur)." },
+      { q: "Faut-il une visibilité directe entre les sites ?", a: "Oui, une ligne de vue dégagée est nécessaire pour une liaison radio fiable. Une étude préalable vérifie la visibilité et les obstacles éventuels (bâtiments, arbres)." },
+      { q: "La liaison Point-to-Point est-elle sensible à la pluie ?", a: "Les fortes pluies peuvent légèrement affecter certaines fréquences, mais un matériel bien choisi et bien dimensionné maintient une liaison stable dans la grande majorité des conditions." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Liaison radio",
+    pageTitle: "Liaison Radio : Interconnexion Sans Fil entre vos Sites",
+    href: "/services/liaison-radio",
+    icon: Radio,
+    desc: "Liaisons radio professionnelles pour relier vos sites sans câblage.",
+    image: IMG_RESEAU,
+    alt: "liaison radio interconnexion abidjan",
+    seoTitle: "Liaison Radio pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Liaison radio à Abidjan : interconnexion sans fil de vos sites, déploiement rapide sans câblage, haut débit. Alternative à la fibre. Demander un audit.",
+    longDesc: "La liaison radio relie vos sites par les ondes, sans câble à tirer, idéale quand le génie civil est impossible ou trop coûteux. Spécialiste des liaisons radio à Angré Star 14, Abidjan, Entreprise informatique déploie des liaisons sans fil professionnelles et fiables.",
+    contentIntro: "Nous étudions la visibilité et l'environnement radio pour installer des liaisons sans fil stables entre vos sites, avec un bon débit et une mise en service rapide.",
+    features: [
+      "Interconnexion sans câble — relier des sites sans tranchée ni raccordement filaire.",
+      "Déploiement rapide — installation en quelques jours après étude.",
+      "Haut débit — débits adaptés au partage d'applications et de fichiers entre sites.",
+      "Fiabilité — matériel professionnel et fréquences choisies pour limiter les interférences."
+    ],
+    faq: [
+      { q: "Dans quels cas choisir une liaison radio ?", a: "Quand il est impossible ou trop coûteux de tirer un câble ou une fibre entre deux sites, et qu'une visibilité (ou quasi-visibilité) existe entre eux. C'est une alternative rapide et économique au génie civil." },
+      { q: "La liaison radio est-elle sécurisée ?", a: "Oui. Les liaisons radio professionnelles chiffrent les communications, et on y ajoute généralement un VPN pour renforcer la confidentialité des échanges entre sites." },
+      { q: "Quelle est la différence avec le Wi-Fi classique ?", a: "La liaison radio d'interconnexion utilise des antennes directionnelles dédiées pour relier deux points précis à longue portée, contrairement au Wi-Fi qui diffuse dans toutes les directions sur de courtes distances." },
+      { q: "Les conditions météo affectent-elles la liaison ?", a: "Les intempéries peuvent influer sur certaines fréquences, mais un dimensionnement correct et un bon choix de matériel assurent une liaison stable dans la quasi-totalité des situations." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Liaison sans fil longue distance",
+    pageTitle: "Liaison Sans Fil Longue Distance entre Sites Distants",
+    href: "/services/liaison-sans-fil-longue-distance",
+    icon: Wifi,
+    desc: "Liaisons sans fil longue distance pour relier des sites éloignés.",
+    image: IMG_CLOUD,
+    alt: "liaison sans fil longue distance cote d'ivoire",
+    seoTitle: "Liaison Sans Fil Longue Distance à Abidjan | Entreprise informatique",
+    seoDesc: "Liaison sans fil longue distance à Abidjan et en Côte d'Ivoire : relier des sites éloignés par radio haut débit, sans câblage. Demander un audit.",
+    longDesc: "Relier des sites éloignés sans câblage est possible grâce aux liaisons sans fil longue distance. Spécialiste de ces liaisons à Angré Star 14, Abidjan, Entreprise informatique déploie des ponts radio longue portée pour interconnecter vos sites distants en Côte d'Ivoire.",
+    contentIntro: "Avec des antennes directionnelles et un relais si nécessaire, nous établissons des liaisons sans fil fiables sur de longues distances, là où le câblage n'est pas envisageable.",
+    features: [
+      "Longue portée — liaisons radio sur plusieurs kilomètres entre sites en visibilité.",
+      "Relais intermédiaires — contournement des obstacles via des points relais si besoin.",
+      "Haut débit — bande passante adaptée aux échanges entre sites distants.",
+      "Étude de faisabilité — analyse de la visibilité et du profil du terrain avant déploiement."
+    ],
+    faq: [
+      { q: "Jusqu'à quelle distance peut-on établir une liaison sans fil ?", a: "Avec du matériel professionnel et une visibilité dégagée, on peut atteindre plusieurs kilomètres, voire davantage avec des relais. Une étude de faisabilité précise la portée réaliste selon le terrain." },
+      { q: "Que faire s'il y a des obstacles entre les deux sites ?", a: "On peut installer un ou plusieurs points relais intermédiaires pour contourner les obstacles (collines, bâtiments) et maintenir la liaison entre les sites distants." },
+      { q: "La liaison longue distance est-elle fiable ?", a: "Oui, à condition d'une étude sérieuse (visibilité, fréquences, dimensionnement) et d'un matériel adapté. On peut aussi prévoir une redondance pour les usages critiques." },
+      { q: "Est-ce moins cher qu'une fibre dédiée ?", a: "Souvent oui, surtout sur de longues distances où la fibre impliquerait des travaux de génie civil importants. La liaison sans fil évite ces coûts, avec une mise en service plus rapide." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Interconnexion agences",
+    pageTitle: "Interconnexion d'Agences : Relier vos Points de Vente et Bureaux",
+    href: "/services/interconnexion-agences",
+    icon: Building2,
+    desc: "Interconnexion de vos agences, points de vente et bureaux en un réseau unique.",
+    image: IMG_DESK,
+    alt: "interconnexion agences entreprise abidjan",
+    seoTitle: "Interconnexion d'Agences à Abidjan | Entreprise informatique",
+    seoDesc: "Interconnexion d'agences à Abidjan : relier points de vente et bureaux, téléphonie et applications partagées, sécurité centralisée. Demander un audit.",
+    longDesc: "Les entreprises à plusieurs agences ont besoin que chaque point partage les mêmes outils et données. Spécialiste de l'interconnexion d'agences à Angré Star 14, Abidjan, Entreprise informatique relie vos points de vente et bureaux en un réseau cohérent.",
+    contentIntro: "Nous interconnectons vos agences pour centraliser applications, téléphonie et données, avec une sécurité uniforme et une administration simplifiée de l'ensemble.",
+    features: [
+      "Agences reliées — chaque point de vente ou bureau rattaché au réseau de l'entreprise.",
+      "Applications centralisées — caisse, stock, CRM et ERP partagés entre agences.",
+      "Téléphonie unifiée — appels inter-agences gratuits et numérotation commune.",
+      "Sécurité homogène — mêmes règles de sécurité appliquées à toutes les agences."
+    ],
+    faq: [
+      { q: "Pourquoi interconnecter ses agences ?", a: "Pour que chaque agence accède aux mêmes applications et données (caisse, stock, CRM), centraliser la gestion, unifier la téléphonie et appliquer une sécurité cohérente, au lieu de gérer des sites isolés." },
+      { q: "Les logiciels de caisse et de stock peuvent-ils être partagés ?", a: "Oui. Une fois les agences interconnectées, les applications métiers (caisse, gestion de stock, CRM, ERP) peuvent être centralisées et accessibles en temps réel depuis chaque point." },
+      { q: "Comment relier une nouvelle agence ?", a: "On choisit la liaison adaptée (VPN, radio, Starlink) selon l'emplacement, puis on la raccorde au réseau existant avec les mêmes règles de sécurité et d'accès que les autres agences." },
+      { q: "La téléphonie peut-elle être mutualisée entre agences ?", a: "Oui. Avec une téléphonie IP interconnectée, les appels entre agences sont gratuits et un plan de numérotation commun facilite les communications internes." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Réseau multi-sites",
+    pageTitle: "Réseau Multi-Sites : Une Infrastructure Cohérente et Évolutive",
+    href: "/services/reseau-multi-sites",
+    icon: Globe,
+    desc: "Conception et gestion de réseaux multi-sites performants et sécurisés.",
+    image: IMG_SERVEUR,
+    alt: "reseau multi-sites entreprise cote d'ivoire",
+    seoTitle: "Réseau Multi-Sites à Abidjan | Entreprise informatique",
+    seoDesc: "Réseau multi-sites à Abidjan et en Côte d'Ivoire : architecture unifiée, routage, sécurité centralisée et supervision. Évolutif. Demander un audit.",
+    longDesc: "Un réseau multi-sites relie l'ensemble de vos implantations sous une architecture unique, pensée pour durer et évoluer. Spécialiste des réseaux multi-sites à Angré Star 14, Abidjan, Entreprise informatique conçoit des infrastructures cohérentes pour les entreprises étendues.",
+    contentIntro: "Nous concevons votre réseau multi-sites avec une architecture unifiée, un routage optimisé, une sécurité centralisée et une supervision globale, prête à accueillir de nouveaux sites.",
+    features: [
+      "Architecture unifiée — une logique commune pour tous vos sites, simple à exploiter.",
+      "Sécurité centralisée — politiques et supervision gérées de façon globale.",
+      "Routage et QoS — chemins optimisés et priorisation des flux critiques entre sites.",
+      "Évolutivité — ajout de nouveaux sites sans refondre l'infrastructure."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'un réseau multi-sites ?", a: "C'est une infrastructure réseau qui relie toutes les implantations d'une entreprise (siège, agences, entrepôts) sous une architecture unique et cohérente, avec une sécurité et une administration centralisées." },
+      { q: "Comment superviser un réseau multi-sites ?", a: "Via des outils de supervision centralisés qui surveillent l'état des liaisons, des équipements et des services sur tous les sites, avec des alertes pour intervenir avant qu'un incident n'impacte l'activité." },
+      { q: "Peut-on prioriser certains flux entre sites ?", a: "Oui. La qualité de service (QoS) permet de prioriser les flux sensibles (téléphonie, visioconférence, applications métiers) pour garantir leur bon fonctionnement entre les sites." },
+      { q: "Le réseau multi-sites est-il évolutif ?", a: "Oui. Une architecture bien conçue permet d'ajouter de nouveaux sites ou d'augmenter les débits sans tout reconstruire, accompagnant la croissance de l'entreprise." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Interconnexion de sites Abidjan",
+    pageTitle: "Interconnexion de Sites à Abidjan : Relier vos Locaux dans la Ville",
+    href: "/services/interconnexion-sites-abidjan",
+    icon: MapPin,
+    desc: "Interconnexion de vos sites situés à Abidjan, par VPN, radio ou fibre.",
+    image: IMG_RESEAU,
+    alt: "interconnexion de sites abidjan",
+    seoTitle: "Interconnexion de Sites à Abidjan | Entreprise informatique",
+    seoDesc: "Interconnexion de sites à Abidjan : relier vos locaux de la ville par VPN, liaison radio ou fibre. Réseau unifié et sécurisé. Demander un audit.",
+    longDesc: "Les entreprises d'Abidjan avec plusieurs locaux dans la ville gagnent à les relier en un réseau unique. Spécialiste de l'interconnexion de sites à Angré Star 14, Abidjan, Entreprise informatique déploie les liaisons adaptées au contexte urbain d'Abidjan.",
+    contentIntro: "Selon la distance entre vos locaux dans Abidjan, nous choisissons la liaison la plus pertinente — VPN, pont radio ou fibre — pour un réseau unifié, rapide et sécurisé.",
+    features: [
+      "Liaisons adaptées à Abidjan — VPN, radio Point-to-Point ou fibre selon vos locaux.",
+      "Intervention locale rapide — techniciens basés à Abidjan pour l'étude et le déploiement.",
+      "Réseau unifié — vos locaux de la ville reliés comme un seul réseau.",
+      "Sécurité et performance — échanges chiffrés et débits adaptés à vos usages."
+    ],
+    faq: [
+      { q: "Comment relier deux locaux situés dans Abidjan ?", a: "Selon la distance et la visibilité, on utilise un VPN via Internet, un pont radio Point-to-Point (bâtiments proches en visibilité) ou une fibre dédiée. Une étude détermine la meilleure option pour vos locaux." },
+      { q: "Quel est le délai de déploiement à Abidjan ?", a: "Un VPN se met en place rapidement ; une liaison radio en quelques jours après étude de visibilité ; une fibre dépend des travaux et de l'opérateur. Nous précisons le planning après l'étude." },
+      { q: "La liaison est-elle sécurisée ?", a: "Oui. Les échanges entre vos sites sont chiffrés (VPN) et le réseau segmenté, afin de protéger vos données qui circulent entre les locaux." },
+      { q: "Intervenez-vous pour l'étude sur place ?", a: "Oui. Notre équipe basée à Angré Star 14 se déplace sur vos sites d'Abidjan pour étudier la faisabilité et proposer la solution d'interconnexion la plus adaptée." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Interconnexion réseau Côte d'Ivoire",
+    pageTitle: "Interconnexion Réseau en Côte d'Ivoire : Relier vos Sites dans le Pays",
+    href: "/services/interconnexion-reseau-cote-divoire",
+    icon: Globe,
+    desc: "Interconnexion de vos sites répartis partout en Côte d'Ivoire.",
+    image: IMG_CLOUD,
+    alt: "interconnexion reseau cote d'ivoire",
+    seoTitle: "Interconnexion Réseau Côte d'Ivoire | Entreprise informatique",
+    seoDesc: "Interconnexion réseau en Côte d'Ivoire : relier vos sites d'Abidjan et de l'intérieur du pays par VPN, radio ou satellite Starlink. Demander un audit.",
+    longDesc: "Relier des sites répartis à travers la Côte d'Ivoire demande les bonnes technologies et une bonne connaissance du terrain. Spécialiste de l'interconnexion réseau en Côte d'Ivoire et basé à Angré Star 14, Abidjan, Entreprise informatique relie vos sites, y compris les plus éloignés.",
+    contentIntro: "Entre Abidjan et l'intérieur du pays, nous combinons VPN, liaisons radio et satellite Starlink pour relier tous vos sites, même ceux mal desservis par les réseaux terrestres.",
+    features: [
+      "Couverture nationale — relier vos sites partout en Côte d'Ivoire, villes et zones reculées.",
+      "Technologies combinées — VPN, radio longue distance et Starlink selon l'emplacement.",
+      "Sites isolés raccordés — connexion satellite pour les zones sans réseau terrestre fiable.",
+      "Support local — équipe basée à Abidjan pour l'étude, le déploiement et la maintenance."
+    ],
+    faq: [
+      { q: "Peut-on relier un site en zone reculée de Côte d'Ivoire ?", a: "Oui. Lorsque les réseaux terrestres sont absents ou peu fiables, une connexion satellite comme Starlink permet de raccorder un site isolé au réseau de l'entreprise, puis de le sécuriser par VPN." },
+      { q: "Quelles technologies pour relier Abidjan à l'intérieur du pays ?", a: "Selon les sites : VPN sur les connexions Internet existantes, liaisons radio longue distance avec relais, ou satellite Starlink pour les zones mal desservies. On combine souvent plusieurs approches." },
+      { q: "Comment garantir la sécurité sur de longues distances ?", a: "Les échanges sont chiffrés par VPN quelle que soit la liaison physique utilisée, ce qui protège les données même lorsqu'elles transitent par Internet ou le satellite." },
+      { q: "Assurez-vous la maintenance des sites distants ?", a: "Oui. Nous supervisons les liaisons à distance et intervenons sur site lorsque nécessaire, avec une équipe basée à Abidjan couvrant l'ensemble du pays." }
+    ]
+  },
+  {
+    category: "Interconnexion de sites",
+    label: "Starlink entreprise Côte d'Ivoire",
+    pageTitle: "Starlink Entreprise en Côte d'Ivoire : Connecter vos Sites par Satellite",
+    href: "/services/starlink-entreprise-cote-divoire",
+    icon: SatelliteDish,
+    desc: "Connectivité Starlink pour entreprises : relier vos sites isolés par satellite.",
+    image: IMG_STARLINK,
+    alt: "starlink entreprise cote d'ivoire interconnexion",
+    seoTitle: "Starlink Entreprise Côte d'Ivoire | Entreprise informatique",
+    seoDesc: "Starlink pour entreprises en Côte d'Ivoire : internet satellite haut débit pour sites isolés, interconnexion et secours de liaison. Installation pro. Demander un audit.",
+    longDesc: "Starlink apporte un internet satellite haut débit là où les réseaux terrestres font défaut, idéal pour connecter et interconnecter des sites d'entreprise isolés. Spécialiste de Starlink entreprise en Côte d'Ivoire et basé à Angré Star 14, Abidjan, Entreprise informatique déploie des solutions professionnelles autour de Starlink.",
+    contentIntro: "Nous installons et intégrons Starlink à votre réseau d'entreprise : connexion de sites isolés, interconnexion par VPN et solution de secours pour fiabiliser vos liaisons critiques.",
+    features: [
+      "Internet satellite haut débit — connecter des sites sans réseau terrestre fiable.",
+      "Intégration au réseau d'entreprise — Starlink raccordé et sécurisé par VPN pour relier vos sites.",
+      "Solution de secours — bascule sur Starlink en cas de coupure de la liaison principale.",
+      "Installation professionnelle — étude d'obstruction, fixation et configuration par nos techniciens."
+    ],
+    faq: [
+      { q: "Starlink convient-il à un usage professionnel en Côte d'Ivoire ?", a: "Oui. Starlink offre un bon débit et une faible latence, adaptés aux usages professionnels, en particulier pour les sites isolés ou mal desservis par les opérateurs terrestres." },
+      { q: "Peut-on interconnecter des sites via Starlink ?", a: "Oui. Starlink fournit la connexion Internet du site, sur laquelle on établit un VPN pour l'interconnecter de façon sécurisée au reste du réseau de l'entreprise." },
+      { q: "Starlink peut-il servir de connexion de secours ?", a: "Oui. Starlink est une excellente solution de secours : en cas de coupure de la liaison principale, le réseau bascule automatiquement sur Starlink pour maintenir l'activité." },
+      { q: "Quelle différence avec l'offre Starlink résidentielle ?", a: "Pour une entreprise, on privilégie une installation professionnelle (étude d'obstruction, fixation sécurisée, intégration réseau et VPN) et, selon les besoins, des forfaits adaptés à un usage professionnel et à la priorité de trafic." }
+    ]
   }
 ];
 
@@ -931,6 +1245,12 @@ export const serviceCategories = [
     pillarHref: "/services/videosurveillance",
     icon: Camera,
     items: extraServices.filter((s) => s.category === "Vidéosurveillance"),
+  },
+  {
+    name: "Interconnexion de sites",
+    pillarHref: "/services/interconnexion-sites",
+    icon: Waypoints,
+    items: extraServices.filter((s) => s.category === "Interconnexion de sites"),
   },
 ];
 
