@@ -6,6 +6,7 @@ import {
   Lock, SatelliteDish,
   Fingerprint, KeyRound, CreditCard, ScanFace, DoorClosed,
   Siren, AlertTriangle, Home, ShieldAlert, Scan, Antenna, ShieldCheck,
+  Flame, Thermometer, BellRing, AlertCircle, Hand,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -27,6 +28,7 @@ const IMG_SECU = "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto
 const IMG_STARLINK = "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg";
 const IMG_ACCES = "https://images.unsplash.com/photo-1601933470928-c5c53f08b4f8?auto=format&fit=crop&w=800&q=80";
 const IMG_ALARME = "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80";
+const IMG_INCENDIE = "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80";
 
 export const extraServices = [
   {
@@ -1718,6 +1720,266 @@ export const extraServices = [
       { q: "Est-il possible de tout piloter depuis une seule application ?", a: "Oui. Lorsque les systèmes sont conçus pour s'interfacer, une interface unique permet de superviser alarme, caméras et accès, simplifiant la gestion quotidienne de la sécurité." },
       { q: "Un seul prestataire peut-il gérer tous ces systèmes ?", a: "Oui, c'est même recommandé : un interlocuteur unique garantit une cohérence technique entre les systèmes et une responsabilité claire en cas d'incident ou de panne." }
     ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Sécurité incendie Côte d'Ivoire",
+    pageTitle: "Sécurité Incendie en Côte d'Ivoire : Protégez vos Sites",
+    href: "/services/securite-incendie-cote-divoire",
+    icon: Globe,
+    desc: "Installation de systèmes de sécurité incendie pour entreprises partout en Côte d'Ivoire.",
+    image: IMG_INCENDIE,
+    alt: "securite incendie cote d'ivoire",
+    seoTitle: "Sécurité Incendie Côte d'Ivoire | Entreprise informatique",
+    seoDesc: "Sécurité incendie en Côte d'Ivoire : détection, centrale et maintenance pour entreprises et sites multiples. Intervention nationale. Demander un audit.",
+    longDesc: "Protéger ses locaux contre le risque incendie est une priorité pour toute entreprise de Côte d'Ivoire, quelle que soit sa localisation. Spécialiste de la sécurité incendie et basé à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes fiables partout dans le pays, y compris pour les sites multiples.",
+    contentIntro: "Que vos locaux soient à Abidjan ou à l'intérieur du pays, nous déployons des systèmes de détection incendie adaptés à chaque site, avec une supervision cohérente pour les entreprises multi-sites.",
+    features: [
+      "Déploiement national — installation de systèmes de détection incendie partout en Côte d'Ivoire.",
+      "Supervision multi-sites — suivi de l'état des centrales incendie de tous vos sites.",
+      "Matériel adapté au climat — équipements résistants à la chaleur et à la poussière.",
+      "Support local — équipe basée à Abidjan pour l'installation et la maintenance."
+    ],
+    faq: [
+      { q: "Installez-vous la sécurité incendie en dehors d'Abidjan ?", a: "Oui. Nous intervenons partout en Côte d'Ivoire pour installer et maintenir des systèmes de détection incendie, y compris pour des entreprises disposant de plusieurs sites à travers le pays." },
+      { q: "Peut-on superviser plusieurs centrales incendie depuis un seul endroit ?", a: "Selon le matériel choisi, les centrales peuvent être supervisées à distance, permettant de suivre l'état de la détection incendie de plusieurs sites depuis une interface centralisée." },
+      { q: "Le matériel résiste-t-il au climat local ?", a: "Nous sélectionnons des détecteurs et centrales adaptés à la chaleur et à l'humidité, avec les indices de protection nécessaires pour une installation durable en Côte d'Ivoire." },
+      { q: "Proposez-vous un contrat de maintenance national ?", a: "Oui. Nous proposons des contrats de maintenance pour vérifier régulièrement vos installations de sécurité incendie, où que soient situés vos locaux en Côte d'Ivoire." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Détection incendie Abidjan",
+    pageTitle: "Détection Incendie à Abidjan : Systèmes Fiables et Réactifs",
+    href: "/services/detection-incendie-abidjan",
+    icon: MapPin,
+    desc: "Installation de systèmes de détection incendie pour les entreprises d'Abidjan.",
+    image: IMG_INCENDIE,
+    alt: "detection incendie abidjan",
+    seoTitle: "Détection Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Détection incendie à Abidjan : détecteurs de fumée, centrale et déclencheurs manuels pour bureaux, commerces et entrepôts. Demander un audit.",
+    longDesc: "Bureaux, commerces et entrepôts d'Abidjan ont besoin d'une détection incendie fiable pour protéger équipes et biens. Spécialiste de la détection incendie à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes professionnels adaptés à chaque local.",
+    contentIntro: "Nous étudions vos locaux à Abidjan pour positionner les détecteurs aux endroits stratégiques, avec une centrale qui localise précisément toute alerte, pour une réaction rapide et efficace.",
+    features: [
+      "Intervention rapide à Abidjan — étude sur site et installation par nos techniciens locaux.",
+      "Couverture des zones sensibles — bureaux, réserves, salles techniques et espaces de production.",
+      "Centrale avec localisation — identification précise de la zone en alerte pour une intervention ciblée.",
+      "Conformité réglementaire — dimensionnement adapté aux exigences applicables à votre activité."
+    ],
+    faq: [
+      { q: "Combien de détecteurs faut-il pour mon local à Abidjan ?", a: "Le nombre dépend de la surface, de la configuration des pièces et de l'activité exercée. Une étude sur site permet de définir le positionnement optimal pour une couverture efficace." },
+      { q: "Quel délai pour installer une détection incendie à Abidjan ?", a: "Pour un local standard, l'installation se fait généralement en une à deux journées après validation de l'étude. Les projets plus importants sont planifiés par étapes." },
+      { q: "La détection incendie est-elle obligatoire pour mon activité ?", a: "Cela dépend du type d'établissement et de son activité. Nous vous conseillons sur le dimensionnement adapté aux exigences applicables à votre secteur." },
+      { q: "Peut-on ajouter des détecteurs plus tard ?", a: "Oui. Une centrale bien dimensionnée permet d'ajouter des détecteurs supplémentaires au fur et à mesure de l'évolution de vos locaux." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Système de détection incendie",
+    pageTitle: "Système de Détection Incendie Complet pour Entreprises à Abidjan",
+    href: "/services/systeme-detection-incendie",
+    icon: ShieldAlert,
+    desc: "Conception de systèmes de détection incendie complets, du détecteur à la centrale.",
+    image: IMG_INCENDIE,
+    alt: "systeme de detection incendie abidjan",
+    seoTitle: "Système de Détection Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Système de détection incendie complet à Abidjan : détecteurs, centrale, déclencheurs et report d'alarme. Solution clés en main. Demander un audit.",
+    longDesc: "Un système de détection incendie efficace combine plusieurs technologies pour détecter rapidement un départ de feu et alerter sans délai. Spécialiste des systèmes de détection incendie à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions complètes et cohérentes.",
+    contentIntro: "Nous concevons votre système de A à Z : détecteurs de fumée et thermiques, centrale incendie, déclencheurs manuels et report d'alarme, pour une protection cohérente de l'ensemble de vos locaux.",
+    features: [
+      "Architecture complète — détecteurs, centrale, déclencheurs et sirènes pensés ensemble.",
+      "Report d'alarme — transmission de l'alerte vers un responsable ou un poste de sécurité.",
+      "Zonage précis — localisation de l'alerte par zone pour une intervention ciblée.",
+      "Évolutivité — système prêt à accueillir de nouveaux détecteurs sans tout remplacer."
+    ],
+    faq: [
+      { q: "De quoi se compose un système de détection incendie ?", a: "Il se compose de détecteurs (fumée, thermiques), d'une centrale qui traite les informations et localise l'alerte, de déclencheurs manuels, et de sirènes ou dispositifs sonores et visuels pour avertir les occupants." },
+      { q: "Peut-on recevoir une alerte à distance en cas de départ de feu ?", a: "Oui. Certaines centrales permettent un report d'alarme vers un téléphone ou un poste de sécurité, pour être informé même en dehors des heures de présence sur site." },
+      { q: "Le système peut-il localiser précisément la zone en alerte ?", a: "Oui. Une centrale adressable identifie précisément quel détecteur s'est déclenché, ce qui permet une intervention rapide et ciblée sur la zone concernée." },
+      { q: "Le système est-il compatible avec un grand bâtiment à plusieurs étages ?", a: "Oui. L'architecture peut être dimensionnée par zones et par étages, avec une centrale centralisant l'ensemble pour une vision claire du bâtiment entier." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Installation détection incendie",
+    pageTitle: "Installation de Détection Incendie à Abidjan : Pose Professionnelle",
+    href: "/services/installation-detection-incendie",
+    icon: Wrench,
+    desc: "Installation professionnelle de votre système de détection incendie, du détecteur à la centrale.",
+    image: IMG_SUPPORT,
+    alt: "installation detection incendie abidjan",
+    seoTitle: "Installation Détection Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Installation de détection incendie à Abidjan : pose des détecteurs, configuration de la centrale et formation à l'usage. Demander un audit.",
+    longDesc: "Une détection incendie mal installée ou mal réglée perd en efficacité, parfois au pire moment. Spécialiste de l'installation de détection incendie à Angré Star 14, Abidjan, Entreprise informatique assure une pose soignée, une configuration rigoureuse et une formation à l'usage.",
+    contentIntro: "De l'étude des zones à couvrir à la formation de vos équipes, nous installons votre système de détection incendie clés en main, testé et prêt à protéger vos locaux dès la mise en service.",
+    features: [
+      "Étude et positionnement — repérage des zones sensibles et dimensionnement du système.",
+      "Pose soignée — fixation des détecteurs et câblage conforme aux bonnes pratiques.",
+      "Configuration de la centrale — zones, seuils et contacts d'alerte paramétrés précisément.",
+      "Formation et tests — mise en service vérifiée et prise en main par vos équipes."
+    ],
+    faq: [
+      { q: "Combien de temps dure l'installation d'une détection incendie ?", a: "Pour un local standard, l'installation se fait généralement en une à deux journées. La durée dépend du nombre de détecteurs et de la complexité des zones à couvrir." },
+      { q: "L'installation nécessite-t-elle des travaux importants ?", a: "Le câblage reste nécessaire pour un système fiable, mais nous organisons le passage des câbles pour limiter les travaux apparents et l'impact sur votre activité." },
+      { q: "L'installation inclut-elle un test complet du système ?", a: "Oui. Chaque détecteur et déclencheur est testé individuellement, ainsi que la centrale et les dispositifs d'alerte, avant la mise en service officielle du système." },
+      { q: "Proposez-vous une formation après l'installation ?", a: "Oui. Nous formons vos équipes à la lecture de la centrale, à la procédure en cas d'alerte et à l'usage des déclencheurs manuels." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Centrale incendie",
+    pageTitle: "Centrale Incendie pour Entreprises à Abidjan : Pilotage Centralisé",
+    href: "/services/centrale-incendie",
+    icon: Server,
+    desc: "Installation et configuration de centrales de détection incendie adressables.",
+    image: IMG_SERVEUR,
+    alt: "centrale incendie abidjan",
+    seoTitle: "Centrale Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Centrale incendie à Abidjan : pilotage centralisé des détecteurs, localisation de l'alerte et report vers un poste de sécurité. Demander un audit.",
+    longDesc: "La centrale incendie est le cœur de votre système de détection : elle reçoit, traite et localise chaque alerte. Spécialiste des centrales incendie à Angré Star 14, Abidjan, Entreprise informatique installe et configure des centrales fiables et adaptées à la taille de vos locaux.",
+    contentIntro: "Nous installons votre centrale incendie, la relions à l'ensemble de vos détecteurs et déclencheurs, et configurons le report d'alarme pour une réaction rapide en cas de départ de feu.",
+    features: [
+      "Centrale adressable — localisation précise du détecteur à l'origine de l'alerte.",
+      "Pilotage centralisé — tous les détecteurs et déclencheurs gérés depuis un seul équipement.",
+      "Report d'alarme — transmission de l'alerte vers un poste de sécurité ou un responsable.",
+      "Historique des événements — journal des alertes et tests, utile pour le suivi et les contrôles."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'une centrale incendie ?", a: "La centrale incendie est l'équipement qui reçoit les informations de tous les détecteurs et déclencheurs manuels, déclenche l'alarme et localise la zone concernée, permettant une évacuation et une intervention rapides." },
+      { q: "Quelle est la différence entre une centrale conventionnelle et une centrale adressable ?", a: "Une centrale conventionnelle indique la zone en alerte de façon globale. Une centrale adressable identifie précisément le détecteur concerné, ce qui facilite grandement la localisation de l'incident, notamment dans les grands bâtiments." },
+      { q: "La centrale peut-elle être supervisée à distance ?", a: "Selon le modèle choisi, oui. Certaines centrales permettent une supervision et un report d'alarme à distance, utiles en dehors des heures de présence sur site." },
+      { q: "Combien de détecteurs une centrale peut-elle gérer ?", a: "Cela dépend du modèle, de quelques dizaines à plusieurs centaines de points. Nous dimensionnons la centrale selon la taille actuelle et future de vos locaux." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Détecteur de fumée",
+    pageTitle: "Détecteur de Fumée pour Entreprises à Abidjan",
+    href: "/services/detecteur-de-fumee",
+    icon: AlertCircle,
+    desc: "Installation de détecteurs de fumée professionnels pour une détection précoce.",
+    image: IMG_INCENDIE,
+    alt: "detecteur de fumee abidjan",
+    seoTitle: "Détecteur de Fumée à Abidjan | Entreprise informatique",
+    seoDesc: "Détecteur de fumée à Abidjan : détection précoce des départs de feu, raccordé à votre centrale incendie. Installation professionnelle. Demander un audit.",
+    longDesc: "Le détecteur de fumée permet souvent de repérer un départ de feu avant même l'apparition de flammes visibles. Spécialiste des détecteurs de fumée à Angré Star 14, Abidjan, Entreprise informatique sélectionne et installe des modèles professionnels fiables, raccordés à votre centrale.",
+    contentIntro: "Nous positionnons vos détecteurs de fumée aux endroits stratégiques (couloirs, bureaux, salles techniques) pour une détection précoce, raccordée à une centrale qui déclenche l'alarme sans délai.",
+    features: [
+      "Détection optique de fumée — repérage fiable des particules de combustion dans l'air.",
+      "Positionnement stratégique — couverture des zones de passage et des espaces sensibles.",
+      "Raccordement à la centrale — intégration complète à votre système de détection incendie.",
+      "Faible taux de fausses alertes — modèles professionnels limitant les déclenchements intempestifs."
+    ],
+    faq: [
+      { q: "Comment fonctionne un détecteur de fumée ?", a: "Un détecteur de fumée optique repère les particules de combustion présentes dans l'air dès les premiers instants d'un départ de feu, souvent avant l'apparition de flammes visibles, et transmet l'information à la centrale." },
+      { q: "Où faut-il installer les détecteurs de fumée ?", a: "On privilégie les couloirs, les zones de passage, les bureaux et les espaces où un départ de feu serait particulièrement dangereux ou coûteux, en évitant les zones à fumée ou vapeur normale (cuisines, par exemple)." },
+      { q: "Les détecteurs de fumée professionnels sont-ils différents des modèles domestiques ?", a: "Oui. Les détecteurs professionnels sont raccordés à une centrale incendie, offrent une meilleure fiabilité et sont conçus pour une surveillance continue et une maintenance régulière, contrairement aux détecteurs autonomes grand public." },
+      { q: "Faut-il entretenir les détecteurs de fumée ?", a: "Oui. Un entretien régulier (nettoyage, test de fonctionnement) garantit que les détecteurs restent sensibles et fiables, sans faux déclenchements ni défaut de détection." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Détecteur thermique",
+    pageTitle: "Détecteur Thermique pour Entreprises à Abidjan",
+    href: "/services/detecteur-thermique",
+    icon: Thermometer,
+    desc: "Installation de détecteurs thermiques, adaptés aux environnements à forte chaleur ou vapeur.",
+    image: IMG_INCENDIE,
+    alt: "detecteur thermique abidjan",
+    seoTitle: "Détecteur Thermique à Abidjan | Entreprise informatique",
+    seoDesc: "Détecteur thermique à Abidjan : adapté aux cuisines, ateliers et environnements à forte chaleur ou vapeur. Installation professionnelle. Demander un audit.",
+    longDesc: "Dans certains environnements, le détecteur de fumée n'est pas adapté : le détecteur thermique prend le relais. Spécialiste des détecteurs thermiques à Angré Star 14, Abidjan, Entreprise informatique installe des solutions adaptées aux cuisines, ateliers et espaces techniques.",
+    contentIntro: "Nous sélectionnons et positionnons vos détecteurs thermiques dans les zones où fumée et vapeur sont présentes en usage normal, pour une détection fiable sans fausses alertes.",
+    features: [
+      "Détection par élévation de température — repérage d'un échauffement anormal ou d'un départ de feu.",
+      "Adapté aux environnements difficiles — cuisines, ateliers, garages et locaux techniques.",
+      "Résistance à la poussière et à la vapeur — fonctionnement fiable là où un détecteur de fumée se déclencherait à tort.",
+      "Raccordement à la centrale — intégration complète à votre système de détection incendie."
+    ],
+    faq: [
+      { q: "Quand utiliser un détecteur thermique plutôt qu'un détecteur de fumée ?", a: "Dans les zones où de la fumée, de la vapeur ou de la poussière sont présentes en fonctionnement normal (cuisines, ateliers, garages), un détecteur de fumée générerait trop de fausses alertes. Le détecteur thermique, insensible à ces éléments, est alors préférable." },
+      { q: "Le détecteur thermique est-il moins rapide que le détecteur de fumée ?", a: "Il réagit généralement un peu plus tard, car il attend une élévation significative de température plutôt que la présence de fumée. C'est un compromis nécessaire dans les environnements où le détecteur de fumée n'est pas utilisable." },
+      { q: "Peut-on combiner détecteurs thermiques et détecteurs de fumée ?", a: "Oui, et c'est même recommandé : on installe des détecteurs de fumée dans les zones de bureaux et de passage, et des détecteurs thermiques dans les zones techniques, cuisines ou ateliers." },
+      { q: "Le détecteur thermique nécessite-t-il un entretien particulier ?", a: "Un entretien régulier (nettoyage, test) garantit sa fiabilité dans la durée, en particulier dans les environnements poussiéreux ou gras où il est le plus souvent installé." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Déclencheur manuel",
+    pageTitle: "Déclencheur Manuel Incendie pour Entreprises à Abidjan",
+    href: "/services/declencheur-manuel-incendie",
+    icon: Hand,
+    desc: "Installation de déclencheurs manuels d'alarme incendie, accessibles et bien positionnés.",
+    image: IMG_SUPPORT,
+    alt: "declencheur manuel incendie abidjan",
+    seoTitle: "Déclencheur Manuel Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Déclencheur manuel incendie à Abidjan : boîtiers bris de glace positionnés aux points stratégiques, raccordés à votre centrale. Demander un audit.",
+    longDesc: "Le déclencheur manuel permet à toute personne constatant un départ de feu d'alerter immédiatement, sans attendre la détection automatique. Spécialiste des déclencheurs manuels à Angré Star 14, Abidjan, Entreprise informatique positionne ces dispositifs aux endroits clés de vos locaux.",
+    contentIntro: "Nous installons vos déclencheurs manuels aux points de passage stratégiques (sorties, couloirs, paliers), raccordés à la centrale incendie, pour une alerte immédiate en cas de constat direct d'un départ de feu.",
+    features: [
+      "Positionnement stratégique — sorties, couloirs et paliers, accessibles en toute circonstance.",
+      "Déclenchement immédiat — alerte instantanée sans attendre la détection automatique.",
+      "Boîtiers normés — dispositifs à bris de glace, visibles et reconnaissables par tous.",
+      "Raccordement à la centrale — intégration complète au système de détection incendie existant."
+    ],
+    faq: [
+      { q: "Où doit-on positionner les déclencheurs manuels ?", a: "Les déclencheurs manuels sont généralement installés près des sorties, dans les couloirs et sur les paliers d'escalier, à une hauteur accessible, pour que chaque occupant puisse en actionner un rapidement en cas de besoin." },
+      { q: "Le déclencheur manuel remplace-t-il les détecteurs automatiques ?", a: "Non. Il les complète : les détecteurs automatiques couvrent la surveillance continue, tandis que le déclencheur manuel permet une alerte immédiate dès qu'une personne constate directement un départ de feu." },
+      { q: "Combien de déclencheurs manuels faut-il installer ?", a: "Le nombre dépend de la taille des locaux et du nombre de sorties et de niveaux. La réglementation et les bonnes pratiques définissent une distance maximale à parcourir pour atteindre un déclencheur." },
+      { q: "Les déclencheurs manuels doivent-ils être testés régulièrement ?", a: "Oui. Un test périodique garantit qu'ils restent fonctionnels et correctement raccordés à la centrale, dans le cadre de la maintenance globale du système de détection incendie." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Alarme incendie",
+    pageTitle: "Alarme Incendie pour Entreprises à Abidjan : Alerte et Évacuation",
+    href: "/services/alarme-incendie",
+    icon: BellRing,
+    desc: "Installation d'alarmes incendie sonores et visuelles pour une évacuation rapide.",
+    image: IMG_INCENDIE,
+    alt: "alarme incendie abidjan",
+    seoTitle: "Alarme Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Alarme incendie à Abidjan : sirènes sonores et visuelles, évacuation rapide et raccordement à votre centrale incendie. Demander un audit.",
+    longDesc: "Une alarme incendie efficace prévient instantanément tous les occupants d'un bâtiment pour permettre une évacuation rapide et ordonnée. Spécialiste de l'alarme incendie à Angré Star 14, Abidjan, Entreprise informatique installe des dispositifs sonores et visuels audibles et visibles dans tout l'établissement.",
+    contentIntro: "Nous dimensionnons votre alarme incendie pour qu'elle soit audible et visible dans l'ensemble de vos locaux, avec des dispositifs adaptés aux environnements bruyants et aux personnes malentendantes.",
+    features: [
+      "Sirènes sonores puissantes — signal audible dans l'ensemble du bâtiment, y compris les environnements bruyants.",
+      "Flashs lumineux — dispositifs visuels pour les environnements bruyants ou les personnes malentendantes.",
+      "Couverture complète — dimensionnement garantissant l'audibilité dans chaque zone des locaux.",
+      "Raccordement à la centrale — déclenchement automatique via détecteurs ou déclencheurs manuels."
+    ],
+    faq: [
+      { q: "L'alarme incendie doit-elle être audible partout dans le bâtiment ?", a: "Oui. Le dimensionnement et le positionnement des sirènes garantissent que l'alarme soit audible dans toutes les zones occupées, y compris les espaces les plus bruyants ou les plus éloignés de la centrale." },
+      { q: "Faut-il des dispositifs visuels en plus du son ?", a: "C'est recommandé, notamment dans les environnements très bruyants (ateliers) ou pour les personnes malentendantes, afin que l'alerte soit perçue par tous les occupants du bâtiment." },
+      { q: "L'alarme incendie peut-elle être testée sans déranger toute l'entreprise ?", a: "Oui. Les tests peuvent être planifiés sur des créneaux adaptés, et certains systèmes permettent un mode test limitant la portée du signal pour vérifier le fonctionnement sans provoquer d'évacuation complète." },
+      { q: "L'alarme incendie fonctionne-t-elle en cas de coupure électrique ?", a: "Oui. La centrale et les dispositifs d'alarme sont alimentés par une batterie de secours, garantissant leur fonctionnement même en cas de coupure de courant." }
+    ]
+  },
+  {
+    category: "Sécurité incendie",
+    label: "Maintenance système incendie",
+    pageTitle: "Maintenance de Système Incendie à Abidjan : Fiabilité Garantie",
+    href: "/services/maintenance-systeme-incendie",
+    icon: Wrench,
+    desc: "Maintenance préventive et curative de vos systèmes de détection incendie.",
+    image: IMG_MAINTENANCE,
+    alt: "maintenance systeme incendie abidjan",
+    seoTitle: "Maintenance Système Incendie à Abidjan | Entreprise informatique",
+    seoDesc: "Maintenance de système incendie à Abidjan : vérification des détecteurs, de la centrale et des déclencheurs, dépannage rapide. Demander un audit.",
+    longDesc: "Un système de détection incendie n'a de valeur que s'il fonctionne réellement le jour où il est sollicité. Spécialiste de la maintenance de systèmes incendie à Angré Star 14, Abidjan, Entreprise informatique maintient vos détecteurs et centrales en parfait état de marche.",
+    contentIntro: "Nous vérifions régulièrement vos détecteurs, votre centrale et vos déclencheurs manuels, testons le fonctionnement de l'ensemble du système et intervenons rapidement en cas d'anomalie.",
+    features: [
+      "Vérification des détecteurs — contrôle de la sensibilité et du bon fonctionnement de chaque point.",
+      "Test de la centrale — vérification du traitement des alertes et du report éventuel.",
+      "Contrôle des déclencheurs manuels — s'assurer qu'ils restent accessibles et fonctionnels.",
+      "Dépannage réactif — intervention rapide en cas de détecteur défectueux ou de panne de centrale."
+    ],
+    faq: [
+      { q: "Pourquoi entretenir un système de détection incendie ?", a: "Avec le temps, les détecteurs peuvent s'encrasser ou se dérégler, et la centrale doit être vérifiée régulièrement. Une maintenance garantit que le système fonctionnera réellement en cas de départ de feu réel." },
+      { q: "À quelle fréquence faut-il une maintenance incendie ?", a: "Une vérification périodique (généralement annuelle, parfois semestrielle selon l'environnement) est recommandée. Un contrat de maintenance définit un calendrier adapté à votre installation et à votre activité." },
+      { q: "Que faire si un détecteur se déclenche à tort fréquemment ?", a: "Nous diagnostiquons la cause (encrassement, mauvais emplacement, environnement inadapté) et procédons à un nettoyage, un réglage ou un remplacement du détecteur concerné." },
+      { q: "Intervenez-vous sur un système installé par un autre prestataire ?", a: "Oui. Après un état des lieux de l'installation existante, nous pouvons en assurer la maintenance et proposer, si besoin, des mises à niveau pour la mettre en conformité." }
+    ]
   }
 ];
 
@@ -1761,6 +2023,12 @@ export const serviceCategories = [
     pillarHref: "/services/alarme-anti-intrusion",
     icon: Siren,
     items: extraServices.filter((s) => s.category === "Alarme anti-intrusion"),
+  },
+  {
+    name: "Sécurité incendie",
+    pillarHref: "/services/securite-incendie",
+    icon: Flame,
+    items: extraServices.filter((s) => s.category === "Sécurité incendie"),
   },
 ];
 

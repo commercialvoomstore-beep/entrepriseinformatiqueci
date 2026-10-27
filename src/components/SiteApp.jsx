@@ -5,7 +5,7 @@ import {
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
   Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
-  Fingerprint, Siren
+  Fingerprint, Siren, Flame
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -796,6 +796,47 @@ export const services = [
       {
         q: "Que se passe-t-il en cas de coupure de courant ou de coupure de ligne ?",
         a: "Les centrales d'alarme intègrent une batterie de secours qui maintient le système actif plusieurs heures en cas de coupure électrique, et certains systèmes utilisent une double transmission (réseau et GSM) pour rester joignables même en cas de coupure de ligne."
+      }
+    ]
+  },
+  {
+    label: "Sécurité incendie",
+    pageTitle: "Sécurité Incendie pour Entreprises à Angré Star 14, Abidjan",
+    href: "/services/securite-incendie",
+    icon: Flame,
+    desc: "Installation de systèmes de détection incendie pour protéger vos locaux et vos équipes.",
+    image: "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80",
+    alt: "securite incendie entreprise cote d'ivoire",
+    seoTitle: "Sécurité Incendie pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Sécurité incendie à Abidjan : détecteurs de fumée, centrale incendie, déclencheurs manuels et maintenance. Protégez vos locaux. Demander un audit.",
+    longDesc: "Détecter un départ de feu dans les premières secondes peut sauver des vies et préserver vos locaux. Spécialiste de la sécurité incendie à Angré Star 14, Abidjan, Entreprise informatique conçoit et installe des systèmes de détection incendie fiables pour les entreprises de Côte d'Ivoire.",
+    contentIntro: "Du détecteur de fumée isolé à la centrale incendie complète couvrant plusieurs zones, nous déployons un système de détection adapté à la configuration de vos locaux, avec une alerte immédiate en cas de départ de feu.",
+    features: [
+      "Détecteurs de fumée et thermiques — surveillance continue des zones sensibles contre tout départ de feu.",
+      "Centrale incendie — pilotage centralisé de tous les détecteurs, avec localisation précise de l'alerte.",
+      "Déclencheurs manuels — points d'alerte accessibles pour signaler immédiatement un incident constaté.",
+      "Maintenance et conformité — vérifications régulières pour garantir un système toujours opérationnel."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un système de sécurité incendie ?",
+        a: "Un système de sécurité incendie détecte un départ de feu (fumée, chaleur) via des détecteurs reliés à une centrale, qui déclenche une alarme sonore et localise la zone concernée, permettant une évacuation rapide et une intervention ciblée."
+      },
+      {
+        q: "Quelle est la différence entre un détecteur de fumée et un détecteur thermique ?",
+        a: "Le détecteur de fumée réagit aux particules de combustion dans l'air, détectant un départ de feu souvent avant l'apparition de flammes visibles. Le détecteur thermique réagit à une élévation de température, utile dans les environnements où la fumée est présente en conditions normales (cuisines, ateliers)."
+      },
+      {
+        q: "Qu'est-ce qu'un déclencheur manuel incendie ?",
+        a: "Le déclencheur manuel (souvent un boîtier rouge à bris de glace) permet à toute personne constatant un départ de feu de déclencher immédiatement l'alarme incendie, sans attendre la détection automatique."
+      },
+      {
+        q: "La sécurité incendie est-elle obligatoire pour les entreprises en Côte d'Ivoire ?",
+        a: "Les établissements recevant du public et les locaux professionnels sont soumis à des exigences de sécurité incendie. Nous vous conseillons sur le dimensionnement adapté à votre type d'activité et à la réglementation en vigueur."
+      },
+      {
+        q: "À quelle fréquence faut-il entretenir un système de détection incendie ?",
+        a: "Une vérification périodique (généralement annuelle, parfois plus fréquente selon l'environnement) est recommandée pour garantir que détecteurs, centrale et déclencheurs fonctionnent correctement le jour où ils sont nécessaires."
       }
     ]
   }
