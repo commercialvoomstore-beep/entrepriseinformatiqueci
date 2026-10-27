@@ -7,7 +7,7 @@ import {
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
-import { extraServices, serviceCategories } from './extraServices.js';
+import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
 
 export const services = [
   { 
@@ -728,6 +728,36 @@ const FadeIn = ({ children, delay = 0, className = "" }) => {
 };
 
 const Breadcrumbs = ({ path, navigate }) => {
+  // Fil d'Ariane à 3 niveaux pour les sous-pages d'une catégorie :
+  // Accueil › Nos services › <Catégorie> › <Sous-page>.
+  const subCrumb = getSubServiceCrumb(path);
+  if (subCrumb) {
+    const trail = [
+      { label: "Nos services", href: "/services" },
+      { label: subCrumb.categoryName, href: subCrumb.pillarHref },
+      { label: subCrumb.label, href: path },
+    ];
+    return (
+      <div className="flex flex-wrap items-center text-sm text-slate-500 mb-8 font-medium">
+        <span className="hover:text-red-600 cursor-pointer transition-colors" onClick={() => navigate('/')}>Accueil</span>
+        {trail.map((crumb, index) => {
+          const isLast = index === trail.length - 1;
+          return (
+            <React.Fragment key={crumb.href}>
+              <ChevronRight className="w-4 h-4 mx-2 text-slate-300 shrink-0" />
+              <span
+                className={`${isLast ? 'text-slate-900 font-bold' : 'hover:text-red-600 cursor-pointer transition-colors'}`}
+                onClick={() => !isLast && navigate(crumb.href)}
+              >
+                {crumb.label}
+              </span>
+            </React.Fragment>
+          );
+        })}
+      </div>
+    );
+  }
+
   const parts = path.split('/').filter(Boolean);
   return (
     <div className="flex flex-wrap items-center text-sm text-slate-500 mb-8 font-medium">
@@ -1738,7 +1768,29 @@ export default function App() {
             ))}
 
             {serviceMatch.href === "/services/cloud-microsoft-365" && <Microsoft365Offers navigate={setCurrentPath} />}
-            
+
+            {serviceCategories.filter(cat => cat.pillarHref === serviceMatch.href).map(cat => (
+              <div key={cat.name} className="border-t border-slate-100 pt-10 mt-4">
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">Nos prestations {cat.name}</h2>
+                <p className="text-slate-600 mb-6">Découvrez le détail de nos services {cat.name.toLowerCase()} à Abidjan et partout en Côte d'Ivoire.</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {cat.items.map((sub) => (
+                    <div
+                      key={sub.href}
+                      onClick={() => setCurrentPath(sub.href)}
+                      className="p-5 rounded-2xl border border-slate-200 hover:border-red-500 hover:shadow-lg cursor-pointer transition-all group bg-white"
+                    >
+                      <div className="w-11 h-11 rounded-xl bg-red-50 flex items-center justify-center mb-3 group-hover:bg-red-600 transition-colors">
+                        <sub.icon className="w-5 h-5 text-red-600 group-hover:text-white transition-colors" />
+                      </div>
+                      <h3 className="font-bold text-slate-900 text-sm mb-1 group-hover:text-red-600 transition-colors leading-tight">{sub.label}</h3>
+                      <p className="text-xs text-slate-500 leading-relaxed">{sub.desc}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+
             <div className="bg-slate-900 text-white rounded-3xl p-8 relative overflow-hidden mt-8 border border-slate-800">
               <div className="relative z-10 flex flex-col md:flex-row items-center justify-between">
                  <div className="md:w-2/3 mb-6 md:mb-0 pr-4">
@@ -1752,10 +1804,26 @@ export default function App() {
               </div>
             </div>
 
+            {(() => {
+              const subCrumb = getSubServiceCrumb(serviceMatch.href);
+              const siblingCat = subCrumb && serviceCategories.find(c => c.pillarHref === subCrumb.pillarHref);
+              const relatedTitle = siblingCat ? `Autres pages de la catégorie ${siblingCat.name}` : "Découvrez nos autres services complémentaires";
+              const relatedItems = siblingCat
+                ? siblingCat.items.filter(s => s.href !== serviceMatch.href).slice(0, 6)
+                : services.filter(s => s.href !== serviceMatch.href).slice(0, 3);
+              return (
             <div className="border-t border-slate-100 pt-10 mt-10">
-              <h3 className="text-xl font-bold text-slate-900 mb-6">Découvrez nos autres services complémentaires</h3>
+              {siblingCat && (
+                <button
+                  onClick={() => setCurrentPath(siblingCat.pillarHref)}
+                  className="text-xs font-bold uppercase tracking-wider text-red-600 hover:text-red-700 inline-flex items-center mb-2"
+                >
+                  <ArrowRight className="w-3.5 h-3.5 mr-1 rotate-180" /> {siblingCat.name}
+                </button>
+              )}
+              <h3 className="text-xl font-bold text-slate-900 mb-6">{relatedTitle}</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-                {services.filter(s => s.href !== serviceMatch.href).slice(0, 3).map((otherService, idx) => (
+                {relatedItems.map((otherService, idx) => (
                   <div key={idx} onClick={() => setCurrentPath(otherService.href)} className="p-4 rounded-xl border border-slate-200 hover:border-red-500 hover:shadow-md cursor-pointer transition-all flex items-center space-x-3 group">
                     <div className="w-10 h-10 rounded-lg bg-red-50 flex items-center justify-center shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors">
                       <otherService.icon className="w-5 h-5 text-red-600 group-hover:text-white" />
@@ -1768,6 +1836,8 @@ export default function App() {
                 ))}
               </div>
             </div>
+              );
+            })()}
 
             <div className="border-t border-slate-100 pt-8 text-center bg-red-50 p-8 rounded-3xl border border-red-100 mt-12">
               <h3 className="text-2xl font-extrabold text-slate-900 mb-4">Discutons de vos besoins spécifiques</h3>
@@ -1970,7 +2040,7 @@ export default function App() {
                     </button>
                   </div>
                   <div className="grid grid-cols-2 gap-1 max-h-[60vh] overflow-y-auto pr-1">
-                    {services.map((s) => (
+                    {services.filter((s) => !categoryHrefs.includes(s.href)).map((s) => (
                       <button
                         key={s.href}
                         onClick={() => { setCurrentPath(s.href); setIsServicesMenuOpen(false); }}
@@ -1987,15 +2057,13 @@ export default function App() {
 
                 {serviceCategories.map((cat) => (
                   <div key={cat.name} className="border-l border-slate-100 pl-6 xl:pl-8">
-                    <div className="flex items-center justify-between mb-4">
-                      <span className="text-xs font-bold uppercase tracking-wider text-slate-400">{cat.name}</span>
-                      <button
-                        onClick={() => { setCurrentPath(cat.pillarHref); setIsServicesMenuOpen(false); }}
-                        className="text-xs font-bold text-red-600 hover:text-red-700 inline-flex items-center"
-                      >
-                        Vue d'ensemble <ArrowRight className="w-3.5 h-3.5 ml-1" />
-                      </button>
-                    </div>
+                    <button
+                      onClick={() => { setCurrentPath(cat.pillarHref); setIsServicesMenuOpen(false); }}
+                      className="group/cat flex items-center justify-between w-full mb-4 text-left"
+                    >
+                      <span className="text-sm font-extrabold text-slate-900 group-hover/cat:text-red-600 transition-colors">{cat.name}</span>
+                      <ArrowRight className="w-4 h-4 text-red-600 shrink-0" />
+                    </button>
                     <div className="grid grid-cols-1 gap-0.5 max-h-[60vh] overflow-y-auto pr-1">
                       {cat.items.map((s) => (
                         <button
@@ -2041,7 +2109,7 @@ export default function App() {
                   </div>
                   {isMobileServicesOpen && (
                     <div className="mt-1 mb-1 ml-3 pl-3 border-l border-slate-100 space-y-0.5">
-                      {services.map((s) => (
+                      {services.filter((s) => !categoryHrefs.includes(s.href)).map((s) => (
                         <button
                           key={s.href}
                           onClick={() => { setCurrentPath(s.href); setIsMobileMenuOpen(false); setIsMobileServicesOpen(false); }}
@@ -2052,7 +2120,13 @@ export default function App() {
                       ))}
                       {serviceCategories.map((cat) => (
                         <div key={cat.name} className="pt-2">
-                          <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3 pt-2 pb-1">{cat.name}</div>
+                          <button
+                            onClick={() => { setCurrentPath(cat.pillarHref); setIsMobileMenuOpen(false); setIsMobileServicesOpen(false); }}
+                            className="w-full flex items-center justify-between text-left text-[13px] font-extrabold text-slate-900 hover:text-red-600 px-3 pt-2 pb-1"
+                          >
+                            <span>{cat.name}</span>
+                            <ArrowRight className="w-3.5 h-3.5 text-red-600" />
+                          </button>
                           {cat.items.map((s) => (
                             <button
                               key={s.href}

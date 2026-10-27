@@ -384,6 +384,9 @@ export const extraServices = [
 ];
 
 // Regroupement prêt à l'emploi pour le menu « Nos services ».
+// Chaque catégorie pointe vers une page catégorie (pillarHref) qui existe déjà
+// comme service dans SiteApp.jsx : « Réseaux & Infrastructure » EST la catégorie
+// « Infrastructure & réseaux » (même service).
 export const serviceCategories = [
   {
     name: "Infrastructure & réseaux",
@@ -391,3 +394,20 @@ export const serviceCategories = [
     items: extraServices.filter((s) => s.category === "Infrastructure & réseaux"),
   },
 ];
+
+// Les href des pages catégories (niveau 2). Sert à repérer, dans le menu,
+// le service qui fait aussi office de catégorie.
+export const categoryHrefs = serviceCategories.map((c) => c.pillarHref);
+
+// Fil d'Ariane à 3 niveaux pour une sous-page :
+// Accueil › Nos services › <Catégorie> › <Sous-page>.
+export function getSubServiceCrumb(href) {
+  const sub = extraServices.find((s) => s.href === href);
+  if (!sub) return null;
+  const cat = serviceCategories.find((c) => c.items.some((i) => i.href === href));
+  return {
+    categoryName: cat ? cat.name : sub.category,
+    pillarHref: cat ? cat.pillarHref : "/services",
+    label: sub.label,
+  };
+}
