@@ -4,7 +4,8 @@ import {
   Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
-  Activity, Search, Award, Users, Check, Target, Camera, Waypoints
+  Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
+  Fingerprint
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -713,6 +714,47 @@ export const services = [
       {
         q: "Intervenez-vous partout en Côte d'Ivoire ?",
         a: "Oui. Basés à Angré Star 14, Abidjan, nous concevons et déployons des interconnexions de sites pour des entreprises situées partout en Côte d'Ivoire, y compris entre Abidjan et l'intérieur du pays."
+      }
+    ]
+  },
+  {
+    label: "Contrôle d'accès",
+    pageTitle: "Contrôle d'Accès pour Entreprises à Angré Star 14, Abidjan",
+    href: "/services/controle-acces",
+    icon: Fingerprint,
+    desc: "Systèmes de contrôle d'accès biométriques et par badge pour sécuriser vos locaux.",
+    image: "https://images.unsplash.com/photo-1601933470928-c5c53f08b4f8?auto=format&fit=crop&w=800&q=80",
+    alt: "controle d'acces entreprise cote d'ivoire",
+    seoTitle: "Contrôle d'Accès pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Contrôle d'accès à Abidjan : badgeuse, lecteur biométrique, serrure électrique et solutions IP pour sécuriser vos locaux. Demander un audit.",
+    longDesc: "Maîtriser qui entre dans vos locaux, et quand, est une brique essentielle de la sécurité de l'entreprise. Spécialiste du contrôle d'accès à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de contrôle d'accès biométriques, par badge ou par code, partout en Côte d'Ivoire.",
+    contentIntro: "De la simple badgeuse d'entrée au système biométrique multi-portes, nous concevons un contrôle d'accès adapté à la taille de vos locaux et au niveau de sécurité souhaité, avec une gestion centralisée des droits.",
+    features: [
+      "Lecteurs biométriques et badges — identification par empreinte digitale, badge RFID ou code, selon le niveau de sécurité requis.",
+      "Serrures électriques et gâches — contrôle de l'ouverture des portes, portails et tourniquets, piloté électroniquement.",
+      "Gestion centralisée des droits — attribution et révocation des accès par utilisateur, par porte et par horaire, depuis un logiciel unique.",
+      "Journal des accès et traçabilité — historique complet de qui est entré, où et quand, utile pour la sécurité et les audits."
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce qu'un système de contrôle d'accès ?",
+        a: "Un système de contrôle d'accès gère et restreint l'entrée dans un bâtiment ou une zone, via badge, code, empreinte biométrique ou reconnaissance faciale, en pilotant l'ouverture des portes et en enregistrant les passages."
+      },
+      {
+        q: "Quelle est la différence entre un contrôle d'accès par badge et biométrique ?",
+        a: "Le contrôle par badge identifie un objet (la carte RFID), qui peut être prêté ou perdu. Le contrôle biométrique identifie la personne elle-même (empreinte, visage), offrant un niveau de sécurité supérieur puisqu'il ne peut être transmis à quelqu'un d'autre."
+      },
+      {
+        q: "Peut-on gérer les accès de plusieurs portes et bâtiments ?",
+        a: "Oui. Un logiciel de gestion centralisé permet d'administrer les droits d'accès de chaque utilisateur sur plusieurs portes, bâtiments ou sites, avec des horaires différenciés selon les profils."
+      },
+      {
+        q: "Le contrôle d'accès peut-il être intégré à la vidéosurveillance ?",
+        a: "Oui. Associer contrôle d'accès et vidéosurveillance permet de vérifier visuellement chaque passage et de renforcer la sécurité globale de vos locaux."
+      },
+      {
+        q: "Que se passe-t-il en cas de coupure électrique ?",
+        a: "Les installations sont dimensionnées avec des solutions de secours (batteries, mode dégradé) pour garantir la sécurité des personnes (ouverture en cas d'urgence) tout en maintenant le contrôle des accès dès le retour du courant."
       }
     ]
   }

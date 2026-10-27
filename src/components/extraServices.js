@@ -4,6 +4,7 @@ import {
   PhoneCall, Phone, PhoneForwarded, Radio, Building2, Globe, Headset,
   Camera, Cctv, Video, Eye, MapPin, HardDrive, MonitorDot,
   Lock, SatelliteDish,
+  Fingerprint, KeyRound, CreditCard, ScanFace, DoorClosed,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -23,6 +24,7 @@ const IMG_SUPPORT = "https://images.unsplash.com/photo-1534536281715-e28d76689b4
 const IMG_CCTV = "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80";
 const IMG_SECU = "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80";
 const IMG_STARLINK = "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg";
+const IMG_ACCES = "https://images.unsplash.com/photo-1601933470928-c5c53f08b4f8?auto=format&fit=crop&w=800&q=80";
 
 export const extraServices = [
   {
@@ -1220,6 +1222,240 @@ export const extraServices = [
       { q: "Starlink peut-il servir de connexion de secours ?", a: "Oui. Starlink est une excellente solution de secours : en cas de coupure de la liaison principale, le réseau bascule automatiquement sur Starlink pour maintenir l'activité." },
       { q: "Quelle différence avec l'offre Starlink résidentielle ?", a: "Pour une entreprise, on privilégie une installation professionnelle (étude d'obstruction, fixation sécurisée, intégration réseau et VPN) et, selon les besoins, des forfaits adaptés à un usage professionnel et à la priorité de trafic." }
     ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Contrôle d'accès Côte d'Ivoire",
+    pageTitle: "Contrôle d'Accès en Côte d'Ivoire : Sécurisez vos Locaux",
+    href: "/services/controle-acces-cote-divoire",
+    icon: Fingerprint,
+    desc: "Installation de systèmes de contrôle d'accès pour entreprises partout en Côte d'Ivoire.",
+    image: IMG_ACCES,
+    alt: "controle d'acces cote d'ivoire",
+    seoTitle: "Contrôle d'Accès Côte d'Ivoire | Entreprise informatique",
+    seoDesc: "Contrôle d'accès en Côte d'Ivoire : badge, biométrie et serrures électriques pour sécuriser vos locaux, à Abidjan et partout dans le pays. Demander un audit.",
+    longDesc: "Sécuriser l'accès à ses locaux est une préoccupation croissante pour les entreprises de Côte d'Ivoire. Spécialiste du contrôle d'accès et basé à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes fiables partout dans le pays, y compris pour les sites multiples.",
+    contentIntro: "Que votre entreprise ait un seul site ou plusieurs implantations en Côte d'Ivoire, nous déployons des solutions de contrôle d'accès cohérentes, avec une gestion centralisée des droits sur l'ensemble de vos locaux.",
+    features: [
+      "Déploiement national — installation de systèmes de contrôle d'accès partout en Côte d'Ivoire.",
+      "Gestion multi-sites — droits d'accès administrés de façon centralisée sur tous vos locaux.",
+      "Matériel adapté au climat — équipements résistants à la chaleur et à la poussière.",
+      "Support local — équipe basée à Abidjan pour l'installation et la maintenance."
+    ],
+    faq: [
+      { q: "Installez-vous le contrôle d'accès en dehors d'Abidjan ?", a: "Oui. Nous intervenons partout en Côte d'Ivoire pour installer et maintenir des systèmes de contrôle d'accès, y compris pour des entreprises disposant de plusieurs sites à travers le pays." },
+      { q: "Peut-on gérer les droits d'accès de plusieurs sites depuis un seul endroit ?", a: "Oui. Un logiciel de gestion centralisé permet d'administrer les droits d'accès de tous vos sites en Côte d'Ivoire depuis une seule interface." },
+      { q: "Le matériel résiste-t-il au climat local ?", a: "Nous sélectionnons des lecteurs et serrures adaptés à la chaleur et à la poussière, avec les indices de protection nécessaires pour une installation durable." },
+      { q: "Proposez-vous un contrat de maintenance ?", a: "Oui. Nous proposons des contrats de maintenance pour vérifier régulièrement le bon fonctionnement de vos lecteurs, serrures et logiciels de gestion." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Contrôle d'accès Abidjan",
+    pageTitle: "Contrôle d'Accès à Abidjan : Sécurisez l'Entrée de vos Locaux",
+    href: "/services/controle-acces-abidjan",
+    icon: MapPin,
+    desc: "Installation de contrôle d'accès professionnel pour les entreprises d'Abidjan.",
+    image: IMG_ACCES,
+    alt: "controle d'acces abidjan",
+    seoTitle: "Contrôle d'Accès à Abidjan | Entreprise informatique",
+    seoDesc: "Contrôle d'accès à Abidjan : badgeuse, lecteur biométrique et serrure électrique pour bureaux, commerces et entrepôts. Demander un audit.",
+    longDesc: "Bureaux, commerces et entrepôts d'Abidjan ont besoin d'un contrôle d'accès fiable pour protéger leurs locaux et leurs équipes. Spécialiste du contrôle d'accès à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes professionnels adaptés à chaque local.",
+    contentIntro: "Nous étudions vos locaux à Abidjan pour sécuriser les entrées sensibles (accueil, bureaux, réserves, parkings) avec des lecteurs performants et une gestion simple des droits d'accès.",
+    features: [
+      "Intervention rapide à Abidjan — étude sur site et installation par nos techniciens locaux.",
+      "Sécurisation des zones sensibles — accueil, bureaux, réserves et parkings.",
+      "Badge ou biométrie — solution adaptée au niveau de sécurité souhaité.",
+      "Gestion simple des droits — ajout et suppression d'accès en quelques clics."
+    ],
+    faq: [
+      { q: "Quel système choisir pour mon local à Abidjan ?", a: "Le choix dépend du niveau de sécurité souhaité et du nombre d'utilisateurs : badge RFID pour un usage courant, biométrie pour les zones sensibles. Une étude sur site permet de recommander la solution adaptée." },
+      { q: "Quel délai pour installer un contrôle d'accès à Abidjan ?", a: "Pour une porte standard, l'installation se fait généralement en une journée après validation de l'étude. Les projets multi-portes sont planifiés par étapes." },
+      { q: "Peut-on ajouter des portes plus tard ?", a: "Oui. Un système bien dimensionné permet d'ajouter des lecteurs supplémentaires au fur et à mesure de vos besoins, sans tout remplacer." },
+      { q: "Le système fonctionne-t-il en cas de coupure de courant ?", a: "Les installations prévoient des solutions de secours (batteries, mode dégradé) pour garantir la sécurité des personnes tout en maintenant le contrôle d'accès." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Contrôle d'accès biométrique",
+    pageTitle: "Contrôle d'Accès Biométrique : Identification par Empreinte ou Visage",
+    href: "/services/controle-acces-biometrique",
+    icon: ScanFace,
+    desc: "Systèmes biométriques (empreinte, visage) pour un contrôle d'accès de haute sécurité.",
+    image: IMG_ACCES,
+    alt: "controle d'acces biometrique abidjan",
+    seoTitle: "Contrôle d'Accès Biométrique à Abidjan | Entreprise informatique",
+    seoDesc: "Contrôle d'accès biométrique à Abidjan : empreinte digitale, reconnaissance faciale, haute sécurité sans badge à perdre. Demander un audit.",
+    longDesc: "La biométrie identifie la personne elle-même, pas un objet qu'elle porte, pour un niveau de sécurité supérieur. Spécialiste du contrôle d'accès biométrique à Angré Star 14, Abidjan, Entreprise informatique déploie des lecteurs d'empreinte et de reconnaissance faciale fiables.",
+    contentIntro: "Nous installons des lecteurs biométriques (empreinte digitale ou reconnaissance faciale) pour sécuriser vos zones sensibles, sans risque de badge prêté, perdu ou copié.",
+    features: [
+      "Identification par empreinte digitale — reconnaissance rapide et fiable, sans badge à porter.",
+      "Reconnaissance faciale — contrôle sans contact, pratique pour les flux importants.",
+      "Sécurité renforcée — impossible de prêter ou de dupliquer sa propre biométrie.",
+      "Intégration logicielle — gestion des droits biométriques depuis le même logiciel que vos autres accès."
+    ],
+    faq: [
+      { q: "La biométrie est-elle plus sûre que le badge ?", a: "Oui. Un badge peut être prêté, perdu ou copié, alors que l'empreinte digitale ou le visage sont propres à chaque personne et ne peuvent pas être transmis à quelqu'un d'autre." },
+      { q: "Quelle est la différence entre empreinte digitale et reconnaissance faciale ?", a: "L'empreinte digitale nécessite un contact avec le lecteur et est très fiable. La reconnaissance faciale fonctionne sans contact, ce qui est pratique pour les flux importants, avec une fiabilité désormais très élevée sur les équipements professionnels." },
+      { q: "Les données biométriques sont-elles stockées de façon sécurisée ?", a: "Oui. Les systèmes professionnels stockent un gabarit chiffré de l'empreinte ou du visage, non réversible, et non l'image brute, ce qui protège les données personnelles des utilisateurs." },
+      { q: "Peut-on combiner biométrie et badge ?", a: "Oui. Pour les zones les plus sensibles, on peut exiger une double authentification (badge et empreinte), tout en gardant un contrôle plus simple sur les zones moins critiques." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Contrôle d'accès entreprise",
+    pageTitle: "Contrôle d'Accès d'Entreprise à Abidjan : Sécurité et Gestion des Droits",
+    href: "/services/controle-acces-entreprise",
+    icon: Building2,
+    desc: "Solutions de contrôle d'accès complètes pour bureaux, commerces et sites industriels.",
+    image: IMG_ACCES,
+    alt: "controle d'acces entreprise abidjan",
+    seoTitle: "Contrôle d'Accès Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Contrôle d'accès d'entreprise à Abidjan : gestion des droits par service, horaires et zones, journal des accès. Sécurité professionnelle. Demander un audit.",
+    longDesc: "Une entreprise a souvent besoin de différencier les droits d'accès selon les services, les horaires et les zones sensibles. Spécialiste du contrôle d'accès d'entreprise à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions complètes et évolutives.",
+    contentIntro: "Nous configurons des droits d'accès différenciés par collaborateur, service, zone et horaire, avec un journal complet des passages pour une sécurité maîtrisée et traçable.",
+    features: [
+      "Droits différenciés — accès paramétrés par collaborateur, service et plage horaire.",
+      "Zones sensibles protégées — niveau de sécurité renforcé sur les espaces critiques (data room, caisse, stock).",
+      "Journal des accès — historique complet et exploitable des passages, utile en cas d'incident.",
+      "Évolutivité — ajout de portes, de zones ou d'utilisateurs sans tout reconfigurer."
+    ],
+    faq: [
+      { q: "Peut-on donner des droits différents selon les collaborateurs ?", a: "Oui. Chaque utilisateur peut avoir des droits d'accès propres : zones autorisées, horaires de passage et niveau d'authentification requis, ajustables à tout moment." },
+      { q: "Comment protéger une zone particulièrement sensible ?", a: "On peut y exiger une authentification renforcée (biométrie, double facteur) et restreindre l'accès à un nombre limité de personnes, avec une journalisation systématique des passages." },
+      { q: "Le journal des accès est-il consultable facilement ?", a: "Oui. Le logiciel de gestion permet de consulter l'historique des passages par utilisateur, par porte ou par période, utile pour la sécurité et les audits internes." },
+      { q: "Le système s'adapte-t-il à une entreprise en croissance ?", a: "Oui. L'ajout de nouvelles portes, zones ou utilisateurs se fait sans remplacer l'installation existante, ce qui accompagne la croissance de l'entreprise." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Système de contrôle d'accès",
+    pageTitle: "Système de Contrôle d'Accès Complet pour Entreprises à Abidjan",
+    href: "/services/systeme-controle-acces",
+    icon: DoorClosed,
+    desc: "Conception de systèmes de contrôle d'accès complets, du lecteur au logiciel de gestion.",
+    image: IMG_ACCES,
+    alt: "systeme de controle d'acces abidjan",
+    seoTitle: "Système de Contrôle d'Accès à Abidjan | Entreprise informatique",
+    seoDesc: "Système de contrôle d'accès complet à Abidjan : lecteurs, serrures, logiciel de gestion et intégration vidéosurveillance. Demander un audit.",
+    longDesc: "Un système de contrôle d'accès efficace est un ensemble cohérent : lecteurs, serrures, logiciel de gestion et, souvent, intégration à la vidéosurveillance. Spécialiste des systèmes de contrôle d'accès à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions complètes et fiables.",
+    contentIntro: "Nous concevons votre système de A à Z, en dimensionnant chaque élément (lecteurs, serrures, logiciel, alimentation de secours) pour une sécurité cohérente et une administration simple.",
+    features: [
+      "Architecture complète — lecteurs, serrures, contrôleurs et logiciel pensés ensemble.",
+      "Intégration vidéosurveillance — vérification visuelle des accès couplée au contrôle.",
+      "Alimentation de secours — fonctionnement maintenu en cas de coupure électrique.",
+      "Évolutivité — système prêt à accueillir de nouvelles portes sans tout remplacer."
+    ],
+    faq: [
+      { q: "De quoi se compose un système de contrôle d'accès ?", a: "Il se compose de lecteurs (badge, biométrie, code), de serrures ou gâches électriques, d'un ou plusieurs contrôleurs, et d'un logiciel de gestion centralisant les droits et l'historique des accès." },
+      { q: "Peut-on coupler le contrôle d'accès à la vidéosurveillance ?", a: "Oui. L'intégration permet d'associer chaque passage à une image vidéo, pour vérifier visuellement les accès et renforcer la sécurité globale de vos locaux." },
+      { q: "Le système fonctionne-t-il sans électricité ?", a: "Un onduleur ou une batterie de secours maintient le contrôle d'accès en cas de coupure, le temps nécessaire, tout en garantissant la sécurité des personnes (ouverture d'urgence)." },
+      { q: "Peut-on superviser le système à distance ?", a: "Oui. La plupart des logiciels de gestion permettent de consulter les accès et d'administrer les droits à distance, depuis un ordinateur ou une application dédiée." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Badgeuse",
+    pageTitle: "Badgeuse pour Entreprises à Abidjan : Accès et Pointage",
+    href: "/services/badgeuse",
+    icon: CreditCard,
+    desc: "Installation de badgeuses pour le contrôle d'accès et le pointage des collaborateurs.",
+    image: IMG_ACCES,
+    alt: "badgeuse entreprise abidjan",
+    seoTitle: "Badgeuse pour Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Badgeuse à Abidjan : contrôle d'accès par badge RFID, pointage des horaires et gestion des entrées. Installation professionnelle. Demander un audit.",
+    longDesc: "La badgeuse reste une solution simple et économique pour contrôler les accès et suivre la présence des collaborateurs. Spécialiste des badgeuses à Angré Star 14, Abidjan, Entreprise informatique installe des solutions fiables pour vos bureaux et sites de production.",
+    contentIntro: "Nous installons des badgeuses pour sécuriser vos entrées et, si vous le souhaitez, suivre les horaires de présence de vos collaborateurs, avec une gestion centralisée des badges.",
+    features: [
+      "Badge RFID — identification rapide et fiable par carte ou porte-clés sans contact.",
+      "Pointage des horaires — suivi des entrées et sorties pour la gestion du temps de travail.",
+      "Gestion centralisée — attribution, blocage et suivi des badges depuis un logiciel unique.",
+      "Export des données — rapports de présence exploitables pour la gestion RH."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'une badgeuse ?", a: "Une badgeuse est un dispositif qui lit un badge (carte ou porte-clés RFID) pour identifier une personne, utilisée pour contrôler l'accès à un local ou pour enregistrer les horaires d'entrée et de sortie des collaborateurs." },
+      { q: "La badgeuse peut-elle servir à la fois d'accès et de pointage ?", a: "Oui. Une même badgeuse peut gérer l'ouverture de la porte et l'enregistrement des horaires de présence, avec des rapports exploitables pour la gestion du temps de travail." },
+      { q: "Que faire en cas de badge perdu ?", a: "Le badge perdu est immédiatement désactivé dans le logiciel de gestion, sans impact sur les autres utilisateurs, et un nouveau badge est attribué à la personne concernée." },
+      { q: "Peut-on exporter les données de pointage vers la paie ?", a: "Oui. Les données de présence peuvent généralement être exportées dans un format exploitable par votre logiciel de paie ou de gestion RH, selon la solution choisie." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Lecteur biométrique",
+    pageTitle: "Lecteur Biométrique pour Entreprises à Abidjan",
+    href: "/services/lecteur-biometrique",
+    icon: Fingerprint,
+    desc: "Installation de lecteurs biométriques (empreinte, visage) pour vos accès sensibles.",
+    image: IMG_ACCES,
+    alt: "lecteur biometrique abidjan",
+    seoTitle: "Lecteur Biométrique à Abidjan | Entreprise informatique",
+    seoDesc: "Lecteur biométrique à Abidjan : empreinte digitale et reconnaissance faciale pour sécuriser vos accès sensibles. Installation pro. Demander un audit.",
+    longDesc: "Le lecteur biométrique est le cœur du contrôle d'accès de haute sécurité, identifiant chaque personne de façon unique. Spécialiste des lecteurs biométriques à Angré Star 14, Abidjan, Entreprise informatique installe et configure des équipements fiables pour vos zones sensibles.",
+    contentIntro: "Nous sélectionnons et installons le lecteur biométrique adapté à votre environnement (empreinte digitale, reconnaissance faciale) et à votre niveau d'exigence en matière de sécurité.",
+    features: [
+      "Lecteurs d'empreinte digitale — rapides, fiables, et éprouvés pour un usage quotidien intensif.",
+      "Reconnaissance faciale — contrôle sans contact, adapté aux flux importants.",
+      "Robustesse environnementale — équipements adaptés à la chaleur, à l'humidité et à la poussière.",
+      "Configuration précise — réglage de la sensibilité et des droits pour limiter faux rejets et faux positifs."
+    ],
+    faq: [
+      { q: "Quel lecteur biométrique choisir pour mon entreprise ?", a: "Le choix dépend du flux de personnes, de l'environnement (intérieur/extérieur) et du niveau de sécurité requis. Un lecteur d'empreinte convient à la plupart des usages ; la reconnaissance faciale est appréciée pour les accès sans contact à fort trafic." },
+      { q: "Le lecteur biométrique fonctionne-t-il avec des mains sales ou abîmées ?", a: "Les lecteurs professionnels modernes sont conçus pour rester performants dans des conditions variées, mais en cas de doigts très abîmés ou mouillés, on peut prévoir un mode de secours (badge ou code) en complément." },
+      { q: "Combien de personnes peut gérer un lecteur biométrique ?", a: "Cela dépend du modèle, de quelques dizaines à plusieurs milliers d'utilisateurs enregistrés. Nous dimensionnons le choix du lecteur selon l'effectif de votre entreprise." },
+      { q: "Peut-on installer plusieurs lecteurs reliés entre eux ?", a: "Oui. Plusieurs lecteurs peuvent être reliés à un même logiciel de gestion, pour une administration centralisée des droits sur toutes les portes équipées." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Serrure électrique",
+    pageTitle: "Serrure Électrique pour Entreprises à Abidjan",
+    href: "/services/serrure-electrique",
+    icon: KeyRound,
+    desc: "Installation de serrures et gâches électriques pilotées par votre contrôle d'accès.",
+    image: IMG_ACCES,
+    alt: "serrure electrique entreprise abidjan",
+    seoTitle: "Serrure Électrique à Abidjan | Entreprise informatique",
+    seoDesc: "Serrure électrique à Abidjan : gâches et serrures pilotées par badge, biométrie ou code, pour portes et portails. Installation pro. Demander un audit.",
+    longDesc: "La serrure électrique est l'élément mécanique qui exécute l'ouverture pilotée par votre système de contrôle d'accès. Spécialiste des serrures électriques à Angré Star 14, Abidjan, Entreprise informatique installe des serrures et gâches adaptées à vos portes et portails.",
+    contentIntro: "Nous sélectionnons et posons la serrure électrique adaptée à chaque porte (bois, métal, vitrée) et l'intégrons à votre système de contrôle d'accès, avec une sécurité renforcée.",
+    features: [
+      "Gâches et serrures électriques — adaptées aux portes battantes, vitrées ou métalliques.",
+      "Pilotage par badge, code ou biométrie — ouverture commandée par votre système de contrôle d'accès.",
+      "Sécurité incendie — ouverture automatique en cas d'alarme pour garantir l'évacuation.",
+      "Installation soignée — pose propre, sans fragiliser la porte ou son encadrement."
+    ],
+    faq: [
+      { q: "Quelle est la différence entre une serrure et une gâche électrique ?", a: "La serrure électrique remplace le mécanisme de verrouillage classique de la porte. La gâche électrique, elle, remplace la pièce fixe où vient s'enclencher le pêne, permettant de libérer la porte sans actionner la poignée." },
+      { q: "La serrure électrique s'ouvre-t-elle en cas de coupure de courant ?", a: "Cela dépend du modèle : certaines sont à sécurité positive (ouvertes sans courant, pour l'évacuation), d'autres à sécurité négative (verrouillées sans courant). Le choix se fait selon les contraintes de sécurité incendie et d'accès." },
+      { q: "Peut-on installer une serrure électrique sur une porte vitrée ?", a: "Oui. Il existe des gâches et serrures spécifiquement conçues pour les portes vitrées, qui préservent l'esthétique tout en assurant un contrôle d'accès fiable." },
+      { q: "Faut-il relier la serrure à un système de contrôle d'accès ?", a: "Pour un vrai contrôle (qui entre, quand), oui. Seule, une serrure électrique ne fait qu'ouvrir ou fermer ; associée à un lecteur de badge ou biométrique, elle devient un véritable système de contrôle d'accès." }
+    ]
+  },
+  {
+    category: "Contrôle d'accès",
+    label: "Contrôle d'accès IP",
+    pageTitle: "Contrôle d'Accès IP : Gestion Centralisée sur votre Réseau",
+    href: "/services/controle-acces-ip",
+    icon: Network,
+    desc: "Systèmes de contrôle d'accès IP connectés à votre réseau d'entreprise.",
+    image: IMG_RESEAU,
+    alt: "controle d'acces ip abidjan",
+    seoTitle: "Contrôle d'Accès IP à Abidjan | Entreprise informatique",
+    seoDesc: "Contrôle d'accès IP à Abidjan : lecteurs connectés au réseau, gestion centralisée, supervision à distance et intégration multi-sites. Demander un audit.",
+    longDesc: "Le contrôle d'accès IP connecte vos lecteurs directement à votre réseau informatique, pour une gestion centralisée et évolutive. Spécialiste du contrôle d'accès IP à Angré Star 14, Abidjan, Entreprise informatique déploie des solutions modernes intégrées à votre infrastructure réseau.",
+    contentIntro: "Nous installons des contrôleurs et lecteurs IP raccordés à votre réseau, pour une administration centralisée, une supervision à distance et une intégration facilitée avec vos autres systèmes de sécurité.",
+    features: [
+      "Lecteurs connectés en réseau — communication IP plutôt que câblage propriétaire dédié.",
+      "Administration centralisée — gestion de tous les lecteurs depuis une seule plateforme.",
+      "Supervision à distance — suivi de l'état des portes et des accès depuis n'importe où.",
+      "Intégration multi-sites — un même système pilote le contrôle d'accès de plusieurs locaux."
+    ],
+    faq: [
+      { q: "Qu'est-ce que le contrôle d'accès IP ?", a: "C'est un système où les lecteurs et contrôleurs d'accès communiquent via le réseau informatique (Ethernet) plutôt que par un câblage propriétaire dédié, ce qui simplifie l'installation et facilite la supervision à distance." },
+      { q: "Quel est l'avantage du contrôle d'accès IP par rapport à une solution autonome ?", a: "Il permet une gestion centralisée de plusieurs portes et sites depuis une seule plateforme, une supervision à distance en temps réel, et une intégration plus simple avec la vidéosurveillance et les autres systèmes de sécurité." },
+      { q: "Le contrôle d'accès IP est-il plus vulnérable aux cyberattaques ?", a: "Comme tout équipement réseau, il doit être sécurisé (VLAN dédié, mots de passe forts, mises à jour). Correctement configuré, il n'est pas plus vulnérable qu'un autre équipement IP de votre infrastructure." },
+      { q: "Peut-on superviser plusieurs sites avec un contrôle d'accès IP ?", a: "Oui. Le contrôle d'accès IP se prête particulièrement bien à la supervision multi-sites, avec une administration centralisée des droits et des accès sur l'ensemble de vos locaux." }
+    ]
   }
 ];
 
@@ -1251,6 +1487,12 @@ export const serviceCategories = [
     pillarHref: "/services/interconnexion-sites",
     icon: Waypoints,
     items: extraServices.filter((s) => s.category === "Interconnexion de sites"),
+  },
+  {
+    name: "Contrôle d'accès",
+    pillarHref: "/services/controle-acces",
+    icon: Fingerprint,
+    items: extraServices.filter((s) => s.category === "Contrôle d'accès"),
   },
 ];
 
