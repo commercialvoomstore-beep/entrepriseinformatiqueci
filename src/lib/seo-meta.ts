@@ -1,5 +1,7 @@
 // @ts-expect-error - JSX source file without types
 import { services, articles } from "../components/SiteApp.jsx";
+// @ts-expect-error - JS source file without types
+import { extraServices } from "../components/extraServices.js";
 
 export const BASE_URL = "https://www.entrepriseinformatique.ci";
 
@@ -63,7 +65,7 @@ type ArticleEntry = {
   faq?: Array<{ q: string; a: string }>;
 };
 
-const serviceList = services as ServiceEntry[];
+const serviceList = [...services, ...extraServices] as ServiceEntry[];
 const articleList = articles as ArticleEntry[];
 
 export function getPageSeo(pathname: string): PageSeo {

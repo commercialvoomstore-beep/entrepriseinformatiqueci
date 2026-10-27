@@ -7,6 +7,7 @@ import {
   Activity, Search, Award, Users, Check, Target
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
+import { extraServices, serviceCategories } from './extraServices.js';
 
 export const services = [
   { 
@@ -970,6 +971,9 @@ export default function App() {
 
   const [currentPath, setCurrentPathState] = useState(getBrowserPath);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isServicesMenuOpen, setIsServicesMenuOpen] = useState(false);
+  const [isMobileServicesOpen, setIsMobileServicesOpen] = useState(false);
+  const allServices = React.useMemo(() => [...services, ...extraServices], []);
 
   const setCurrentPath = React.useCallback((path) => {
     const next = typeof path === "string" ? path : "/";
@@ -993,7 +997,7 @@ export default function App() {
   useEffect(() => {
     window.scrollTo(0, 0);
     
-    const serviceMatch = services.find(s => s.href === pathName);
+    const serviceMatch = allServices.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
     let title = "Services Informatiques pour Entreprises à Abidjan | Entreprise informatique";
     let metaDesc = "Infogérance, cybersécurité, cloud, réseaux et développement sur-mesure : votre partenaire informatique unique à Angré Star 14, Abidjan. Demander un audit.";
@@ -1676,7 +1680,7 @@ export default function App() {
       );
     }
 
-    const serviceMatch = services.find(s => s.href === pathName);
+    const serviceMatch = allServices.find(s => s.href === pathName);
     if (serviceMatch) {
       return (
         <div className="py-12 sm:py-16 px-4 sm:px-6 max-w-5xl mx-auto min-h-[60vh] space-y-12">
@@ -1889,7 +1893,7 @@ export default function App() {
         </div>
       </div>
       <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative" onMouseLeave={() => setIsServicesMenuOpen(false)}>
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-24 sm:h-28 lg:h-32 lg:flex lg:justify-between">
             <div className="flex items-center shrink-0 cursor-pointer group" onClick={() => setCurrentPath("/")}>
               <img
@@ -1904,20 +1908,30 @@ export default function App() {
             </div>
 
             <nav className="hidden lg:flex items-center space-x-0 xl:space-x-1">
-              {mainNav.map((item) => (
-                 <div key={item.href} className="relative group px-1 lg:px-2 py-2">
-                  <button 
+              {mainNav.map((item) => {
+                const isServices = item.label === "Nos services";
+                return (
+                 <div
+                   key={item.href}
+                   className="relative group px-1 lg:px-2 py-2"
+                   onMouseEnter={() => setIsServicesMenuOpen(isServices)}
+                 >
+                  <button
                     onClick={() => setCurrentPath(item.href)}
+                    aria-haspopup={isServices ? "true" : undefined}
+                    aria-expanded={isServices ? isServicesMenuOpen : undefined}
                     className={`text-xs lg:text-sm font-bold transition-colors duration-300 whitespace-nowrap flex items-center ${pathName === item.href || (item.href !== '/' && pathName.startsWith(item.href)) ? 'text-red-600' : 'text-slate-600 hover:text-slate-900'}`}
                   >
                     {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-1 text-red-500" />}
                     {item.label}
+                    {isServices && <ChevronRight className={`w-4 h-4 ml-0.5 transition-transform duration-300 ${isServicesMenuOpen ? '-rotate-90' : 'rotate-90'}`} />}
                   </button>
                   {pathName === item.href && (
                     <span className="absolute bottom-0 left-1 lg:left-2 right-1 lg:right-2 h-0.5 bg-red-600 rounded-t-full"></span>
                   )}
                 </div>
-              ))}
+                );
+              })}
             </nav>
 
             <div className="hidden lg:flex items-center space-x-3">
@@ -1938,22 +1952,134 @@ export default function App() {
               {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
+
+          {isServicesMenuOpen && (
+            <div
+              className="hidden lg:block absolute left-0 right-0 top-full pt-3 z-50"
+              onMouseEnter={() => setIsServicesMenuOpen(true)}
+            >
+              <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl p-6 xl:p-8 grid grid-cols-[1.3fr_1fr] gap-8">
+                <div>
+                  <div className="flex items-center justify-between mb-4">
+                    <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Nos services</span>
+                    <button
+                      onClick={() => { setCurrentPath('/services'); setIsServicesMenuOpen(false); }}
+                      className="text-xs font-bold text-red-600 hover:text-red-700 inline-flex items-center"
+                    >
+                      Tous nos services <ArrowRight className="w-3.5 h-3.5 ml-1" />
+                    </button>
+                  </div>
+                  <div className="grid grid-cols-2 gap-1 max-h-[60vh] overflow-y-auto pr-1">
+                    {services.map((s) => (
+                      <button
+                        key={s.href}
+                        onClick={() => { setCurrentPath(s.href); setIsServicesMenuOpen(false); }}
+                        className="group/item flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 text-left transition-colors"
+                      >
+                        <span className="w-9 h-9 rounded-lg bg-red-50 flex items-center justify-center shrink-0 group-hover/item:bg-red-600 transition-colors">
+                          <s.icon className="w-4 h-4 text-red-600 group-hover/item:text-white transition-colors" />
+                        </span>
+                        <span className="text-sm font-bold text-slate-800 group-hover/item:text-red-600 transition-colors leading-tight">{s.label}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                {serviceCategories.map((cat) => (
+                  <div key={cat.name} className="border-l border-slate-100 pl-6 xl:pl-8">
+                    <div className="flex items-center justify-between mb-4">
+                      <span className="text-xs font-bold uppercase tracking-wider text-slate-400">{cat.name}</span>
+                      <button
+                        onClick={() => { setCurrentPath(cat.pillarHref); setIsServicesMenuOpen(false); }}
+                        className="text-xs font-bold text-red-600 hover:text-red-700 inline-flex items-center"
+                      >
+                        Vue d'ensemble <ArrowRight className="w-3.5 h-3.5 ml-1" />
+                      </button>
+                    </div>
+                    <div className="grid grid-cols-1 gap-0.5 max-h-[60vh] overflow-y-auto pr-1">
+                      {cat.items.map((s) => (
+                        <button
+                          key={s.href}
+                          onClick={() => { setCurrentPath(s.href); setIsServicesMenuOpen(false); }}
+                          className="group/item flex items-center gap-2.5 py-2 px-2.5 rounded-lg hover:bg-slate-50 text-left transition-colors"
+                        >
+                          <s.icon className="w-4 h-4 text-slate-400 group-hover/item:text-red-600 transition-colors shrink-0" />
+                          <span className="text-[13px] font-semibold text-slate-700 group-hover/item:text-red-600 transition-colors leading-tight">{s.label}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
       </header>
 
       {isMobileMenuOpen && (
         <div className="lg:hidden fixed top-36 sm:top-40 inset-x-0 bottom-0 z-40 bg-white border-t border-slate-200 shadow-2xl py-5 px-4 sm:px-6 flex flex-col space-y-2 overflow-y-auto">
-          {mainNav.map((item) => (
-            <button
-              key={item.href}
-              onClick={() => { setCurrentPath(item.href); setIsMobileMenuOpen(false); }}
-              className={`text-left text-base font-bold py-3 px-4 rounded-xl transition-colors flex items-center ${pathName === item.href ? 'bg-red-50 text-red-600' : 'text-slate-700 hover:bg-slate-50'}`}
-            >
-              {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-2 text-red-500" />}
-              {item.label}
-            </button>
-          ))}
+          {mainNav.map((item) => {
+            if (item.label === "Nos services") {
+              return (
+                <div key={item.href}>
+                  <div className={`flex items-center rounded-xl transition-colors ${pathName.startsWith('/services') ? 'bg-red-50 text-red-600' : 'text-slate-700 hover:bg-slate-50'}`}>
+                    <button
+                      onClick={() => { setCurrentPath(item.href); setIsMobileMenuOpen(false); }}
+                      className="flex-1 text-left text-base font-bold py-3 px-4"
+                    >
+                      {item.label}
+                    </button>
+                    <button
+                      onClick={() => setIsMobileServicesOpen((v) => !v)}
+                      aria-label="Afficher les sous-services"
+                      aria-expanded={isMobileServicesOpen}
+                      className="py-3 px-4"
+                    >
+                      <ChevronRight className={`w-5 h-5 transition-transform duration-300 ${isMobileServicesOpen ? 'rotate-90' : ''}`} />
+                    </button>
+                  </div>
+                  {isMobileServicesOpen && (
+                    <div className="mt-1 mb-1 ml-3 pl-3 border-l border-slate-100 space-y-0.5">
+                      {services.map((s) => (
+                        <button
+                          key={s.href}
+                          onClick={() => { setCurrentPath(s.href); setIsMobileMenuOpen(false); setIsMobileServicesOpen(false); }}
+                          className="w-full text-left text-sm font-semibold text-slate-600 hover:text-red-600 py-2 px-3 rounded-lg hover:bg-slate-50 transition-colors"
+                        >
+                          {s.label}
+                        </button>
+                      ))}
+                      {serviceCategories.map((cat) => (
+                        <div key={cat.name} className="pt-2">
+                          <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 px-3 pt-2 pb-1">{cat.name}</div>
+                          {cat.items.map((s) => (
+                            <button
+                              key={s.href}
+                              onClick={() => { setCurrentPath(s.href); setIsMobileMenuOpen(false); setIsMobileServicesOpen(false); }}
+                              className="w-full text-left text-sm font-semibold text-slate-600 hover:text-red-600 py-2 px-3 rounded-lg hover:bg-slate-50 transition-colors"
+                            >
+                              {s.label}
+                            </button>
+                          ))}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            }
+            return (
+              <button
+                key={item.href}
+                onClick={() => { setCurrentPath(item.href); setIsMobileMenuOpen(false); }}
+                className={`text-left text-base font-bold py-3 px-4 rounded-xl transition-colors flex items-center ${pathName === item.href ? 'bg-red-50 text-red-600' : 'text-slate-700 hover:bg-slate-50'}`}
+              >
+                {item.label === "Nos Offres" && <Star className="w-4 h-4 mr-2 text-red-500" />}
+                {item.label}
+              </button>
+            );
+          })}
           <div className="pt-4 pb-2 flex flex-col space-y-3 border-t border-slate-100">
             <Button variant="whatsapp" className="w-full py-4 text-base flex items-center justify-center" onClick={handleWhatsAppClick}>
               <MessageCircle className="w-5 h-5 mr-2 shrink-0" /> Discuter sur WhatsApp
