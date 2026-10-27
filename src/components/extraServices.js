@@ -2,6 +2,7 @@ import {
   Server, Network, Wifi, Cable, Waypoints, Boxes, Share2,
   Settings, Wrench, Zap,
   PhoneCall, Phone, PhoneForwarded, Radio, Building2, Globe, Headset,
+  Camera, Cctv, Video, Eye, MapPin, HardDrive, MonitorDot,
 } from 'lucide-react';
 
 // Catégories de sous-pages ajoutées au menu « Nos services ».
@@ -18,6 +19,8 @@ const IMG_TECH = "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?a
 const IMG_DESK = "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80";
 const IMG_VOIP = "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80";
 const IMG_SUPPORT = "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80";
+const IMG_CCTV = "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80";
+const IMG_SECU = "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80";
 
 export const extraServices = [
   {
@@ -643,6 +646,266 @@ export const extraServices = [
       { q: "Que se passe-t-il en cas de coupure Internet sur un site ?", a: "On prévoit des mécanismes de secours : bascule sur un lien 4G/5G, renvoi automatique vers un mobile ou un autre site, afin de maintenir la joignabilité malgré un incident réseau." },
       { q: "Proposez-vous un support local ?", a: "Oui. Notre équipe est basée à Angré Star 14, Abidjan, et intervient à distance comme sur site pour l'installation, la configuration et la maintenance partout en Côte d'Ivoire." }
     ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Vidéosurveillance Côte d'Ivoire",
+    pageTitle: "Vidéosurveillance en Côte d'Ivoire : Installation et Surveillance",
+    href: "/services/videosurveillance-cote-divoire",
+    icon: Globe,
+    desc: "Installation de systèmes de vidéosurveillance pour entreprises partout en Côte d'Ivoire.",
+    image: IMG_CCTV,
+    alt: "videosurveillance cote d'ivoire",
+    seoTitle: "Vidéosurveillance Côte d'Ivoire | Entreprise informatique",
+    seoDesc: "Installation de vidéosurveillance en Côte d'Ivoire : caméras IP, CCTV, NVR et surveillance à distance pour entreprises et sites multiples. Demander un audit.",
+    longDesc: "Sécuriser ses locaux par la vidéosurveillance est devenu incontournable pour les entreprises en Côte d'Ivoire. Spécialiste de la vidéosurveillance et basé à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de caméras fiables partout dans le pays, y compris pour les entreprises multi-sites.",
+    contentIntro: "Que vos locaux soient à Abidjan ou à l'intérieur du pays, nous déployons des systèmes de vidéosurveillance adaptés, avec visionnage à distance centralisé pour tous vos sites.",
+    features: [
+      "Déploiement national — installation de caméras pour vos locaux partout en Côte d'Ivoire.",
+      "Supervision multi-sites — visionnage centralisé de tous vos sites depuis une seule interface.",
+      "Caméras adaptées au climat — matériel résistant à la chaleur, à la poussière et aux intempéries.",
+      "Support local — équipe basée à Abidjan pour l'installation et la maintenance."
+    ],
+    faq: [
+      { q: "Installez-vous la vidéosurveillance en dehors d'Abidjan ?", a: "Oui. Nous intervenons partout en Côte d'Ivoire pour installer et maintenir des systèmes de vidéosurveillance, y compris pour des entreprises disposant de plusieurs sites à travers le pays." },
+      { q: "Peut-on surveiller plusieurs sites depuis un seul endroit ?", a: "Oui. Les caméras IP de vos différents sites peuvent être regroupées sur une interface unique, permettant de visionner l'ensemble de vos locaux à distance depuis un ordinateur ou un smartphone." },
+      { q: "Les caméras résistent-elles au climat ivoirien ?", a: "Nous sélectionnons des caméras extérieures étanches et résistantes à la chaleur et à la poussière, avec les indices de protection adaptés aux conditions locales." },
+      { q: "Proposez-vous un contrat de maintenance ?", a: "Oui. Nous proposons des contrats de maintenance pour vérifier régulièrement les caméras, les enregistrements et le bon fonctionnement du système dans la durée." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Vidéosurveillance Abidjan",
+    pageTitle: "Vidéosurveillance à Abidjan : Caméras et Surveillance Professionnelle",
+    href: "/services/videosurveillance-abidjan",
+    icon: MapPin,
+    desc: "Installation de vidéosurveillance professionnelle pour les entreprises d'Abidjan.",
+    image: IMG_CCTV,
+    alt: "videosurveillance abidjan",
+    seoTitle: "Vidéosurveillance à Abidjan | Entreprise informatique",
+    seoDesc: "Vidéosurveillance à Abidjan : installation de caméras IP, CCTV et NVR, visionnage à distance et maintenance pour commerces et entreprises. Demander un audit.",
+    longDesc: "Commerces, bureaux et entrepôts d'Abidjan ont besoin d'une vidéosurveillance fiable pour dissuader et constater. Spécialiste de la vidéosurveillance à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de caméras professionnels adaptés à chaque local.",
+    contentIntro: "Nous étudions vos locaux à Abidjan pour couvrir les zones sensibles (entrées, caisses, stocks, parkings) avec des caméras performantes et un accès à distance sécurisé.",
+    features: [
+      "Intervention rapide à Abidjan — étude sur site et installation par nos techniciens locaux.",
+      "Couverture des zones sensibles — entrées, caisses, réserves, parkings et points de passage.",
+      "Vision nocturne — caméras infrarouges pour une surveillance efficace de nuit.",
+      "Accès mobile sécurisé — vos images disponibles en direct sur smartphone."
+    ],
+    faq: [
+      { q: "Combien de caméras faut-il pour mon local à Abidjan ?", a: "Le nombre dépend de la surface, des zones à couvrir et des angles de vue. Une étude sur site permet de définir le positionnement optimal pour éviter les angles morts tout en maîtrisant le budget." },
+      { q: "Quel délai pour installer un système à Abidjan ?", a: "Pour un local standard, l'installation se fait généralement en une à deux journées après validation de l'étude. Les projets plus importants sont planifiés par étapes." },
+      { q: "La vidéosurveillance fonctionne-t-elle la nuit ?", a: "Oui. Les caméras équipées d'infrarouge offrent une vision nocturne nette, même dans l'obscurité, pour une surveillance 24h/24." },
+      { q: "Peut-on ajouter des caméras plus tard ?", a: "Oui. Un système bien dimensionné (NVR et réseau) permet d'ajouter des caméras ultérieurement, au fur et à mesure de vos besoins." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Installation caméra de surveillance",
+    pageTitle: "Installation de Caméras de Surveillance à Abidjan",
+    href: "/services/installation-camera-surveillance",
+    icon: Wrench,
+    desc: "Installation professionnelle de caméras de surveillance, intérieures et extérieures.",
+    image: IMG_SUPPORT,
+    alt: "installation camera de surveillance abidjan",
+    seoTitle: "Installation Caméra de Surveillance à Abidjan | Entreprise informatique",
+    seoDesc: "Installation de caméras de surveillance à Abidjan : pose, câblage, configuration et visionnage à distance. Travail soigné et garanti. Demander un audit.",
+    longDesc: "Une caméra mal placée ou mal réglée ne protège rien : l'installation est déterminante. Spécialiste de l'installation de caméras de surveillance à Angré Star 14, Abidjan, Entreprise informatique assure une pose soignée, un câblage propre et une configuration optimale.",
+    contentIntro: "De la fixation des caméras au réglage des angles et à la configuration de l'accès distant, nous installons votre système de surveillance clés en main, prêt à l'emploi.",
+    features: [
+      "Pose intérieure et extérieure — fixation robuste et étanche, orientée pour couvrir les zones clés.",
+      "Câblage propre et sécurisé — cheminement discret des câbles et alimentation protégée.",
+      "Configuration complète — enregistrement, détection de mouvement et accès à distance paramétrés.",
+      "Formation à l'usage — prise en main du visionnage et de la relecture des enregistrements."
+    ],
+    faq: [
+      { q: "Où faut-il placer les caméras de surveillance ?", a: "On privilégie les points d'entrée, les zones de passage et les endroits sensibles (caisses, stocks, parkings), en évitant les contre-jours et les angles morts. Une étude préalable définit le positionnement optimal." },
+      { q: "Faut-il tirer des câbles pour chaque caméra ?", a: "Les caméras IP sont généralement raccordées par un câble réseau (souvent avec alimentation PoE). Des solutions Wi-Fi existent, mais le câblage reste plus fiable pour une installation fixe." },
+      { q: "L'installation inclut-elle le réglage de l'accès à distance ?", a: "Oui. Nous configurons le visionnage à distance sécurisé sur smartphone et ordinateur, ainsi que la détection de mouvement et les paramètres d'enregistrement." },
+      { q: "Intervenez-vous pour remplacer d'anciennes caméras ?", a: "Oui. Nous pouvons remplacer ou moderniser un système existant, en réutilisant le câblage lorsque c'est possible, et en améliorant la qualité d'image et les fonctions." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Caméra IP",
+    pageTitle: "Caméras IP pour Entreprises à Abidjan : Haute Définition et Réseau",
+    href: "/services/camera-ip",
+    icon: Camera,
+    desc: "Déploiement de caméras IP haute définition connectées à votre réseau.",
+    image: IMG_CCTV,
+    alt: "camera ip entreprise abidjan",
+    seoTitle: "Caméra IP pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Caméras IP à Abidjan : haute définition, vision nocturne, détection intelligente et PoE. Images nettes et accès réseau. Demander un audit.",
+    longDesc: "Les caméras IP offrent une qualité d'image supérieure et des fonctions intelligentes, tout en s'intégrant à votre réseau informatique. Spécialiste des caméras IP à Angré Star 14, Abidjan, Entreprise informatique déploie des caméras performantes adaptées à vos besoins de sécurité.",
+    contentIntro: "Nous installons des caméras IP haute définition, alimentées par le réseau (PoE), avec détection intelligente et stockage sécurisé sur NVR, pour une surveillance précise et évolutive.",
+    features: [
+      "Haute définition — images nettes permettant d'identifier clairement personnes et détails.",
+      "Alimentation PoE — un seul câble réseau pour les données et l'alimentation de la caméra.",
+      "Détection intelligente — alertes sur mouvement, franchissement de zone ou intrusion.",
+      "Intégration réseau — caméras raccordées à un NVR et accessibles à distance en toute sécurité."
+    ],
+    faq: [
+      { q: "Qu'est-ce qu'une caméra IP ?", a: "Une caméra IP est une caméra numérique connectée au réseau informatique, qui transmet des images haute définition et propose des fonctions avancées (détection, accès distant, alertes), contrairement aux caméras analogiques classiques." },
+      { q: "Quels sont les avantages du PoE pour les caméras IP ?", a: "Le PoE (Power over Ethernet) alimente la caméra par le câble réseau, ce qui simplifie l'installation : un seul câble pour les données et l'alimentation, sans prise électrique à proximité." },
+      { q: "Les caméras IP ont-elles une bonne vision de nuit ?", a: "Oui. La plupart des caméras IP professionnelles disposent d'un éclairage infrarouge offrant une vision nocturne nette, et certaines proposent même une image couleur en basse lumière." },
+      { q: "Combien de caméras IP un réseau peut-il supporter ?", a: "Cela dépend de la capacité du réseau et du NVR. Un dimensionnement adapté (switches, bande passante, stockage) permet de supporter de quelques caméras à plusieurs dizaines." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Système de vidéosurveillance",
+    pageTitle: "Système de Vidéosurveillance Complet pour Entreprises à Abidjan",
+    href: "/services/systeme-videosurveillance",
+    icon: Cctv,
+    desc: "Conception de systèmes de vidéosurveillance complets, de la caméra au visionnage.",
+    image: IMG_CCTV,
+    alt: "systeme de videosurveillance abidjan",
+    seoTitle: "Système de Vidéosurveillance à Abidjan | Entreprise informatique",
+    seoDesc: "Système de vidéosurveillance complet à Abidjan : caméras IP, NVR, stockage, réseau et accès distant. Solution clés en main. Demander un audit.",
+    longDesc: "Un système de vidéosurveillance efficace est un ensemble cohérent : caméras, enregistreur, réseau, stockage et accès distant. Spécialiste des systèmes de vidéosurveillance à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions complètes et fiables.",
+    contentIntro: "Nous concevons votre système de A à Z, en dimensionnant chaque élément (caméras, NVR, stockage, réseau) pour une surveillance performante et une relecture fluide des enregistrements.",
+    features: [
+      "Architecture complète — caméras, enregistreur NVR, réseau et stockage pensés ensemble.",
+      "Dimensionnement du stockage — durée de conservation des images adaptée à vos besoins.",
+      "Accès distant sécurisé — visionnage en direct et des enregistrements, protégé par authentification.",
+      "Évolutivité — système prêt à accueillir de nouvelles caméras sans tout remplacer."
+    ],
+    faq: [
+      { q: "De quoi se compose un système de vidéosurveillance ?", a: "Il se compose de caméras (IP ou analogiques), d'un enregistreur (NVR ou DVR), d'un espace de stockage, du réseau qui relie le tout et d'une interface de visionnage en local et à distance." },
+      { q: "Quelle durée de conservation des images choisir ?", a: "Cela dépend de vos besoins et de la réglementation. La durée se traduit en capacité de stockage : plus on souhaite conserver longtemps et en haute qualité, plus il faut de stockage sur le NVR." },
+      { q: "Peut-on mélanger caméras intérieures et extérieures ?", a: "Oui. Un même système gère des caméras de types différents (intérieur, extérieur, dôme, tube), chacune choisie selon la zone à couvrir et les conditions." },
+      { q: "Le système fonctionne-t-il en cas de coupure de courant ?", a: "Avec un onduleur, les caméras et le NVR continuent de fonctionner un certain temps lors d'une coupure. Nous recommandons un onduleur pour sécuriser l'enregistrement." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Installation CCTV",
+    pageTitle: "Installation CCTV à Abidjan : Vidéosurveillance en Circuit Fermé",
+    href: "/services/installation-cctv",
+    icon: Video,
+    desc: "Installation de systèmes CCTV (circuit fermé) pour la surveillance de vos locaux.",
+    image: IMG_SUPPORT,
+    alt: "installation cctv abidjan",
+    seoTitle: "Installation CCTV à Abidjan | Entreprise informatique",
+    seoDesc: "Installation CCTV à Abidjan : systèmes de vidéosurveillance en circuit fermé, caméras, enregistreur et visionnage. Pose professionnelle. Demander un audit.",
+    longDesc: "Le CCTV (circuit fermé de télévision) reste une référence pour surveiller un site de manière autonome et sécurisée. Spécialiste de l'installation CCTV à Angré Star 14, Abidjan, Entreprise informatique déploie des systèmes de vidéosurveillance en circuit fermé fiables et bien dimensionnés.",
+    contentIntro: "Nous installons votre système CCTV complet — caméras, enregistreur et écrans de contrôle — pour une surveillance autonome de vos locaux, avec option de visionnage à distance.",
+    features: [
+      "Système en circuit fermé — vidéosurveillance autonome et maîtrisée de votre site.",
+      "Caméras et enregistreur adaptés — matériel dimensionné selon vos zones et votre budget.",
+      "Écran de contrôle — poste de visionnage sur site pour un suivi en temps réel.",
+      "Option accès distant — visionnage sécurisé depuis l'extérieur si souhaité."
+    ],
+    faq: [
+      { q: "Qu'est-ce que le CCTV ?", a: "Le CCTV (Closed-Circuit Television) désigne un système de vidéosurveillance en circuit fermé : les images des caméras sont transmises à un enregistreur et à des écrans dédiés, sans diffusion publique, pour surveiller un site de façon autonome." },
+      { q: "Quelle est la différence entre CCTV et vidéosurveillance IP ?", a: "Le terme CCTV englobe les systèmes traditionnels en circuit fermé. La vidéosurveillance IP est une évolution moderne utilisant le réseau informatique et des caméras numériques, avec plus de fonctions et un accès distant facilité. Les deux peuvent coexister." },
+      { q: "Un système CCTV peut-il être consulté à distance ?", a: "Oui, lorsque l'enregistreur est connecté à Internet et correctement sécurisé, il est possible de visionner les caméras à distance, en plus du poste de contrôle sur site." },
+      { q: "Faut-il une pièce dédiée pour le CCTV ?", a: "Pas nécessairement, mais l'enregistreur doit être placé dans un endroit sécurisé et aéré. Nous conseillons un emplacement discret et protégé pour éviter qu'il soit facilement accessible." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "NVR",
+    pageTitle: "NVR : Enregistreur Vidéo Réseau pour Vidéosurveillance à Abidjan",
+    href: "/services/nvr-enregistreur",
+    icon: HardDrive,
+    desc: "Installation et configuration d'enregistreurs NVR pour vos caméras IP.",
+    image: IMG_HARDWARE,
+    alt: "nvr enregistreur videosurveillance abidjan",
+    seoTitle: "NVR : Enregistreur Vidéo Réseau à Abidjan | Entreprise informatique",
+    seoDesc: "NVR à Abidjan : installation et configuration d'enregistreurs vidéo réseau pour caméras IP, stockage et accès distant sécurisé. Demander un audit.",
+    longDesc: "Le NVR est le cerveau de votre vidéosurveillance IP : il enregistre, stocke et donne accès à vos images. Spécialiste des enregistreurs NVR à Angré Star 14, Abidjan, Entreprise informatique installe et configure des NVR fiables et bien dimensionnés.",
+    contentIntro: "Nous installons votre NVR, dimensionnons le stockage selon la durée de conservation souhaitée et configurons l'accès distant sécurisé pour visionner et relire vos enregistrements facilement.",
+    features: [
+      "Enregistrement centralisé — tous les flux des caméras IP réunis sur un seul appareil.",
+      "Stockage dimensionné — capacité adaptée au nombre de caméras et à la durée de conservation.",
+      "Accès distant sécurisé — visionnage du direct et des archives depuis smartphone ou PC.",
+      "Fiabilité — configuration des sauvegardes et alertes pour ne rien perdre."
+    ],
+    faq: [
+      { q: "Quelle est la différence entre un NVR et un DVR ?", a: "Le NVR (Network Video Recorder) enregistre les flux des caméras IP via le réseau, en haute définition. Le DVR (Digital Video Recorder) est destiné aux caméras analogiques. Le NVR est la solution moderne pour un système de caméras IP." },
+      { q: "Quelle capacité de stockage pour mon NVR ?", a: "Elle dépend du nombre de caméras, de leur résolution et de la durée de conservation souhaitée. Nous calculons la capacité nécessaire lors de l'étude pour garantir la période d'archivage visée." },
+      { q: "Le NVR permet-il la détection de mouvement ?", a: "Oui. Le NVR, associé aux caméras IP, permet de déclencher l'enregistrement ou des alertes sur détection de mouvement, ce qui optimise le stockage et facilite la relecture." },
+      { q: "Peut-on sauvegarder les enregistrements ailleurs ?", a: "Oui. Selon les besoins, les enregistrements peuvent être sauvegardés sur un stockage secondaire ou exportés, afin de sécuriser les images importantes contre la perte ou le vol du NVR." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Surveillance à distance",
+    pageTitle: "Surveillance à Distance : Visionnez vos Caméras depuis Partout",
+    href: "/services/surveillance-a-distance",
+    icon: Eye,
+    desc: "Accès à distance sécurisé à vos caméras depuis smartphone ou ordinateur.",
+    image: IMG_CLOUD,
+    alt: "surveillance a distance camera abidjan",
+    seoTitle: "Surveillance à Distance à Abidjan | Entreprise informatique",
+    seoDesc: "Surveillance à distance à Abidjan : visionnez vos caméras en direct sur smartphone et PC, alertes en temps réel et accès sécurisé. Demander un audit.",
+    longDesc: "Garder un œil sur vos locaux où que vous soyez est l'un des grands atouts de la vidéosurveillance moderne. Spécialiste de la surveillance à distance à Angré Star 14, Abidjan, Entreprise informatique configure un accès sécurisé à vos caméras depuis n'importe quel appareil.",
+    contentIntro: "Nous paramétrons le visionnage à distance de vos caméras — en direct et en relecture — avec des alertes en temps réel et une connexion sécurisée pour protéger vos images.",
+    features: [
+      "Visionnage mobile — vos caméras en direct sur smartphone, tablette ou ordinateur.",
+      "Alertes en temps réel — notifications en cas de mouvement ou d'intrusion détectée.",
+      "Accès sécurisé — connexion protégée par authentification pour éviter tout accès non autorisé.",
+      "Relecture des enregistrements — retrouvez facilement un événement passé, à distance."
+    ],
+    faq: [
+      { q: "Comment fonctionne la surveillance à distance ?", a: "Le NVR ou les caméras sont connectés à Internet de façon sécurisée ; une application dédiée permet ensuite de visionner le direct et les enregistrements depuis votre smartphone ou votre ordinateur, où que vous soyez." },
+      { q: "La surveillance à distance est-elle sécurisée ?", a: "Oui, à condition d'une configuration rigoureuse : mots de passe forts, mises à jour, chiffrement et bonnes pratiques réseau. Nous paramétrons l'accès pour limiter les risques d'intrusion." },
+      { q: "Reçoit-on des alertes en cas d'événement ?", a: "Oui. Le système peut envoyer des notifications sur votre téléphone en cas de détection de mouvement ou d'intrusion, pour réagir rapidement." },
+      { q: "Faut-il une bonne connexion Internet ?", a: "Une connexion stable est recommandée, surtout côté site surveillé, pour transmettre les flux vidéo. La qualité d'affichage à distance s'adapte généralement à la bande passante disponible." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Caméra de sécurité entreprise",
+    pageTitle: "Caméras de Sécurité pour Entreprises à Abidjan",
+    href: "/services/camera-securite-entreprise",
+    icon: MonitorDot,
+    desc: "Caméras de sécurité adaptées aux entreprises : bureaux, commerces et entrepôts.",
+    image: IMG_SECU,
+    alt: "camera de securite entreprise abidjan",
+    seoTitle: "Caméra de Sécurité Entreprise à Abidjan | Entreprise informatique",
+    seoDesc: "Caméras de sécurité pour entreprises à Abidjan : bureaux, commerces, entrepôts. Dissuasion, protection des biens et accès distant. Demander un audit.",
+    longDesc: "Protéger ses locaux, ses biens et ses collaborateurs est une priorité pour toute entreprise. Spécialiste des caméras de sécurité pour entreprises à Angré Star 14, Abidjan, Entreprise informatique déploie des solutions adaptées aux bureaux, commerces et sites industriels.",
+    contentIntro: "Nous concevons un dispositif de caméras de sécurité adapté à votre activité, pour dissuader les intrusions, protéger vos biens et disposer de preuves en cas d'incident.",
+    features: [
+      "Dissuasion visible — la présence de caméras réduit les risques de vol et d'intrusion.",
+      "Protection des biens et des personnes — surveillance des zones sensibles et des accès.",
+      "Preuves en cas d'incident — enregistrements exploitables en cas de litige ou de sinistre.",
+      "Solutions par secteur — dispositifs adaptés aux bureaux, commerces, entrepôts et sites industriels."
+    ],
+    faq: [
+      { q: "Pourquoi installer des caméras de sécurité en entreprise ?", a: "Elles dissuadent les intrusions et les vols, protègent les collaborateurs, permettent de surveiller les zones sensibles et fournissent des preuves exploitables en cas d'incident ou de litige." },
+      { q: "Quels types de caméras pour une entreprise ?", a: "Le choix dépend des zones : caméras dôme discrètes pour l'intérieur, caméras tube pour l'extérieur, modèles à vision nocturne ou grand-angle. Nous sélectionnons le matériel adapté à chaque emplacement." },
+      { q: "Peut-on limiter l'accès aux images à certaines personnes ?", a: "Oui. Les accès au visionnage peuvent être protégés et limités à des personnes autorisées, avec des droits différents selon les profils, pour préserver la confidentialité." },
+      { q: "La vidéosurveillance en entreprise doit-elle respecter des règles ?", a: "Oui. Il faut notamment informer les personnes filmées et respecter la réglementation sur la protection des données. Nous vous conseillons sur le positionnement et les bonnes pratiques de conformité." }
+    ]
+  },
+  {
+    category: "Vidéosurveillance",
+    label: "Maintenance vidéosurveillance",
+    pageTitle: "Maintenance de Vidéosurveillance à Abidjan : Systèmes Toujours Opérationnels",
+    href: "/services/maintenance-videosurveillance",
+    icon: Wrench,
+    desc: "Maintenance préventive et curative de vos systèmes de vidéosurveillance.",
+    image: IMG_MAINTENANCE,
+    alt: "maintenance videosurveillance abidjan",
+    seoTitle: "Maintenance Vidéosurveillance à Abidjan | Entreprise informatique",
+    seoDesc: "Maintenance de vidéosurveillance à Abidjan : vérification des caméras, du NVR et des enregistrements, nettoyage et dépannage. Système fiable. Demander un audit.",
+    longDesc: "Un système de vidéosurveillance n'a de valeur que s'il fonctionne le jour où l'on en a besoin. Spécialiste de la maintenance de vidéosurveillance à Angré Star 14, Abidjan, Entreprise informatique maintient vos caméras et enregistreurs en parfait état de marche.",
+    contentIntro: "Nous vérifions régulièrement vos caméras, votre NVR et vos enregistrements, nettoyons les optiques et intervenons en cas de panne, pour un système fiable en permanence.",
+    features: [
+      "Vérification des caméras — contrôle des angles, de la netteté et de la vision nocturne.",
+      "Contrôle des enregistrements — vérification que le NVR enregistre bien et conserve la durée prévue.",
+      "Nettoyage et entretien — optiques, fixations et connexions vérifiées et nettoyées.",
+      "Dépannage réactif — intervention rapide en cas de caméra hors service ou de panne du système."
+    ],
+    faq: [
+      { q: "Pourquoi entretenir un système de vidéosurveillance ?", a: "Avec le temps, les optiques s'encrassent, des caméras peuvent se dérégler ou tomber en panne, et le stockage peut se saturer. Une maintenance régulière garantit que le système enregistre réellement et reste exploitable en cas de besoin." },
+      { q: "À quelle fréquence faut-il une maintenance ?", a: "Une vérification périodique (souvent une à deux fois par an, plus selon l'environnement) est recommandée. Un contrat de maintenance définit un calendrier adapté à votre installation." },
+      { q: "Que faire si une caméra ne fonctionne plus ?", a: "Nous diagnostiquons la panne (alimentation, câble, caméra ou NVR) et procédons à la réparation ou au remplacement du matériel concerné, pour rétablir rapidement la surveillance." },
+      { q: "Intervenez-vous sur un système installé par un autre prestataire ?", a: "Oui. Après un état des lieux de l'installation existante, nous pouvons en assurer la maintenance et proposer, si besoin, des améliorations ou des mises à niveau." }
+    ]
   }
 ];
 
@@ -662,6 +925,12 @@ export const serviceCategories = [
     pillarHref: "/services/telephonie-ip",
     icon: PhoneCall,
     items: extraServices.filter((s) => s.category === "Téléphonie"),
+  },
+  {
+    name: "Vidéosurveillance",
+    pillarHref: "/services/videosurveillance",
+    icon: Camera,
+    items: extraServices.filter((s) => s.category === "Vidéosurveillance"),
   },
 ];
 

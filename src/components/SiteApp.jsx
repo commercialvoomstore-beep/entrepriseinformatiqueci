@@ -3,8 +3,8 @@ import {
   Menu, X, ChevronRight, CheckCircle2, Shield, Monitor, 
   Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
-  Database, HardDrive, Briefcase, Star, Zap, ShieldCheck, 
-  Activity, Search, Award, Users, Check, Target
+  Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
+  Activity, Search, Award, Users, Check, Target, Camera
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -631,6 +631,47 @@ export const services = [
       {
         q: "Comment se passe le paiement de l'abonnement mensuel ?",
         a: "L'abonnement se paie directement en ligne sur l'application Starlink liée à votre compte. Vous pouvez utiliser une carte bancaire internationale (Visa / Mastercard) ou les solutions de cartes virtuelles disponibles en Côte d'Ivoire."
+      }
+    ]
+  },
+  {
+    label: "Vidéosurveillance",
+    pageTitle: "Vidéosurveillance pour Entreprises à Angré Star 14, Abidjan",
+    href: "/services/videosurveillance",
+    icon: Camera,
+    desc: "Installation et maintenance de systèmes de vidéosurveillance professionnels.",
+    image: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80",
+    alt: "videosurveillance entreprise abidjan cote d'ivoire",
+    seoTitle: "Vidéosurveillance pour Entreprises à Abidjan | Entreprise informatique",
+    seoDesc: "Installation de vidéosurveillance pour entreprises à Abidjan : caméras IP, CCTV, NVR, surveillance à distance et maintenance. Demander un audit.",
+    longDesc: "La vidéosurveillance protège vos locaux, vos biens et vos collaborateurs tout en vous donnant une visibilité à distance sur votre activité. Spécialiste de la vidéosurveillance à Angré Star 14, Abidjan, Entreprise informatique conçoit, installe et maintient des systèmes de caméras professionnels partout en Côte d'Ivoire.",
+    contentIntro: "De l'étude des angles de vue au visionnage à distance sur smartphone, nous déployons des systèmes de vidéosurveillance fiables : caméras IP haute définition, enregistreurs NVR sécurisés et accès distant protégé, adaptés à vos locaux et à votre budget.",
+    features: [
+      "Étude et conception — repérage des zones à couvrir et choix des caméras adaptées (intérieur, extérieur, vision nocturne).",
+      "Caméras IP haute définition — images nettes de jour comme de nuit, avec stockage sur enregistreur NVR sécurisé.",
+      "Surveillance à distance — visionnage en direct et des enregistrements depuis smartphone ou ordinateur, où que vous soyez.",
+      "Maintenance et support — vérification régulière, nettoyage des optiques et dépannage pour un système toujours opérationnel."
+    ],
+    faq: [
+      {
+        q: "Quelle est la différence entre une caméra IP et une caméra analogique ?",
+        a: "Une caméra IP transmet des images numériques haute définition via le réseau informatique et offre des fonctions avancées (détection, accès distant). Une caméra analogique, plus ancienne, envoie un signal vidéo classique vers un enregistreur dédié, avec une qualité et des fonctionnalités généralement plus limitées."
+      },
+      {
+        q: "Qu'est-ce qu'un NVR dans un système de vidéosurveillance ?",
+        a: "Le NVR (Network Video Recorder) est l'enregistreur qui centralise, stocke et gère les flux des caméras IP. Il permet de visionner le direct et les enregistrements, et de paramétrer la durée de conservation des images."
+      },
+      {
+        q: "Peut-on consulter ses caméras à distance ?",
+        a: "Oui. Avec une configuration sécurisée, vous pouvez visionner en direct et revoir les enregistrements depuis un smartphone ou un ordinateur, où que vous soyez, via une application dédiée."
+      },
+      {
+        q: "La vidéosurveillance est-elle encadrée en Côte d'Ivoire ?",
+        a: "L'installation de caméras doit respecter la réglementation en vigueur, notamment en matière de protection des données personnelles et d'information des personnes filmées. Nous vous conseillons sur le positionnement des caméras et les bonnes pratiques de conformité."
+      },
+      {
+        q: "Combien de temps les enregistrements sont-ils conservés ?",
+        a: "La durée de conservation dépend de la capacité de stockage du NVR, du nombre de caméras et de la qualité d'enregistrement. Elle se définit lors de l'étude, en fonction de vos besoins et des contraintes réglementaires."
       }
     ]
   }
