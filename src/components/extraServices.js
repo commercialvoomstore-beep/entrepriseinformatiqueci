@@ -385,7 +385,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Téléphonie IP",
     pageTitle: "Téléphonie IP pour Entreprises à Abidjan : Communications Modernes",
     href: "/services/telephonie-ip-professionnelle",
@@ -411,7 +411,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Téléphonie VoIP",
     pageTitle: "Téléphonie VoIP : Voix sur IP pour Entreprises à Abidjan",
     href: "/services/telephonie-voip",
@@ -437,7 +437,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "IPBX",
     pageTitle: "IPBX : Standard Téléphonique IP pour Entreprises à Abidjan",
     href: "/services/ipbx",
@@ -463,7 +463,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Installation IPBX",
     pageTitle: "Installation d'IPBX à Abidjan : Déploiement et Configuration",
     href: "/services/installation-ipbx",
@@ -489,7 +489,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Téléphonie entreprise",
     pageTitle: "Téléphonie d'Entreprise à Abidjan : Communications Unifiées",
     href: "/services/telephonie-entreprise",
@@ -515,7 +515,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Téléphonie LAN",
     pageTitle: "Téléphonie LAN : Voix sur le Réseau Local de l'Entreprise",
     href: "/services/telephonie-lan",
@@ -541,7 +541,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Téléphonie DECT",
     pageTitle: "Téléphonie DECT : Téléphones Sans Fil Professionnels à Abidjan",
     href: "/services/telephonie-dect",
@@ -567,7 +567,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Standard téléphonique IP",
     pageTitle: "Standard Téléphonique IP à Abidjan : Accueil et Gestion des Appels",
     href: "/services/standard-telephonique-ip",
@@ -593,7 +593,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Solution téléphonique entreprise",
     pageTitle: "Solution Téléphonique d'Entreprise à Abidjan : Choix et Déploiement",
     href: "/services/solution-telephonique-entreprise",
@@ -619,7 +619,7 @@ export const extraServices = [
     ]
   },
   {
-    category: "Téléphonie IP (VoIP)",
+    category: "Téléphonie",
     label: "Téléphonie IP Côte d'Ivoire",
     pageTitle: "Téléphonie IP en Côte d'Ivoire : Déploiement Multi-Sites",
     href: "/services/telephonie-ip-cote-divoire",
@@ -658,10 +658,10 @@ export const serviceCategories = [
     items: extraServices.filter((s) => s.category === "Infrastructure & réseaux"),
   },
   {
-    name: "Téléphonie IP (VoIP)",
+    name: "Téléphonie",
     pillarHref: "/services/telephonie-ip",
     icon: PhoneCall,
-    items: extraServices.filter((s) => s.category === "Téléphonie IP (VoIP)"),
+    items: extraServices.filter((s) => s.category === "Téléphonie"),
   },
 ];
 
