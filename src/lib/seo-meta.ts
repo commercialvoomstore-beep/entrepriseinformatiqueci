@@ -14,31 +14,31 @@ export interface PageSeo {
 
 const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
-    title: "Services Informatiques à Abidjan, Côte d'Ivoire",
+    title: "Services Informatiques, Infogérance & Support IT Abidjan",
     description:
       "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux, support informatique.",
     type: "website",
   },
   "/services": {
-    title: "Nos Services Informatiques à Abidjan, Côte d'Ivoire",
+    title: "Services Informatiques, Réseaux & Cybersécurité Abidjan",
     description:
       "Nos services informatiques à Abidjan et en Côte d'Ivoire : infogérance, support informatique, dépannage, cybersécurité, réseaux, cloud Microsoft 365, Starlink.",
     type: "website",
   },
   "/abonnements": {
-    title: "Abonnements Informatiques PME à Abidjan, Côte d'Ivoire",
+    title: "Abonnements Infogérance & Maintenance PME Abidjan",
     description:
       "Contrats de maintenance informatique et d'infogérance pour PME à Abidjan, Côte d'Ivoire : supervision, sécurité, support et sauvegarde. Devis personnalisé.",
     type: "website",
   },
   "/a-propos": {
-    title: "L'entreprise — Expert IT à Abidjan, Côte d'Ivoire",
+    title: "L'entreprise — Expert IT & Société Informatique Abidjan",
     description:
       "Entreprise informatique, prestataire IT et société informatique basée à Angré Star 14, Abidjan : équipe certifiée au service des PME en Côte d'Ivoire.",
     type: "website",
   },
   "/contact": {
-    title: "Contact à Abidjan, Côte d'Ivoire | Devis & Audit",
+    title: "Contact Abidjan, Côte d'Ivoire | Devis & Audit",
     description:
       "Contactez Entreprise informatique à Angré Star 14, Abidjan, Côte d'Ivoire : +225 05 01 66 7171, contact@entrepriseinformatique.ci ou WhatsApp. Devis gratuit.",
     type: "website",
