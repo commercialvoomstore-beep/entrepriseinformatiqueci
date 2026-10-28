@@ -14,31 +14,31 @@ export interface PageSeo {
 
 const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
-    title: "Entreprise informatique à Abidjan, Côte d'Ivoire",
+    title: "Services Informatiques à Abidjan, Côte d'Ivoire",
     description:
       "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux, support informatique.",
     type: "website",
   },
   "/services": {
-    title: "Services Informatiques à Abidjan | Entreprise informatique",
+    title: "Nos Services Informatiques à Abidjan, Côte d'Ivoire",
     description:
       "Nos services informatiques à Abidjan et en Côte d'Ivoire : infogérance, support informatique, dépannage, cybersécurité, réseaux, cloud Microsoft 365, Starlink.",
     type: "website",
   },
   "/abonnements": {
-    title: "Abonnements Informatiques PME Abidjan | Entreprise informatique",
+    title: "Abonnements Informatiques PME à Abidjan, Côte d'Ivoire",
     description:
       "Contrats de maintenance informatique et d'infogérance pour PME à Abidjan, Côte d'Ivoire : supervision, sécurité, support et sauvegarde. Devis personnalisé.",
     type: "website",
   },
   "/a-propos": {
-    title: "L'entreprise — Expert IT à Abidjan | Entreprise informatique",
+    title: "L'entreprise — Expert IT à Abidjan, Côte d'Ivoire",
     description:
       "Entreprise informatique, prestataire IT et société informatique basée à Angré Star 14, Abidjan : équipe certifiée au service des PME en Côte d'Ivoire.",
     type: "website",
   },
   "/contact": {
-    title: "Contact Abidjan | Devis & Audit | Entreprise informatique",
+    title: "Contact à Abidjan, Côte d'Ivoire | Devis & Audit",
     description:
       "Contactez Entreprise informatique à Angré Star 14, Abidjan, Côte d'Ivoire : +225 05 01 66 7171, contact@entrepriseinformatique.ci ou WhatsApp. Devis gratuit.",
     type: "website",
@@ -77,7 +77,7 @@ export function getPageSeo(pathname: string): PageSeo {
   const service = serviceList.find((s) => s.href === path);
   if (service) {
     return {
-      title: service.seoTitle || `${service.pageTitle || service.label} | Entreprise informatique`,
+      title: service.seoTitle || `${service.pageTitle || service.label}`,
       description: service.seoDesc || service.desc || STATIC_PAGES["/"]!.description,
       type: "website",
       image: service.image,
@@ -95,7 +95,7 @@ export function getPageSeo(pathname: string): PageSeo {
   }
 
   return {
-    title: "Page Introuvable Abidjan | Entreprise informatique",
+    title: "Page Introuvable Abidjan, Côte d'Ivoire",
     description:
       "Cette page n'existe pas ou a été déplacée. Retrouvez nos services informatiques à Abidjan, Côte d'Ivoire sur la page d'accueil.",
     type: "website",
