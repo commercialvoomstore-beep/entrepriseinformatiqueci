@@ -1277,7 +1277,7 @@ export default function App() {
     
     const serviceMatch = allServices.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
-    let title = "Services Informatiques, Infogérance & Support IT Abidjan";
+    let title = "Entreprise & Services Informatiques Abidjan, Côte d'Ivoire";
     let metaDesc = "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux, support informatique.";
 
     if (serviceMatch) {

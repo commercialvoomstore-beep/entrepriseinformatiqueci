@@ -14,7 +14,7 @@ export interface PageSeo {
 
 const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
-    title: "Services Informatiques, Infogérance & Support IT Abidjan",
+    title: "Entreprise & Services Informatiques Abidjan, Côte d'Ivoire",
     description:
       "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux, support informatique.",
     type: "website",
