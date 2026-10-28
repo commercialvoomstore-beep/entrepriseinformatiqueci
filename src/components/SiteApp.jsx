@@ -889,7 +889,7 @@ export const articles = [
     label: "Guide Starlink Côte d'Ivoire",
     title: "Tout Savoir sur Starlink en Côte d'Ivoire : Le Guide Complet (Prix, Installation, FAQ)",
     seoTitle: "Guide Starlink Abidjan : Prix et Installation | Entreprise informatique",
-    seoDesc: "Tout savoir sur Starlink en Abidjan, Côte d'Ivoire. Comparatif V4 vs Mini, guide d'installation, prix des abonnements et réponses à toutes vos questions.",
+    seoDesc: "Tout savoir sur Starlink à Abidjan, Côte d'Ivoire. Comparatif V4 vs Mini, guide d'installation, prix des abonnements et réponses à toutes vos questions.",
     image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
     alt: "guide starlink cote d'ivoire kit v4 et mini",
     sections: [

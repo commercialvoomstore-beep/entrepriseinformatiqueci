@@ -16,13 +16,13 @@ const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
     title: "Entreprise informatique à Abidjan, Côte d'Ivoire",
     description:
-      "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux et support informatique. Audit offert.",
+      "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux, support informatique.",
     type: "website",
   },
   "/services": {
     title: "Services Informatiques à Abidjan | Entreprise informatique",
     description:
-      "Nos services informatiques à Abidjan et partout en Côte d'Ivoire : infogérance, support informatique, dépannage, cybersécurité, réseaux, cloud Microsoft 365, Starlink.",
+      "Nos services informatiques à Abidjan et en Côte d'Ivoire : infogérance, support informatique, dépannage, cybersécurité, réseaux, cloud Microsoft 365, Starlink.",
     type: "website",
   },
   "/abonnements": {

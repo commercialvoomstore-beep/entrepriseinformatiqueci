@@ -43,7 +43,7 @@ export const extraServices = [
     image: IMG_SERVEUR,
     alt: "infrastructure informatique cote d'ivoire",
     seoTitle: "Infrastructure Informatique Côte d'Ivoire | Entreprise informatique",
-    seoDesc: "Conception et déploiement d'infrastructures informatiques fiables pour entreprises en Abidjan, Côte d'Ivoire : serveurs, réseau, câblage, sécurité.",
+    seoDesc: "Conception et déploiement d'infrastructures informatiques fiables pour entreprises à Abidjan, Côte d'Ivoire : serveurs, réseau, câblage, sécurité.",
     longDesc: "L'infrastructure informatique est la colonne vertébrale de votre entreprise : serveurs, réseau, postes de travail et sécurité doivent fonctionner de concert. Spécialiste de l'infrastructure informatique en Côte d'Ivoire et basé à Angré Star 14, Abidjan, Entreprise informatique conçoit, déploie et administre des socles techniques robustes et évolutifs.",
     contentIntro: "Que vous ouvriez un nouveau site, modernisiez un existant ou interconnectiez plusieurs agences à travers la Côte d'Ivoire, nous bâtissons une infrastructure dimensionnée pour vos usages réels et prête à grandir avec votre activité.",
     features: [
@@ -95,7 +95,7 @@ export const extraServices = [
     image: IMG_TECH,
     alt: "integrateur reseau cote d'ivoire",
     seoTitle: "Intégrateur Réseau Côte d'Ivoire | Entreprise informatique",
-    seoDesc: "Intégrateur réseau en Abidjan, Côte d'Ivoire : étude, câblage, équipements actifs, sécurité et exploitation. Projets clés en main pour entreprises.",
+    seoDesc: "Intégrateur réseau à Abidjan, Côte d'Ivoire : étude, câblage, équipements actifs, sécurité et exploitation. Projets clés en main pour entreprises.",
     longDesc: "Un projet réseau réussi repose sur un interlocuteur unique capable de piloter l'étude, les travaux et l'exploitation. En tant qu'intégrateur réseau en Côte d'Ivoire, basé à Angré Star 14, Abidjan, Entreprise informatique prend en charge vos projets réseau de bout en bout, de la conception à la maintenance.",
     contentIntro: "Nous coordonnons l'ensemble des métiers (câblage, équipements actifs, sécurité, Wi-Fi) pour vous livrer un réseau cohérent, documenté et opérationnel, sans avoir à multiplier les prestataires.",
     features: [
@@ -641,7 +641,7 @@ export const extraServices = [
     image: IMG_CLOUD,
     alt: "telephonie ip cote d'ivoire",
     seoTitle: "Téléphonie IP Côte d'Ivoire | Entreprise informatique",
-    seoDesc: "Téléphonie IP en Abidjan, Côte d'Ivoire : standard cloud ou sur site, déploiement multi-sites, appels inter-agences gratuits et support local.",
+    seoDesc: "Téléphonie IP à Abidjan, Côte d'Ivoire : standard cloud ou sur site, déploiement multi-sites, appels inter-agences gratuits et support local.",
     longDesc: "Déployer la téléphonie IP à l'échelle de la Côte d'Ivoire permet de relier vos agences et de réduire fortement vos coûts de communication. Spécialiste de la téléphonie IP en Côte d'Ivoire et basé à Angré Star 14, Abidjan, Entreprise informatique conçoit des solutions multi-sites avec un support local.",
     contentIntro: "Que vos équipes soient à Abidjan ou à l'intérieur du pays, nous unifions votre téléphonie avec un plan de numérotation commun, des appels inter-sites gratuits et un accompagnement de proximité.",
     features: [
@@ -667,7 +667,7 @@ export const extraServices = [
     image: IMG_CCTV,
     alt: "videosurveillance cote d'ivoire",
     seoTitle: "Vidéosurveillance Côte d'Ivoire | Entreprise informatique",
-    seoDesc: "Installation de vidéosurveillance en Abidjan, Côte d'Ivoire : caméras IP, CCTV, NVR et surveillance à distance pour entreprises et sites multiples.",
+    seoDesc: "Installation de vidéosurveillance à Abidjan, Côte d'Ivoire : caméras IP, CCTV, NVR et surveillance à distance pour entreprises et sites multiples.",
     longDesc: "Sécuriser ses locaux par la vidéosurveillance est devenu incontournable pour les entreprises en Côte d'Ivoire. Spécialiste de la vidéosurveillance et basé à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de caméras fiables partout dans le pays, y compris pour les entreprises multi-sites.",
     contentIntro: "Que vos locaux soient à Abidjan ou à l'intérieur du pays, nous déployons des systèmes de vidéosurveillance adaptés, avec visionnage à distance centralisé pour tous vos sites.",
     features: [
@@ -1213,7 +1213,7 @@ export const extraServices = [
     image: IMG_STARLINK,
     alt: "starlink entreprise cote d'ivoire interconnexion",
     seoTitle: "Starlink Entreprise Côte d'Ivoire | Entreprise informatique",
-    seoDesc: "Starlink pour entreprises en Abidjan, Côte d'Ivoire : internet satellite haut débit pour sites isolés, interconnexion et secours de liaison. Installation pro.",
+    seoDesc: "Starlink pour entreprises à Abidjan, Côte d'Ivoire : internet satellite haut débit pour sites isolés, interconnexion et secours de liaison. Installation pro.",
     longDesc: "Starlink apporte un internet satellite haut débit là où les réseaux terrestres font défaut, idéal pour connecter et interconnecter des sites d'entreprise isolés. Spécialiste de Starlink entreprise en Côte d'Ivoire et basé à Angré Star 14, Abidjan, Entreprise informatique déploie des solutions professionnelles autour de Starlink.",
     contentIntro: "Nous installons et intégrons Starlink à votre réseau d'entreprise : connexion de sites isolés, interconnexion par VPN et solution de secours pour fiabiliser vos liaisons critiques.",
     features: [
@@ -1733,7 +1733,7 @@ export const extraServices = [
     image: IMG_INCENDIE,
     alt: "securite incendie cote d'ivoire",
     seoTitle: "Sécurité Incendie Côte d'Ivoire | Entreprise informatique",
-    seoDesc: "Sécurité incendie en Abidjan, Côte d'Ivoire : détection, centrale et maintenance pour entreprises et sites multiples. Intervention nationale. Demander un audit.",
+    seoDesc: "Sécurité incendie à Abidjan, Côte d'Ivoire : détection, centrale et maintenance pour entreprises et sites multiples. Intervention nationale. Demander un audit.",
     longDesc: "Protéger ses locaux contre le risque incendie est une priorité pour toute entreprise de Côte d'Ivoire, quelle que soit sa localisation. Spécialiste de la sécurité incendie et basé à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes fiables partout dans le pays, y compris pour les sites multiples.",
     contentIntro: "Que vos locaux soient à Abidjan ou à l'intérieur du pays, nous déployons des systèmes de détection incendie adaptés à chaque site, avec une supervision cohérente pour les entreprises multi-sites.",
     features: [
