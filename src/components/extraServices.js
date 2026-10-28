@@ -35,7 +35,7 @@ const IMG_SYSTEMES = "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?
 export const extraServices = [
   {
     category: "Infrastructure & réseaux",
-    label: "Infrastructure informatique Côte d'Ivoire",
+    label: "Infrastructure informatique",
     pageTitle: "Infrastructure Informatique en Côte d'Ivoire : Conception & Déploiement",
     href: "/services/infrastructure-informatique-cote-divoire",
     icon: Server,
@@ -61,7 +61,7 @@ export const extraServices = [
   },
   {
     category: "Infrastructure & réseaux",
-    label: "Infrastructure réseau Abidjan",
+    label: "Infrastructure réseau",
     pageTitle: "Infrastructure Réseau à Abidjan : Déploiement et Sécurisation",
     href: "/services/infrastructure-reseau-abidjan",
     icon: Network,
