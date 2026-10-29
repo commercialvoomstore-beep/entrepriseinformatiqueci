@@ -111,8 +111,36 @@ export function isKnownPath(pathname: string): boolean {
   );
 }
 
+const HOME_FAQ: Array<{ q: string; a: string }> = [
+  {
+    q: "Quels services propose votre entreprise informatique à Abidjan ?",
+    a: "Nous couvrons l'ensemble des besoins IT d'une entreprise : infogérance, support et maintenance informatique, réseaux et câblage, cybersécurité, cloud Microsoft 365, téléphonie IP, développement web et logiciel, mais aussi la sécurité physique de vos locaux (vidéosurveillance, contrôle d'accès, alarme anti-intrusion, sécurité incendie) et l'interconnexion de plusieurs sites.",
+  },
+  {
+    q: "Intervenez-vous uniquement à Abidjan ou partout en Côte d'Ivoire ?",
+    a: "Notre siège est basé à Angré Star 14, Abidjan, mais nous intervenons partout en Côte d'Ivoire, y compris pour des entreprises multi-sites reliant la capitale économique à l'intérieur du pays.",
+  },
+  {
+    q: "Travaillez-vous avec des PME ou seulement de grands comptes ?",
+    a: "Les deux. Nos offres d'infogérance et nos services sont pensés pour s'adapter aussi bien aux petites structures qu'aux grands comptes, avec des formules et un périmètre ajustés à chaque taille d'entreprise.",
+  },
+  {
+    q: "Comment se déroule un premier contact avec vous ?",
+    a: "Nous commençons généralement par un audit informatique de votre existant (postes, serveurs, réseau, sécurité) afin d'identifier vos priorités réelles, puis nous vous proposons un plan d'action et un devis adapté à votre budget.",
+  },
+  {
+    q: "Proposez-vous des contrats de maintenance mensuels ?",
+    a: "Oui. Nous proposons des abonnements d'infogérance et de maintenance avec des formules claires (supervision, sécurité, support, sauvegarde), consultables sur notre page Abonnements.",
+  },
+  {
+    q: "Quel est le délai d'intervention en cas de panne ou d'incident ?",
+    a: "Le délai dépend du contrat souscrit : nos offres d'infogérance incluent des engagements de niveau de service (SLA) qui définissent des délais d'intervention garantis selon la criticité de l'incident.",
+  },
+];
+
 export function getFaq(pathname: string): Array<{ q: string; a: string }> | undefined {
   const path = pathname.replace(/\/+$/, "") || "/";
+  if (path === "/") return HOME_FAQ;
   const service = serviceList.find((s) => s.href === path);
   if (service?.faq?.length) return service.faq;
   const article = articleList.find((a) => a.href === path);

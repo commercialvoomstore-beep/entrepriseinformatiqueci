@@ -1365,6 +1365,9 @@ export default function App() {
                   <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-6">
                     Entreprise informatique s'impose comme le prestataire informatique de référence à Angré Star 14, Abidjan. Basés en Côte d'Ivoire, nous accompagnons les entreprises avec des services complets en <a href="/services/infogerance" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/infogerance');}} className="text-red-600 font-bold hover:underline">infogérance et sécurité informatique</a>, <a href="/services/support-informatique" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/support-informatique');}} className="text-red-600 font-bold hover:underline">support et maintenance informatique</a>, et <a href="/services/reseaux-infrastructure" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/reseaux-infrastructure');}} className="text-red-600 font-bold hover:underline">réseaux, cloud et cybersécurité</a>.
                   </p>
+                  <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-6">
+                    Notre expertise s'étend également à la sécurité physique de vos locaux : <a href="/services/videosurveillance" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/videosurveillance');}} className="text-red-600 font-bold hover:underline">vidéosurveillance</a>, <a href="/services/controle-acces" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/controle-acces');}} className="text-red-600 font-bold hover:underline">contrôle d'accès</a>, <a href="/services/alarme-anti-intrusion" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/alarme-anti-intrusion');}} className="text-red-600 font-bold hover:underline">alarme anti-intrusion</a> et <a href="/services/securite-incendie" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/securite-incendie');}} className="text-red-600 font-bold hover:underline">sécurité incendie</a>, ainsi qu'à l'<a href="/services/interconnexion-sites" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/interconnexion-sites');}} className="text-red-600 font-bold hover:underline">interconnexion de sites</a> et aux <a href="/services/serveurs-systemes" onClick={(e) => {e.preventDefault(); setCurrentPath('/services/serveurs-systemes');}} className="text-red-600 font-bold hover:underline">serveurs et systèmes</a> pour les entreprises qui souhaitent un partenaire IT unique, du câblage réseau jusqu'à la caméra de surveillance.
+                  </p>
                   <div className="space-y-4">
                     <div className="flex items-center space-x-3">
                       <CheckCircle2 className="w-5 h-5 text-red-600 shrink-0" />
@@ -1373,6 +1376,10 @@ export default function App() {
                     <div className="flex items-center space-x-3">
                       <CheckCircle2 className="w-5 h-5 text-red-600 shrink-0" />
                       <span className="font-semibold text-slate-800">Équipes certifiées et pluridisciplinaires basées à Angré Star 14</span>
+                    </div>
+                    <div className="flex items-center space-x-3">
+                      <CheckCircle2 className="w-5 h-5 text-red-600 shrink-0" />
+                      <span className="font-semibold text-slate-800">Un seul interlocuteur pour l'informatique, le réseau et la sécurité physique</span>
                     </div>
                   </div>
                 </div>
@@ -1389,7 +1396,7 @@ export default function App() {
               <div className="text-center mb-16 sm:mb-20">
                 <span className="text-red-600 font-bold uppercase tracking-wider text-sm mb-2 block">Nos Solutions Complètes</span>
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Nos services informatiques pour entreprises</h2>
-                <p className="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto">Explorez notre gamme complète de 14 services spécialisés interconnectés pour propulser votre entreprise à Abidjan.</p>
+                <p className="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto">Explorez notre gamme complète de {services.length} services informatiques spécialisés et interconnectés — de l'infogérance à la sécurité électronique — pour propulser votre entreprise à Abidjan et partout en Côte d'Ivoire.</p>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {services.map((s, i) => (
@@ -1649,6 +1656,53 @@ export default function App() {
                     </div>
                   ))}
                 </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="py-20 sm:py-24 bg-slate-50 border-t border-slate-100">
+            <div className="max-w-3xl mx-auto px-4 sm:px-6">
+              <div className="text-center mb-12">
+                <span className="text-red-600 font-bold uppercase tracking-wider text-sm mb-2 block">Questions Fréquentes</span>
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Tout savoir sur notre entreprise informatique à Abidjan</h2>
+              </div>
+              <div className="space-y-4">
+                {[
+                  {
+                    q: "Quels services propose votre entreprise informatique à Abidjan ?",
+                    a: "Nous couvrons l'ensemble des besoins IT d'une entreprise : infogérance, support et maintenance informatique, réseaux et câblage, cybersécurité, cloud Microsoft 365, téléphonie IP, développement web et logiciel, mais aussi la sécurité physique de vos locaux (vidéosurveillance, contrôle d'accès, alarme anti-intrusion, sécurité incendie) et l'interconnexion de plusieurs sites."
+                  },
+                  {
+                    q: "Intervenez-vous uniquement à Abidjan ou partout en Côte d'Ivoire ?",
+                    a: "Notre siège est basé à Angré Star 14, Abidjan, mais nous intervenons partout en Côte d'Ivoire, y compris pour des entreprises multi-sites reliant la capitale économique à l'intérieur du pays."
+                  },
+                  {
+                    q: "Travaillez-vous avec des PME ou seulement de grands comptes ?",
+                    a: "Les deux. Nos offres d'infogérance et nos services sont pensés pour s'adapter aussi bien aux petites structures qu'aux grands comptes, avec des formules et un périmètre ajustés à chaque taille d'entreprise."
+                  },
+                  {
+                    q: "Comment se déroule un premier contact avec vous ?",
+                    a: "Nous commençons généralement par un audit informatique de votre existant (postes, serveurs, réseau, sécurité) afin d'identifier vos priorités réelles, puis nous vous proposons un plan d'action et un devis adapté à votre budget."
+                  },
+                  {
+                    q: "Proposez-vous des contrats de maintenance mensuels ?",
+                    a: "Oui. Nous proposons des abonnements d'infogérance et de maintenance avec des formules claires (supervision, sécurité, support, sauvegarde), consultables sur notre page Abonnements."
+                  },
+                  {
+                    q: "Quel est le délai d'intervention en cas de panne ou d'incident ?",
+                    a: "Le délai dépend du contrat souscrit : nos offres d'infogérance incluent des engagements de niveau de service (SLA) qui définissent des délais d'intervention garantis selon la criticité de l'incident."
+                  }
+                ].map((item, idx) => (
+                  <details key={idx} className="group bg-white rounded-2xl border border-slate-200 overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                    <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer font-bold text-slate-900 hover:bg-slate-50 transition-colors">
+                      <span className="pr-4">{item.q}</span>
+                      <ChevronRight className="w-5 h-5 text-slate-400 group-open:rotate-90 transition-transform shrink-0" />
+                    </summary>
+                    <div className="px-5 sm:px-6 pb-5 sm:pb-6 text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      {item.a}
+                    </div>
+                  </details>
+                ))}
               </div>
             </div>
           </div>
