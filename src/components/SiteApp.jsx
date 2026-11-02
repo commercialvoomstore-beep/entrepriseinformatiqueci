@@ -265,8 +265,8 @@ export const services = [
     desc: "Solutions de communication unifiée et standards téléphoniques virtuels.",
     image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80",
     alt: "telephonie ip voip abidjan",
-    seoTitle: "Téléphonie IP (VoIP) & Standard Téléphonique Abidjan",
-    seoDesc: "Standard téléphonique IPBX/Cloud PBX pour entreprises à Abidjan, Côte d'Ivoire : coûts réduits, mobilité, intégration CRM/ERP. Audit informatique gratuit.",
+    seoTitle: "Installation Téléphonie IP Abidjan | Standard VoIP Entreprise",
+    seoDesc: "Modernisez vos communications d'entreprise à Abidjan avec la téléphonie IP. Standards VoIP, réduction des factures télécoms et postes IP en Côte d'Ivoire.",
     longDesc: "Modernisez les communications de votre entreprise avec nos solutions de téléphonie IP (VoIP) à Abidjan. Entreprise informatique, basée à Angré Star 14, vous aide à réduire drastiquement vos coûts de communication tout en bénéficiant de fonctionnalités avancées.",
     contentIntro: "Des communications modernes, évolutives et économiques. Nous déployons des standards téléphoniques virtuels (IPBX / Cloud PBX) pour simplifier les communications de vos équipes, qu'elles travaillent en présentiel, en télétravail ou sur plusieurs sites.",
     features: [
