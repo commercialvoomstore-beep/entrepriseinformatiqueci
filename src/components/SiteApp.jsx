@@ -890,7 +890,7 @@ export const services = [
     image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
     alt: "internet par satellite abidjan cote d'ivoire",
     seoTitle: "Internet par Satellite : Installation Abidjan, Côte d'Ivoire",
-    seoDesc: "Internet par satellite à Abidjan, Côte d'Ivoire : installation professionnelle, Starlink et solutions pour zones mal couvertes par la fibre ou la 4G.",
+    seoDesc: "Connexion haut débit pour zones isolées ou mal desservies, partout en Côte d'Ivoire : solutions Starlink, déploiement rapide à Abidjan et secours réseau.",
     longDesc: "Quand la fibre optique ou la 4G n'atteignent pas encore votre site, l'internet par satellite offre une connexion haut débit fiable, installée en quelques jours. Spécialiste de l'internet par satellite à Angré Star 14, Abidjan, Entreprise informatique étudie votre besoin et déploie la solution la mieux adaptée partout en Côte d'Ivoire.",
     contentIntro: "De nombreuses zones d'Abidjan et de l'intérieur du pays restent mal couvertes par les réseaux terrestres : immeubles éloignés d'un central fibre, zones industrielles récentes, sites isolés, chantiers temporaires. L'internet par satellite contourne ce problème en se connectant directement à une constellation de satellites en orbite basse, sans dépendre d'une infrastructure câblée locale. Nous vous accompagnons de l'étude de faisabilité jusqu'à la mise en service, pour une connexion stable au quotidien comme en solution de secours.",
     features: [
