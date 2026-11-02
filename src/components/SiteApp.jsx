@@ -1341,8 +1341,8 @@ export default function App() {
     
     const serviceMatch = allServices.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
-    let title = "Entreprise & Services Informatiques Abidjan, Côte d'Ivoire";
-    let metaDesc = "Entreprise informatique, société IT et prestataire informatique à Abidjan, Côte d'Ivoire : infogérance, cybersécurité, réseaux, support informatique.";
+    let title = "Dépannage & Services Informatiques à Abidjan | Côte d'Ivoire";
+    let metaDesc = "Besoin d'un dépannage ou d'un support IT urgent à Abidjan ? Serveurs, configuration réseau et télécoms partout en Côte d'Ivoire. Contactez-nous !";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || serviceMatch.pageTitle;
