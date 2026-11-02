@@ -5,7 +5,7 @@ import {
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
   Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
-  Fingerprint, Siren, Flame, Cpu
+  Fingerprint, Siren, Flame, Cpu, SatelliteDish
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -878,6 +878,70 @@ export const services = [
       {
         q: "À quelle fréquence faut-il sauvegarder ses serveurs ?",
         a: "La fréquence dépend de la criticité de vos données. Pour la plupart des entreprises, une sauvegarde quotidienne automatisée, avec tests de restauration réguliers, offre un bon équilibre entre sécurité et coût."
+      }
+    ]
+  },
+  {
+    label: "Internet par Satellite",
+    pageTitle: "Internet par Satellite à Angré Star 14, Abidjan : Connexion Haut Débit",
+    href: "/services/internet-par-satellite",
+    icon: SatelliteDish,
+    desc: "Accès internet haut débit par satellite pour les zones mal couvertes par la fibre ou la 4G.",
+    image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
+    alt: "internet par satellite abidjan cote d'ivoire",
+    seoTitle: "Internet par Satellite : Installation Abidjan, Côte d'Ivoire",
+    seoDesc: "Internet par satellite à Abidjan, Côte d'Ivoire : installation professionnelle, Starlink et solutions pour zones mal couvertes par la fibre ou la 4G.",
+    longDesc: "Quand la fibre optique ou la 4G n'atteignent pas encore votre site, l'internet par satellite offre une connexion haut débit fiable, installée en quelques jours. Spécialiste de l'internet par satellite à Angré Star 14, Abidjan, Entreprise informatique étudie votre besoin et déploie la solution la mieux adaptée partout en Côte d'Ivoire.",
+    contentIntro: "De nombreuses zones d'Abidjan et de l'intérieur du pays restent mal couvertes par les réseaux terrestres : immeubles éloignés d'un central fibre, zones industrielles récentes, sites isolés, chantiers temporaires. L'internet par satellite contourne ce problème en se connectant directement à une constellation de satellites en orbite basse, sans dépendre d'une infrastructure câblée locale. Nous vous accompagnons de l'étude de faisabilité jusqu'à la mise en service, pour une connexion stable au quotidien comme en solution de secours.",
+    features: [
+      "Déploiement rapide — une connexion internet opérationnelle en quelques jours, sans attendre un raccordement fibre ou une extension de réseau.",
+      "Débit élevé et faible latence — technologies satellitaires modernes (orbite basse) offrant des performances proches d'une connexion filaire, y compris pour la visioconférence.",
+      "Couverture nationale — une solution exploitable partout en Côte d'Ivoire, y compris dans les zones rurales ou les sites isolés sans réseau terrestre fiable.",
+      "Solution de secours — bascule automatique sur le satellite en cas de coupure de votre connexion principale, pour ne jamais rester hors ligne."
+    ],
+    sections: [
+      {
+        h2: "Internet par satellite ou connexion terrestre : comment choisir ?",
+        bullets: [
+          "Fibre optique et ADSL restent les solutions les plus économiques là où elles sont disponibles, mais leur déploiement prend du temps et ne couvre pas encore tout le territoire ivoirien.",
+          "La 4G/5G mobile dépend de la qualité du signal opérateur sur site et peut saturer aux heures de pointe dans les zones denses.",
+          "L'internet par satellite s'installe indépendamment de toute infrastructure locale : c'est souvent la solution la plus rapide à mettre en œuvre pour un site neuf, isolé ou temporaire.",
+          "Pour les activités critiques, combiner une connexion terrestre et une connexion satellite en secours élimine presque tout risque de coupure totale."
+        ]
+      },
+      {
+        h2: "Nos solutions d'internet par satellite",
+        bullets: [
+          "Kits grand public et professionnels (Starlink Standard V4 et Mini) pour une connexion individuelle ou de petite entreprise, avec installation complète par nos techniciens.",
+          "Déploiement pour sites isolés et entreprises — connexion satellite intégrée à votre réseau existant, avec configuration Wi-Fi et sécurisation des accès.",
+          "Solution de secours professionnelle — bascule automatique en cas de coupure de votre lien principal, pour les activités qui ne tolèrent aucune interruption."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Comment fonctionne l'internet par satellite ?",
+        a: "Une antenne installée chez vous communique directement avec une constellation de satellites en orbite basse, qui relaient la connexion jusqu'à un réseau terrestre. Contrairement aux satellites géostationnaires plus anciens, cette technologie offre un débit élevé et une latence faible, proches d'une connexion filaire."
+      },
+      {
+        q: "L'internet par satellite est-il disponible partout en Côte d'Ivoire ?",
+        a: "Oui, c'est l'un de ses principaux atouts : il ne dépend d'aucune infrastructure locale (fibre, cuivre, antenne-relais) et fonctionne dès qu'une vue dégagée du ciel est disponible, à Abidjan comme dans les zones les plus reculées du pays."
+      },
+      {
+        q: "Quel débit peut-on obtenir avec une connexion satellite moderne ?",
+        a: "Les technologies satellitaires actuelles en orbite basse offrent généralement des débits suffisants pour la visioconférence, le streaming et le travail à distance de plusieurs utilisateurs simultanément, avec une latence bien plus faible que les anciens satellites géostationnaires."
+      },
+      {
+        q: "Peut-on utiliser le satellite uniquement comme connexion de secours ?",
+        a: "Oui. De nombreuses entreprises installent une connexion satellite en complément de leur fibre ou de leur 4G, avec une bascule automatique en cas de coupure, pour garantir une continuité d'activité totale."
+      },
+      {
+        q: "Combien de temps faut-il pour être connecté ?",
+        a: "L'installation se fait généralement en une journée après validation de l'étude d'obstruction (vérification de la vue dégagée vers le ciel), bien plus rapide qu'un raccordement fibre qui peut demander des travaux de plusieurs semaines."
+      },
+      {
+        q: "Proposez-vous l'installation partout en Côte d'Ivoire ?",
+        a: "Oui. Basés à Angré Star 14, Abidjan, nous installons et configurons des solutions d'internet par satellite pour des particuliers et des entreprises partout en Côte d'Ivoire, y compris les sites les plus isolés."
       }
     ]
   }
