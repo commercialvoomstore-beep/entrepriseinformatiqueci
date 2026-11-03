@@ -148,6 +148,19 @@ export function getFaq(pathname: string): Array<{ q: string; a: string }> | unde
   return undefined;
 }
 
+/**
+ * Signal structuré dédié pour le nom du site affiché par Google à côté du
+ * favicon dans les résultats de recherche. Google documente le schéma
+ * WebSite avec un champ "name" explicite comme le signal le plus fiable
+ * pour ce nom de site (plus fiable que og:site_name ou le <title>).
+ */
+export const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Entreprise informatique",
+  url: BASE_URL,
+};
+
 export const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -275,6 +288,11 @@ export function buildHeadForPath(pathname: string) {
   const scripts: Array<{ type: string; children: string }> = [];
 
   if (known) {
+    scripts.push({
+      type: "application/ld+json",
+      children: JSON.stringify(websiteJsonLd),
+    });
+
     scripts.push({
       type: "application/ld+json",
       children: JSON.stringify(
