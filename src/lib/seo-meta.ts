@@ -14,33 +14,33 @@ export interface PageSeo {
 
 const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
-    title: "Entreprise Informatique Abidjan | Société IT Côte d'Ivoire",
+    title: "Entreprise Informatique Abidjan | Dépannage & Services IT",
     description:
-      "Entreprise informatique, société IT et prestataire informatique à Abidjan. Dépannage, support et services informatiques partout en Côte d'Ivoire !",
+      "Société informatique à Angré, Abidjan : dépannage, maintenance, réseau, caméras et Starlink pour PME. Intervention rapide. Appelez le 05 01 66 71 71 !",
     type: "website",
   },
   "/services": {
-    title: "Services Informatiques, Réseaux & Cybersécurité Abidjan",
+    title: "Services Informatiques Abidjan : Réseau, Sécurité, Cloud",
     description:
-      "Nos services informatiques à Abidjan et en Côte d'Ivoire : infogérance, support informatique, dépannage, cybersécurité, réseaux, cloud Microsoft 365, Starlink.",
+      "Prestataire informatique à Abidjan : infogérance, dépannage, réseau, cybersécurité, Microsoft 365, vidéosurveillance, Starlink. Devis gratuit !",
     type: "website",
   },
   "/abonnements": {
-    title: "Abonnements Infogérance & Maintenance PME Abidjan",
+    title: "Contrat Maintenance Informatique PME Abidjan | Abonnement",
     description:
-      "Contrats de maintenance informatique et d'infogérance pour PME à Abidjan, Côte d'Ivoire : supervision, sécurité, support et sauvegarde. Devis personnalisé.",
+      "Abonnement de maintenance et d'infogérance pour PME à Abidjan : supervision, sécurité, support et sauvegarde dans un seul contrat. Devis personnalisé !",
     type: "website",
   },
   "/a-propos": {
-    title: "L'entreprise — Expert IT & Société Informatique Abidjan",
+    title: "Qui Sommes-Nous ? Entreprise Informatique Abidjan",
     description:
-      "Entreprise informatique, prestataire IT et société informatique basée à Angré Star 14, Abidjan : équipe certifiée au service des PME en Côte d'Ivoire.",
+      "Entreprise informatique basée à Angré Star 14 (Cocody), Abidjan : une équipe certifiée qui accompagne les PME de Côte d'Ivoire. Découvrez-nous !",
     type: "website",
   },
   "/contact": {
-    title: "Contact Abidjan, Côte d'Ivoire | Devis & Audit",
+    title: "Contact Entreprise Informatique Abidjan | Devis Gratuit",
     description:
-      "Contactez Entreprise informatique à Angré Star 14, Abidjan, Côte d'Ivoire : +225 05 01 66 7171, contact@entrepriseinformatique.ci ou WhatsApp. Devis gratuit.",
+      "Appelez le 05 01 66 71 71 ou écrivez-nous sur WhatsApp : Entreprise informatique, Angré Star 14, Abidjan. Réponse rapide et devis gratuit. Contactez-nous !",
     type: "website",
   },
 };

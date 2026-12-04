@@ -19,8 +19,8 @@ export const services = [
     desc: "Supervision proactive et gestion complète de votre parc informatique.", 
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80", 
     alt: "infogerance abidjan",
-    seoTitle: "Infogérance Informatique Angré, Abidjan | Audit Gratuit",
-    seoDesc: "Infogérance et supervision 24/7 pour PME à Angré Star 14, Abidjan. Sécurisez votre parc informatique dès aujourd'hui. Demandez votre audit gratuit !",
+    seoTitle: "Infogérance Informatique Abidjan | Supervision 24/7 PME",
+    seoDesc: "Infogérance pour PME à Abidjan : supervision 24/7, mises à jour, sécurité et support de tout votre parc informatique, depuis Angré. Audit gratuit !",
     longDesc: "En tant qu'expert en infogérance et sécurité informatique à Angré Star 14, Abidjan, Entreprise informatique accompagne les PME, PMI et grands comptes de Côte d'Ivoire dans la gestion, la sécurisation et l'optimisation de leurs systèmes d'information. Notre mission : vous permettre de vous concentrer sur votre activité pendant que nous protégeons et faisons fonctionner votre infrastructure IT au quotidien.",
     contentIntro: "Dans le tissu économique ultra-dynamique d'Abidjan, les PME font face à un double défi : accélérer leur transformation digitale tout en protégeant leurs données de manière proactive face à une cybercriminalité en hausse constante. Sans supervision continue ni expertise dédiée, chaque panne, chaque faille de sécurité ou chaque perte de données peut coûter cher — en temps, en argent et en réputation. C'est précisément pour répondre à cet enjeu que nous proposons des solutions d'infogérance sur mesure, adaptées à la taille, au budget et aux contraintes de chaque entreprise ivoirienne.",
     features: [
@@ -60,8 +60,8 @@ export const services = [
     desc: "Assistance technique réactive pour vos collaborateurs au quotidien.", 
     image: "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80", 
     alt: "support informatique abidjan",
-    seoTitle: "Support & Dépannage Informatique Abidjan | Intervention",
-    seoDesc: "Panne, lenteur ou besoin d'assistance informatique à Abidjan ? Nos informaticiens interviennent vite, sur site ou à distance. Appelez-nous maintenant !",
+    seoTitle: "Dépannage Informatique Abidjan | Sur Site ou à Distance",
+    seoDesc: "Panne ou PC lent à Abidjan ? Nos techniciens interviennent vite sur site (Cocody, Plateau, Marcory, Yopougon) ou à distance. Appelez le 05 01 66 71 71 !",
     longDesc: "Dans un environnement professionnel connecté, la moindre panne informatique bloque vos collaborateurs et ralentit votre activité. Spécialiste du support technique et helpdesk basé à Angré Star 14, Abidjan, Entreprise informatique assure une assistance réactive et sur-mesure pour les PME, PMI et grands comptes en Côte d'Ivoire.",
     contentIntro: "Notre centre de services informatique (Helpdesk externalisé) s'appuie sur des outils de ticketing certifiés ITIL et des techniciens hautement qualifiés pour résoudre vos incidents le plus rapidement possible — que vos équipes soient au bureau, en télétravail ou sur plusieurs sites.",
     features: [
@@ -101,8 +101,8 @@ export const services = [
     desc: "Entretien préventif et dépannage matériel sur site.", 
     image: "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=800&q=80", 
     alt: "maintenance informatique abidjan",
-    seoTitle: "Maintenance Informatique Entreprise Abidjan | Devis Gratuit",
-    seoDesc: "Entretien préventif, réparation d'ordinateur et maintenance informatique pour entreprises à Abidjan, Côte d'Ivoire. Évitez la panne. Devis gratuit !",
+    seoTitle: "Maintenance Informatique Abidjan | Entreprises & PME",
+    seoDesc: "Maintenance informatique préventive et curative pour entreprises à Abidjan : PC, serveurs, réseau. Évitez la panne avant qu'elle n'arrive. Devis gratuit !",
     longDesc: "Dans un environnement professionnel exigeant, la défaillance d'un serveur ou la panne d'un ordinateur peut paralyser l'ensemble de votre activité en quelques minutes. Spécialiste de la maintenance informatique basé à Angré Star 14, Abidjan, Entreprise informatique assure la pérennité et la disponibilité de vos équipements.",
     contentIntro: "Nos techniciens mobiles interviennent directement dans vos locaux à Abidjan et partout en Côte d'Ivoire pour entretenir votre parc matériel et résoudre vos urgences techniques, avant qu'une simple usure ne se transforme en panne critique.",
     features: [
@@ -142,8 +142,8 @@ export const services = [
     desc: "Déploiement et sécurisation de votre architecture réseau.", 
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80", 
     alt: "installation reseau entreprise cote d'ivoire",
-    seoTitle: "Installation Réseau Informatique Abidjan | Devis Gratuit",
-    seoDesc: "Câblage, Wi-Fi professionnel et sécurité réseau pour entreprises à Abidjan et en Côte d'Ivoire. Architecture fiable et évolutive. Demandez votre devis !",
+    seoTitle: "Réseau Informatique Entreprise Abidjan : Câblage & Wi-Fi",
+    seoDesc: "Réseau informatique d'entreprise à Abidjan : câblage, Wi-Fi pro, switches et sécurité réseau. Une architecture fiable et évolutive. Devis gratuit !",
     longDesc: "La solidité et la rapidité de vos connexions sont les fondations mêmes de la transformation digitale de votre entreprise. Spécialiste des réseaux et infrastructures informatiques basé à Angré Star 14, Abidjan, Entreprise informatique conçoit, déploie et administre des architectures technologiques agiles, évolutives et sécurisées.",
     contentIntro: "Nous concevons, câblons et sécurisons vos installations réseau (fibre optique, RJ45) depuis la baie de brassage jusqu'aux postes de travail, en garantissant des performances optimales et une infrastructure prête à évoluer avec vos besoins.",
     features: [
@@ -183,8 +183,8 @@ export const services = [
     desc: "Protection avancée contre les ransomwares et fuites de données.", 
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80", 
     alt: "cybersecurite pme abidjan",
-    seoTitle: "Cybersécurité pour Entreprise Abidjan | Audit Gratuit",
-    seoDesc: "Notre entreprise de cybersécurité protège votre activité à Abidjan contre les ransomwares : pare-feu, EDR, pentest, conformité ARTCI. Audit gratuit !",
+    seoTitle: "Cybersécurité Abidjan | Audit de Sécurité Gratuit PME",
+    seoDesc: "Protégez votre entreprise à Abidjan des ransomwares et du piratage : pare-feu, EDR, pentest et conformité ARTCI. Demandez votre audit de sécurité gratuit !",
     longDesc: "À l'ère de la numérisation accélérée en Côte d'Ivoire, les cybermenaces sont une réalité quotidienne. Spécialiste de la cybersécurité basé à Angré Star 14, Abidjan, Entreprise informatique déploie des stratégies de défense proactives pour protéger les PME contre le piratage informatique, les ransomwares et le vol d'informations.",
     contentIntro: "Nous combinons pare-feu de nouvelle génération, antivirus EDR et mise en conformité avec les exigences de l'ARTCI pour sécuriser l'ensemble de votre écosystème informatique face aux menaces les plus avancées, y compris les attaques par ransomware.",
     features: [
@@ -224,8 +224,8 @@ export const services = [
     desc: "Migration fluide et gestion de vos environnements cloud.", 
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80", 
     alt: "migration cloud entreprise abidjan",
-    seoTitle: "Microsoft 365 & Cloud Entreprise Abidjan | Devis Immédiat",
-    seoDesc: "Licences Microsoft 365 et migration Cloud pour entreprises à Abidjan, Côte d'Ivoire : Exchange, Teams, SharePoint. Demandez votre devis immédiat !",
+    seoTitle: "Microsoft 365 Abidjan : Licences Office, Migration Cloud",
+    seoDesc: "Licences Microsoft 365 (ex-Office 365) et migration cloud pour entreprises à Abidjan : Exchange, Teams, SharePoint. Demandez votre devis immédiat !",
     longDesc: "À l'ère du travail hybride et de la mobilité, la flexibilité et l'accessibilité de vos outils de travail sont des facteurs clés de succès. Spécialiste de la migration Cloud et Microsoft 365 basé à Angré Star 14, Abidjan, Entreprise informatique simplifie et sécurise votre transition numérique.",
     contentIntro: "Boostez la productivité et la mobilité de vos équipes. Nous gérons de bout en bout la migration de votre messagerie vers Exchange Online, la configuration de Teams et de SharePoint, ainsi que la sécurisation des accès de vos collaborateurs, où qu'ils travaillent.",
     features: [
@@ -265,8 +265,8 @@ export const services = [
     desc: "Solutions de communication unifiée et standards téléphoniques virtuels.",
     image: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=800&q=80",
     alt: "telephonie ip voip abidjan",
-    seoTitle: "Téléphonie IP Entreprise Abidjan | Devis Gratuit 24h",
-    seoDesc: "Standard VoIP et téléphonie IP pour réduire vos factures télécoms à Abidjan et partout en Côte d'Ivoire. Installation rapide. Devis gratuit sous 24h !",
+    seoTitle: "Téléphonie IP Abidjan | Standard VoIP, Devis Gratuit 24h",
+    seoDesc: "Téléphonie IP pour entreprises à Abidjan : standard VoIP, postes IP et mobilité pour réduire vos factures télécoms. Installation rapide. Devis 24h !",
     longDesc: "Modernisez les communications de votre entreprise avec nos solutions de téléphonie IP (VoIP) à Abidjan. Entreprise informatique, basée à Angré Star 14, vous aide à réduire drastiquement vos coûts de communication tout en bénéficiant de fonctionnalités avancées.",
     contentIntro: "Des communications modernes, évolutives et économiques. Nous déployons des standards téléphoniques virtuels (IPBX / Cloud PBX) pour simplifier les communications de vos équipes, qu'elles travaillent en présentiel, en télétravail ou sur plusieurs sites.",
     features: [
@@ -306,8 +306,8 @@ export const services = [
     desc: "Création d'applications sur-mesure et sites web performants.",
     image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
     alt: "developpement web logiciel abidjan",
-    seoTitle: "Développement Web & Logiciel Abidjan | Devis Gratuit",
-    seoDesc: "Sites web, applications et logiciels sur-mesure pour entreprises à Abidjan, Côte d'Ivoire. De l'idée au lancement. Demandez votre devis gratuit !",
+    seoTitle: "Création Site Web & Logiciel Sur-Mesure Abidjan | Devis",
+    seoDesc: "Création de sites web, d'applications et de logiciels sur-mesure pour entreprises à Abidjan. De l'idée au lancement, on s'occupe de tout. Devis gratuit !",
     longDesc: "Nous concevons et développons des solutions logicielles et des applications web sur-mesure à Abidjan pour digitaliser vos processus métiers, avec des technologies performantes et hautement sécurisées, adaptées à votre réalité opérationnelle.",
     contentIntro: "De l'idée à l'outil métier parfaitement adapté. De la création de sites web vitrines au développement d'applications métiers complexes, notre équipe de développeurs conçoit des solutions robustes, parfaitement alignées avec votre cahier des charges et vos objectifs business.",
     features: [
@@ -347,8 +347,8 @@ export const services = [
     desc: "Exploitation de vos données et intégration de l'Intelligence Artificielle.",
     image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80",
     alt: "intelligence artificielle data abidjan",
-    seoTitle: "Intelligence Artificielle & Data Abidjan | Devis Gratuit",
-    seoDesc: "Business Intelligence, automatisation IA et chatbots pour entreprises à Abidjan, Côte d'Ivoire. Boostez votre productivité. Demandez votre audit gratuit !",
+    seoTitle: "IA pour Entreprise Abidjan : Chatbot, Automatisation, BI",
+    seoDesc: "Intelligence artificielle et data pour entreprises à Abidjan : chatbots, automatisation et Business Intelligence. Gagnez du temps. Audit gratuit !",
     longDesc: "Transformez vos données en un véritable levier de croissance stratégique. Spécialiste de l'intelligence artificielle et du data analytics basé à Angré Star 14, Abidjan, Entreprise informatique accompagne les entreprises ivoiriennes dans l'intégration de solutions d'IA et l'analyse de données.",
     contentIntro: "Démarquez-vous de la concurrence en exploitant réellement le potentiel de vos informations. Nous intégrons des algorithmes d'IA et des tableaux de bord interactifs pour automatiser vos tâches les plus chronophages et libérer du temps pour vos équipes.",
     features: [
@@ -388,8 +388,8 @@ export const services = [
     desc: "Accélération de vos déploiements logiciels avec sécurité intégrée.",
     image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80",
     alt: "devsecops automatisation cote d'ivoire",
-    seoTitle: "DevSecOps & Automatisation Entreprise Abidjan | Devis",
-    seoDesc: "Pipelines CI/CD, Docker et Kubernetes sécurisés pour entreprises à Abidjan, Côte d'Ivoire. Accélérez vos déploiements. Demandez votre devis rapide !",
+    seoTitle: "DevOps & DevSecOps Abidjan : CI/CD, Docker, Kubernetes",
+    seoDesc: "Pipelines CI/CD, Docker et Kubernetes sécurisés pour les équipes tech à Abidjan, Côte d'Ivoire. Déployez vite et sans risque. Demandez votre devis !",
     longDesc: "Intégrez la sécurité au cœur même de vos cycles de développement. Spécialiste du DevSecOps et de l'automatisation d'infrastructures à Abidjan, Entreprise informatique automatise le déploiement de vos infrastructures et applications tout en garantissant des standards de cybersécurité stricts.",
     contentIntro: "Nos ingénieurs DevSecOps mettent en place des pipelines d'intégration et de déploiement continus (CI/CD) sécurisés, pour accélérer grandement votre Time-to-Market tout en réduisant les risques liés à des déploiements manuels.",
     features: [
@@ -429,8 +429,8 @@ export const services = [
     desc: "Protection de vos données critiques et continuité d'activité.",
     image: "https://images.unsplash.com/photo-1600267175161-cfaa711b4a81?auto=format&fit=crop&w=800&q=80",
     alt: "sauvegarde plan de reprise activite abidjan",
-    seoTitle: "Sauvegarde de Données Entreprise Abidjan | Audit Gratuit",
-    seoDesc: "Sauvegardes externalisées et plan de reprise (PRA/PCA) pour entreprises à Abidjan, Côte d'Ivoire. Ne perdez plus jamais vos données. Audit gratuit !",
+    seoTitle: "Plan de Reprise d'Activité (PRA/PCA) Abidjan | Audit Gratuit",
+    seoDesc: "Sauvegardes externalisées et plan de reprise d'activité (PRA/PCA) pour PME à Abidjan. Ne perdez plus jamais une donnée. Audit gratuit !",
     longDesc: "Anticipez les sinistres physiques et les cyberattaques (ransomwares) en mettant en place une stratégie de sauvegarde de données à Abidjan robuste. Entreprise informatique conçoit des Plans de Reprise d'Activité (PRA) et de Continuité d'Activité (PCA) fiables.",
     contentIntro: "Un incendie, un vol, une panne matérielle ou un ransomware peuvent détruire en quelques minutes des années de travail. Nous implémentons des solutions de sauvegarde externalisées, immuables et résilientes pour garantir la survie de votre patrimoine informationnel.",
     features: [
@@ -470,8 +470,8 @@ export const services = [
     desc: "Fourniture, installation et renouvellement de votre parc informatique.",
     image: "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80",
     alt: "materiel informatique installation abidjan",
-    seoTitle: "Vente Matériel Informatique Abidjan | Meilleur Prix",
-    seoDesc: "Postes, serveurs et onduleurs au meilleur prix pour entreprises à Abidjan, Côte d'Ivoire. Leasing possible. Demandez votre devis gratuit dès maintenant !",
+    seoTitle: "Matériel Informatique Abidjan : PC, Serveurs | Meilleur Prix",
+    seoDesc: "Vente d'ordinateurs, serveurs et onduleurs pour entreprises à Abidjan au meilleur prix. Leasing possible. Demandez votre devis gratuit dès maintenant !",
     longDesc: "De l'achat à l'installation, nous gérons le cycle de vie complet de votre matériel informatique à Abidjan. Entreprise informatique conseille les entreprises dans le choix d'équipements performants, adaptés à leurs besoins réels et à leur croissance future.",
     contentIntro: "Un parc informatique obsolète ralentit la productivité de vos équipes, multiplie les pannes et complique la sécurité. Nous fournissons, configurons et installons tout type d'équipements informatiques issus des meilleurs constructeurs.",
     features: [
@@ -511,8 +511,8 @@ export const services = [
     desc: "Intégration d'outils de gestion pour centraliser vos opérations.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     alt: "integration crm erp abidjan",
-    seoTitle: "Intégration ERP & CRM Entreprise Abidjan | Devis Gratuit",
-    seoDesc: "Déploiement Odoo et Microsoft Dynamics pour entreprises à Abidjan, Côte d'Ivoire. Formation incluse. Demandez votre devis gratuit sous 24h !",
+    seoTitle: "Intégrateur ERP Odoo CRM Abidjan | Formation Incluse",
+    seoDesc: "Déploiement d'Odoo et de Microsoft Dynamics pour entreprises à Abidjan : ventes, stocks, comptabilité, CRM. Formation incluse. Devis sous 24h !",
     longDesc: "Structurez et professionnalisez l'organisation de votre entreprise avec des logiciels de gestion complètement intégrés. Spécialiste de l'intégration ERP et CRM basé à Angré Star 14, Abidjan, Entreprise informatique vous accompagne stratégiquement dans le choix, le paramétrage et le déploiement de votre solution.",
     contentIntro: "Centralisez vos informations et optimisez vos processus internes. Nous vous accompagnons de A à Z dans l'intégration de solutions logicielles adaptées à la réalité et aux spécificités de votre secteur d'activité — pas une solution générique plaquée sur vos processus.",
     features: [
@@ -552,8 +552,8 @@ export const services = [
     desc: "Améliorez votre visibilité et votre positionnement sur les moteurs de recherche.",
     image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
     alt: "consultant marketing seo sea geo abidjan",
-    seoTitle: "Consultant SEO & Référencement Local à Abidjan | Devis",
-    seoDesc: "Référencement naturel, Google Ads et visibilité locale pour entreprises à Abidjan, Côte d'Ivoire. Attirez plus de clients. Audit de visibilité gratuit !",
+    seoTitle: "Consultant SEO Abidjan : Référencement Google & Google Ads",
+    seoDesc: "Soyez trouvé sur Google à Abidjan : référencement naturel, Google Ads et fiche Google Business pour PME ivoiriennes. Audit de visibilité gratuit !",
     longDesc: "En tant que consultant marketing et expert en acquisition digitale basé à Angré Star 14, Abidjan, Entreprise informatique aide les entreprises en Côte d'Ivoire à optimiser leur présence en ligne, attirer un trafic qualifié et générer plus de clients grâce au référencement SEO, SEA et Géo.",
     contentIntro: "Être présent sur Internet ne suffit plus ; il faut y être visible au bon moment, face aux bonnes recherches. Nous mettons en place des stratégies sur-mesure pour propulser votre site en haut des résultats de recherche et transformer cette visibilité en clients réels.",
     features: [
@@ -593,8 +593,8 @@ export const services = [
     desc: "Vente, livraison et installation de kits Starlink Standard V4 et Mini.",
     image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
     alt: "vente et installation kit starlink abidjan cote d'ivoire",
-    seoTitle: "Vente & Installation Starlink Abidjan | Livraison Rapide",
-    seoDesc: "Kits Starlink Standard V4 et Mini en stock à Abidjan, Côte d'Ivoire. Installation professionnelle rapide. Commandez le vôtre dès maintenant !",
+    seoTitle: "Kit Starlink Abidjan : Vente & Installation | En Stock",
+    seoDesc: "Kits Starlink V4 et Mini en stock à Abidjan. Installation pro (fixation, câblage, réglage) et mise en service rapide partout en Côte d'Ivoire. Commandez !",
     longDesc: "Vente, livraison et installation professionnelle de kits Starlink Standard V4 et Mini. Besoin d'un internet ultra-rapide, stable et sans coupures à Abidjan ou à l'intérieur du pays ? Entreprise informatique vous propose des solutions clés en main pour passer à la vitesse supérieure grâce au réseau de satellites SpaceX.",
     contentIntro: "Une mauvaise orientation ou un obstacle (arbre, mur, toit voisin) peut fortement dégrader votre connexion. Nos experts s'occupent de tout pour garantir un débit maximal, de l'étude d'obstruction jusqu'aux tests de performance.",
     features: [
@@ -643,8 +643,8 @@ export const services = [
     desc: "Installation et maintenance de systèmes de vidéosurveillance professionnels.",
     image: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80",
     alt: "videosurveillance entreprise abidjan cote d'ivoire",
-    seoTitle: "Installation Vidéosurveillance Entreprise Abidjan | Devis",
-    seoDesc: "Caméras IP, CCTV et NVR pour sécuriser vos locaux à Abidjan, Côte d'Ivoire. Installation et maintenance incluses. Demandez votre devis gratuit !",
+    seoTitle: "Vidéosurveillance Entreprise Abidjan | Caméras IP & CCTV",
+    seoDesc: "Caméras IP, CCTV et NVR pour sécuriser bureaux, boutiques et entrepôts à Abidjan. Pose, visionnage sur smartphone et maintenance inclus. Devis gratuit !",
     longDesc: "La vidéosurveillance protège vos locaux, vos biens et vos collaborateurs tout en vous donnant une visibilité à distance sur votre activité. Spécialiste de la vidéosurveillance à Angré Star 14, Abidjan, Entreprise informatique conçoit, installe et maintient des systèmes de caméras professionnels partout en Côte d'Ivoire.",
     contentIntro: "De l'étude des angles de vue au visionnage à distance sur smartphone, nous déployons des systèmes de vidéosurveillance fiables : caméras IP haute définition, enregistreurs NVR sécurisés et accès distant protégé, adaptés à vos locaux et à votre budget.",
     features: [
@@ -684,8 +684,8 @@ export const services = [
     desc: "Reliez vos agences et sites distants en un réseau unique, sécurisé et performant.",
     image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
     alt: "interconnexion de sites entreprise cote d'ivoire",
-    seoTitle: "Interconnexion de Sites & VPN Abidjan | Devis Gratuit",
-    seoDesc: "Reliez vos agences à Abidjan et partout en Côte d'Ivoire : VPN, liaisons radio, Starlink. Réseau unifié et sécurisé. Demandez votre devis gratuit !",
+    seoTitle: "Interconnexion de Sites Abidjan : VPN, Radio, Starlink",
+    seoDesc: "Reliez siège et agences à Abidjan et partout en Côte d'Ivoire : VPN, liaison radio, fibre ou Starlink. Un réseau unifié et sécurisé. Devis gratuit !",
     longDesc: "Relier plusieurs sites en un seul réseau cohérent est essentiel pour les entreprises multi-agences. Spécialiste de l'interconnexion de sites à Angré Star 14, Abidjan, Entreprise informatique conçoit des liaisons sécurisées et performantes entre vos locaux, partout en Côte d'Ivoire.",
     contentIntro: "Qu'il s'agisse de relier deux bureaux dans Abidjan ou des agences réparties dans le pays, nous choisissons la meilleure technologie — VPN site à site, liaison radio Point-to-Point ou Starlink — pour un réseau multi-sites fluide et fiable.",
     features: [
@@ -725,8 +725,8 @@ export const services = [
     desc: "Systèmes de contrôle d'accès biométriques et par badge pour sécuriser vos locaux.",
     image: "https://images.unsplash.com/photo-1601933470928-c5c53f08b4f8?auto=format&fit=crop&w=800&q=80",
     alt: "controle d'acces entreprise cote d'ivoire",
-    seoTitle: "Contrôle d'Accès & Badgeuse Abidjan | Devis Gratuit",
-    seoDesc: "Badgeuse, biométrie et serrures électriques pour sécuriser vos locaux à Abidjan, Côte d'Ivoire. Installation rapide. Demandez votre devis gratuit !",
+    seoTitle: "Contrôle d'Accès Abidjan : Badge, Biométrie, Pointeuse",
+    seoDesc: "Contrôle d'accès pour entreprises à Abidjan : badgeuse, pointeuse biométrique, serrure électrique et gestion des droits. Pose rapide. Devis gratuit !",
     longDesc: "Maîtriser qui entre dans vos locaux, et quand, est une brique essentielle de la sécurité de l'entreprise. Spécialiste du contrôle d'accès à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de contrôle d'accès biométriques, par badge ou par code, partout en Côte d'Ivoire.",
     contentIntro: "De la simple badgeuse d'entrée au système biométrique multi-portes, nous concevons un contrôle d'accès adapté à la taille de vos locaux et au niveau de sécurité souhaité, avec une gestion centralisée des droits.",
     features: [
@@ -766,8 +766,8 @@ export const services = [
     desc: "Installation de systèmes d'alarme anti-intrusion pour protéger vos locaux.",
     image: "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80",
     alt: "alarme anti-intrusion entreprise cote d'ivoire",
-    seoTitle: "Alarme Anti-Intrusion Entreprise Abidjan | Devis Gratuit",
-    seoDesc: "Détecteurs, sirène et télésurveillance pour protéger vos locaux à Abidjan, Côte d'Ivoire contre les intrusions. Installation rapide. Devis gratuit !",
+    seoTitle: "Alarme Anti-Intrusion Abidjan : Pose & Télésurveillance",
+    seoDesc: "Alarme anti-intrusion pour bureaux, commerces et villas à Abidjan : détecteurs, sirène, alerte smartphone et télésurveillance. Pose rapide. Devis gratuit !",
     longDesc: "Dissuader et détecter toute intrusion dans vos locaux, de jour comme de nuit, est essentiel pour protéger vos biens et vos équipes. Spécialiste de l'alarme anti-intrusion à Angré Star 14, Abidjan, Entreprise informatique installe des systèmes de détection fiables pour les entreprises et les particuliers de Côte d'Ivoire.",
     contentIntro: "Du simple détecteur de mouvement à l'alarme périmétrique complète, nous concevons un système adapté à vos locaux, avec alerte immédiate sur votre téléphone en cas de déclenchement, de jour comme de nuit.",
     features: [
@@ -807,8 +807,8 @@ export const services = [
     desc: "Installation de systèmes de détection incendie pour protéger vos locaux et vos équipes.",
     image: "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80",
     alt: "securite incendie entreprise cote d'ivoire",
-    seoTitle: "Sécurité Incendie & Détection Fumée Abidjan | Devis",
-    seoDesc: "Détecteurs, centrale incendie et maintenance pour protéger vos locaux à Abidjan, Côte d'Ivoire. Conformité assurée. Demandez votre devis gratuit !",
+    seoTitle: "Sécurité Incendie Abidjan : Détection, Alarme, Maintenance",
+    seoDesc: "Détecteurs de fumée, centrale et alarme incendie pour bureaux, commerces et entrepôts à Abidjan. Installation conforme et maintenance. Devis gratuit !",
     longDesc: "Détecter un départ de feu dans les premières secondes peut sauver des vies et préserver vos locaux. Spécialiste de la sécurité incendie à Angré Star 14, Abidjan, Entreprise informatique conçoit et installe des systèmes de détection incendie fiables pour les entreprises de Côte d'Ivoire.",
     contentIntro: "Du détecteur de fumée isolé à la centrale incendie complète couvrant plusieurs zones, nous déployons un système de détection adapté à la configuration de vos locaux, avec une alerte immédiate en cas de départ de feu.",
     features: [
@@ -848,8 +848,8 @@ export const services = [
     desc: "Installation, administration et sécurisation de vos serveurs et systèmes d'entreprise.",
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
     alt: "serveurs et systemes entreprise cote d'ivoire",
-    seoTitle: "Installation Serveurs & Systèmes Entreprise Abidjan | Devis",
-    seoDesc: "Serveurs, système informatique et virtualisation pour une infrastructure IT fiable à Abidjan, Côte d'Ivoire. Installation rapide. Devis gratuit !",
+    seoTitle: "Serveurs Entreprise Abidjan : Installation & Virtualisation",
+    seoDesc: "Serveurs Windows et Linux, virtualisation, NAS et sauvegarde pour une infrastructure IT fiable à Abidjan. Installation rapide. Devis gratuit !",
     longDesc: "Vos serveurs et systèmes hébergent vos applications, vos données et vos échanges critiques : leur fiabilité conditionne toute votre activité. Spécialiste des serveurs et systèmes à Angré Star 14, Abidjan, Entreprise informatique installe, administre et sécurise votre infrastructure pour les entreprises de Côte d'Ivoire.",
     contentIntro: "Du choix du serveur à sa virtualisation, de la sauvegarde quotidienne à la protection par pare-feu, nous bâtissons une infrastructure de serveurs et systèmes robuste, administrée dans la durée et adaptée à votre budget.",
     features: [
@@ -889,8 +889,8 @@ export const services = [
     desc: "Accès internet haut débit par satellite pour les zones mal couvertes par la fibre ou la 4G.",
     image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
     alt: "internet par satellite abidjan cote d'ivoire",
-    seoTitle: "Internet par Satellite Haut Débit Abidjan | Devis Gratuit",
-    seoDesc: "Connexion internet ultra-rapide par satellite pour zones isolées à Abidjan et partout en Côte d'Ivoire. Installation rapide. Devis gratuit sous 24h !",
+    seoTitle: "Internet par Satellite Côte d'Ivoire | Zones Non Couvertes",
+    seoDesc: "Internet haut débit par satellite pour sites isolés et chantiers : Bouaké, San-Pédro, Korhogo et toute la Côte d'Ivoire. Installation rapide. Devis 24h !",
     longDesc: "Quand la fibre optique ou la 4G n'atteignent pas encore votre site, l'internet par satellite offre une connexion haut débit fiable, installée en quelques jours. Spécialiste de l'internet par satellite à Angré Star 14, Abidjan, Entreprise informatique étudie votre besoin et déploie la solution la mieux adaptée partout en Côte d'Ivoire.",
     contentIntro: "De nombreuses zones d'Abidjan et de l'intérieur du pays restent mal couvertes par les réseaux terrestres : immeubles éloignés d'un central fibre, zones industrielles récentes, sites isolés, chantiers temporaires. L'internet par satellite contourne ce problème en se connectant directement à une constellation de satellites en orbite basse, sans dépendre d'une infrastructure câblée locale. Nous vous accompagnons de l'étude de faisabilité jusqu'à la mise en service, pour une connexion stable au quotidien comme en solution de secours.",
     features: [
@@ -953,8 +953,8 @@ export const services = [
     desc: "Récupération de fichiers sur disque dur, SSD, clé USB ou carte mémoire endommagés.",
     image: "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=800&q=80",
     alt: "recuperation de donnees disque dur abidjan",
-    seoTitle: "Récupération de Données Abidjan | Entreprise informatique",
-    seoDesc: "Perte de fichiers sur disque dur, SSD ou clé USB à Abidjan ? Entreprise informatique récupère vos données en toute confidentialité. Contactez-nous !",
+    seoTitle: "Récupération de Données Abidjan : Disque Dur, SSD, Clé USB",
+    seoDesc: "Disque dur qui ne démarre plus, SSD ou clé USB illisible à Abidjan ? Récupération de vos données en toute confidentialité. Appelez le 05 01 66 71 71 !",
     longDesc: "Une panne de disque dur, une suppression accidentelle ou une attaque par ransomware peut faire disparaître des années de travail en quelques secondes. Spécialiste de la récupération de données à Angré Star 14, Abidjan, Entreprise informatique intervient sur tout type de support pour récupérer vos fichiers, en toute confidentialité, partout en Côte d'Ivoire.",
     contentIntro: "Disque dur qui cliquète, SSD non détecté, clé USB illisible, fichiers supprimés ou partition effacée par erreur : nous diagnostiquons gratuitement votre support avant toute intervention, pour vous dire honnêtement si vos données sont récupérables et à quel coût, sans mauvaise surprise.",
     features: [
@@ -1029,8 +1029,8 @@ export const services = [
     desc: "Comprendre le prix du kit Starlink V4, de l'abonnement et de l'installation à Abidjan.",
     image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
     alt: "prix starlink v4 abidjan cote d'ivoire",
-    seoTitle: "Starlink V4 Prix & Abonnement à Abidjan | Devis Gratuit",
-    seoDesc: "Prix du kit Starlink V4, abonnement et installation à Abidjan, Côte d'Ivoire. Tarifs transparents selon votre usage. Demandez votre devis gratuit !",
+    seoTitle: "Prix Starlink Abidjan : Kit V4, Abonnement & Installation",
+    seoDesc: "Combien coûte Starlink en Côte d'Ivoire ? Prix du kit V4, de l'abonnement mensuel et de l'installation à Abidjan, selon votre usage. Devis gratuit !",
     longDesc: "Le prix d'une solution Starlink V4 dépend de plusieurs éléments : le coût du matériel, l'abonnement mensuel choisi et, le cas échéant, l'installation professionnelle. Spécialiste Starlink à Angré Star 14, Abidjan, Entreprise informatique vous aide à y voir clair avant d'investir, avec un devis détaillé et sans engagement.",
     contentIntro: "Avant d'acheter un kit Starlink V4, mieux vaut comprendre ce qui compose réellement son prix : le matériel seul ne suffit pas à avoir une connexion opérationnelle. Nous vous expliquons chaque poste de coût et nous vous accompagnons pour choisir la formule la plus adaptée à votre budget et à votre usage, résidentiel ou professionnel.",
     features: [
@@ -1081,8 +1081,8 @@ export const services = [
     desc: "Sourcing et achat en volume de matériel informatique pour entreprises en Côte d'Ivoire.",
     image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80",
     alt: "sourcing procurement informatique cote d'ivoire",
-    seoTitle: "Sourcing Informatique pour Entreprise Abidjan | Devis",
-    seoDesc: "Sourcing et achat de matériel informatique en volume pour entreprises à Abidjan, Côte d'Ivoire. Fournisseurs fiables, prix négociés. Devis gratuit !",
+    seoTitle: "Fournisseur Matériel Informatique en Gros Abidjan | Sourcing",
+    seoDesc: "Achat de matériel informatique en volume pour entreprises à Abidjan : sourcing, fournisseurs fiables et prix négociés pour vos parcs. Devis gratuit !",
     longDesc: "Équiper ou renouveler un parc informatique à grande échelle demande un accès fiable à des fournisseurs sérieux et des prix maîtrisés. Spécialiste du sourcing informatique à Angré Star 14, Abidjan, Entreprise informatique accompagne les entreprises de Côte d'Ivoire dans l'approvisionnement de leur matériel, du cahier des charges à la livraison.",
     contentIntro: "Le sourcing informatique va au-delà d'un simple achat ponctuel : il s'agit d'identifier les bons fournisseurs, de négocier des conditions avantageuses sur des volumes importants et de sécuriser les délais de livraison pour des projets d'équipement ou de renouvellement de parc à l'échelle d'une entreprise.",
     features: [
@@ -1133,8 +1133,8 @@ export const services = [
     desc: "Mises à jour, sécurité et suivi technique mensuel de votre site web d'entreprise.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
     alt: "maintenance site web abidjan",
-    seoTitle: "Maintenance de Site Web Abidjan | Devis Gratuit 24h",
-    seoDesc: "Mises à jour, sécurité et disponibilité de votre site web à Abidjan, Côte d'Ivoire. Suivi technique mensuel (TMA). Demandez votre devis gratuit !",
+    seoTitle: "Maintenance Site Web Abidjan : Mises à Jour & Sécurité",
+    seoDesc: "Votre site web toujours à jour, sécurisé et en ligne : maintenance mensuelle (TMA), surveillance et corrections pour entreprises à Abidjan. Devis 24h !",
     longDesc: "Un site web livré n'est jamais un site terminé : sans suivi, il perd en sécurité, en performance et finit par présenter des bugs visibles de vos clients. Spécialiste de la maintenance de site web à Angré Star 14, Abidjan, Entreprise informatique assure le suivi technique de votre site dans la durée, pour qu'il reste rapide, sécurisé et disponible.",
     contentIntro: "Mises à jour de sécurité oubliées, plugin obsolète, certificat SSL expiré, ou simple coupure électrique ayant interrompu une sauvegarde : un site web non maintenu accumule des risques invisibles jusqu'au jour où ils deviennent un incident. Nous assurons une maintenance technique régulière (TMA) pour anticiper ces problèmes avant qu'ils n'affectent vos visiteurs.",
     features: [
@@ -1185,8 +1185,8 @@ export const services = [
     desc: "Réparation d'écran, de batterie, de clavier et de carte mère pour ordinateurs portables.",
     image: "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=800&q=80",
     alt: "reparation ordinateur portable abidjan",
-    seoTitle: "Réparation Ordinateur Portable Abidjan | Intervention",
-    seoDesc: "Écran cassé, batterie HS, surchauffe ou dégât des eaux sur votre PC portable à Abidjan ? Diagnostic rapide et devis gratuit. Contactez-nous !",
+    seoTitle: "Réparation Ordinateur Portable Abidjan : Écran, Batterie",
+    seoDesc: "Écran cassé, batterie HS, surchauffe ou dégât des eaux sur votre PC portable à Abidjan ? Diagnostic rapide et devis gratuit. Appelez le 05 01 66 71 71 !",
     longDesc: "Écran fissuré, batterie qui ne tient plus la charge, surchauffe après une coupure de climatisation, ou liquide renversé sur le clavier : votre ordinateur portable mérite un diagnostic rapide avant d'envisager son remplacement. Spécialiste de la réparation d'ordinateurs portables à Angré Star 14, Abidjan, Entreprise informatique répare la majorité des pannes courantes, toutes marques confondues.",
     contentIntro: "Entre les coupures de courant fréquentes, la poussière et la chaleur du climat ivoirien, les ordinateurs portables professionnels subissent une usure particulière. Avant de racheter un appareil neuf, un diagnostic précis permet souvent de réparer à moindre coût et de prolonger sa durée de vie de plusieurs années.",
     features: [
@@ -1245,8 +1245,8 @@ export const articles = [
     href: "/blog/guide-starlink-cote-divoire",
     label: "Guide Starlink Côte d'Ivoire",
     title: "Tout Savoir sur Starlink en Côte d'Ivoire : Le Guide Complet (Prix, Installation, FAQ)",
-    seoTitle: "Guide Starlink Abidjan : Prix et Installation",
-    seoDesc: "Tout savoir sur Starlink à Abidjan, Côte d'Ivoire. Comparatif V4 vs Mini, guide d'installation, prix des abonnements et réponses à toutes vos questions.",
+    seoTitle: "Starlink en Côte d'Ivoire : Guide Complet (V4 vs Mini)",
+    seoDesc: "Starlink en Côte d'Ivoire : comparatif V4 vs Mini, prix des kits et abonnements, installation pas à pas et réponses à vos questions. Lisez le guide !",
     image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
     alt: "guide starlink cote d'ivoire kit v4 et mini",
     sections: [
@@ -1634,8 +1634,8 @@ export default function App() {
     
     const serviceMatch = allServices.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
-    let title = "Entreprise Informatique Abidjan | Société IT Côte d'Ivoire";
-    let metaDesc = "Entreprise informatique, société IT et prestataire informatique à Abidjan. Dépannage, support et services informatiques partout en Côte d'Ivoire !";
+    let title = "Entreprise Informatique Abidjan | Dépannage & Services IT";
+    let metaDesc = "Société informatique à Angré, Abidjan : dépannage, maintenance, réseau, caméras et Starlink pour PME. Intervention rapide. Appelez le 05 01 66 71 71 !";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || serviceMatch.pageTitle;
@@ -1644,17 +1644,17 @@ export default function App() {
       title = articleMatch.seoTitle;
       metaDesc = articleMatch.seoDesc;
     } else if (pathName === "/services") {
-      title = "Services Informatiques, Réseaux & Cybersécurité Abidjan";
-      metaDesc = "Nos services informatiques à Abidjan et en Côte d'Ivoire : infogérance, support informatique, dépannage, cybersécurité, réseaux, cloud Microsoft 365, Starlink.";
+      title = "Services Informatiques Abidjan : Réseau, Sécurité, Cloud";
+      metaDesc = "Prestataire informatique à Abidjan : infogérance, dépannage, réseau, cybersécurité, Microsoft 365, vidéosurveillance, Starlink. Devis gratuit !";
     } else if (pathName === "/a-propos") {
-      title = "L'entreprise — Expert IT & Société Informatique Abidjan";
-      metaDesc = "Entreprise informatique, prestataire IT et société informatique basée à Angré Star 14, Abidjan : équipe certifiée au service des PME en Côte d'Ivoire.";
+      title = "Qui Sommes-Nous ? Entreprise Informatique Abidjan";
+      metaDesc = "Entreprise informatique basée à Angré Star 14 (Cocody), Abidjan : une équipe certifiée qui accompagne les PME de Côte d'Ivoire. Découvrez-nous !";
     } else if (pathName === "/contact") {
-      title = "Contact Abidjan, Côte d'Ivoire | Devis & Audit";
-      metaDesc = "Contactez Entreprise informatique à Angré Star 14, Abidjan, Côte d'Ivoire : +225 05 01 66 7171, contact@entrepriseinformatique.ci ou WhatsApp. Devis gratuit.";
+      title = "Contact Entreprise Informatique Abidjan | Devis Gratuit";
+      metaDesc = "Appelez le 05 01 66 71 71 ou écrivez-nous sur WhatsApp : Entreprise informatique, Angré Star 14, Abidjan. Réponse rapide et devis gratuit. Contactez-nous !";
     } else if (pathName === "/abonnements") {
-      title = "Abonnements Infogérance & Maintenance PME Abidjan";
-      metaDesc = "Contrats de maintenance informatique et d'infogérance pour PME à Abidjan, Côte d'Ivoire : supervision, sécurité, support et sauvegarde. Devis personnalisé.";
+      title = "Contrat Maintenance Informatique PME Abidjan | Abonnement";
+      metaDesc = "Abonnement de maintenance et d'infogérance pour PME à Abidjan : supervision, sécurité, support et sauvegarde dans un seul contrat. Devis personnalisé !";
     }
 
     document.title = title;
