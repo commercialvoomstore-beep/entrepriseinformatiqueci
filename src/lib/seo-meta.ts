@@ -14,9 +14,9 @@ export interface PageSeo {
 
 const STATIC_PAGES: Record<string, PageSeo> = {
   "/": {
-    title: "Dépannage & Services IT Abidjan | Intervention Rapide",
+    title: "Entreprise Informatique Abidjan | Société IT Côte d'Ivoire",
     description:
-      "Besoin d'un dépannage ou support IT urgent à Abidjan ? Serveurs, réseau, télécoms : notre équipe intervient vite partout en Côte d'Ivoire. Contactez-nous !",
+      "Entreprise informatique, société IT et prestataire informatique à Abidjan. Dépannage, support et services informatiques partout en Côte d'Ivoire !",
     type: "website",
   },
   "/services": {

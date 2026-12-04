@@ -1634,8 +1634,8 @@ export default function App() {
     
     const serviceMatch = allServices.find(s => s.href === pathName);
     const articleMatch = articles.find(a => a.href === pathName);
-    let title = "Dépannage & Services IT Abidjan | Intervention Rapide";
-    let metaDesc = "Besoin d'un dépannage ou support IT urgent à Abidjan ? Serveurs, réseau, télécoms : notre équipe intervient vite partout en Côte d'Ivoire. Contactez-nous !";
+    let title = "Entreprise Informatique Abidjan | Société IT Côte d'Ivoire";
+    let metaDesc = "Entreprise informatique, société IT et prestataire informatique à Abidjan. Dépannage, support et services informatiques partout en Côte d'Ivoire !";
 
     if (serviceMatch) {
       title = serviceMatch.seoTitle || serviceMatch.pageTitle;
