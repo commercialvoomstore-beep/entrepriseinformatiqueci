@@ -5,7 +5,7 @@ import {
   MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
   Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
-  Fingerprint, Siren, Flame, Cpu, SatelliteDish
+  Fingerprint, Siren, Flame, Cpu, SatelliteDish, Laptop, Package, Tag
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
@@ -1018,6 +1018,223 @@ export const services = [
       {
         q: "Puis-je utiliser mon disque normalement en attendant votre intervention ?",
         a: "Non, c'est fortement déconseillé. Continuer à utiliser un support en panne (surtout en cas de panne logique) risque d'écraser définitivement les données encore présentes. Éteignez l'appareil et apportez-le nous au plus vite pour maximiser les chances de récupération."
+      }
+    ]
+  },
+  {
+    label: "Starlink V4 Prix",
+    pageTitle: "Prix Starlink V4 et Abonnement à Angré Star 14, Abidjan",
+    href: "/services/starlink-v4-prix-abidjan",
+    icon: Tag,
+    desc: "Comprendre le prix du kit Starlink V4, de l'abonnement et de l'installation à Abidjan.",
+    image: "https://i.pinimg.com/236x/91/34/82/9134825319112d571cf420ab945d6735.jpg",
+    alt: "prix starlink v4 abidjan cote d'ivoire",
+    seoTitle: "Starlink V4 Prix & Abonnement à Abidjan | Devis Gratuit",
+    seoDesc: "Prix du kit Starlink V4, abonnement et installation à Abidjan, Côte d'Ivoire. Tarifs transparents selon votre usage. Demandez votre devis gratuit !",
+    longDesc: "Le prix d'une solution Starlink V4 dépend de plusieurs éléments : le coût du matériel, l'abonnement mensuel choisi et, le cas échéant, l'installation professionnelle. Spécialiste Starlink à Angré Star 14, Abidjan, Entreprise informatique vous aide à y voir clair avant d'investir, avec un devis détaillé et sans engagement.",
+    contentIntro: "Avant d'acheter un kit Starlink V4, mieux vaut comprendre ce qui compose réellement son prix : le matériel seul ne suffit pas à avoir une connexion opérationnelle. Nous vous expliquons chaque poste de coût et nous vous accompagnons pour choisir la formule la plus adaptée à votre budget et à votre usage, résidentiel ou professionnel.",
+    features: [
+      "Coût du matériel — le kit Starlink V4 (antenne et routeur Wi-Fi 6) représente l'investissement de départ, variable selon les promotions en cours.",
+      "Abonnement mensuel — plusieurs formules existent (résidentielle, professionnelle, prioritaire), à choisir selon votre usage et vos exigences de débit.",
+      "Installation professionnelle — étude d'obstruction, fixation sécurisée et configuration, en option pour garantir une performance optimale dès le premier jour.",
+      "Devis personnalisé et sans engagement — nous évaluons votre besoin réel avant de vous communiquer un prix total précis, sans mauvaise surprise."
+    ],
+    sections: [
+      {
+        h2: "Ce qui influence le prix final de votre installation Starlink V4",
+        bullets: [
+          "La complexité de l'installation — toit, mât, façade : le support de fixation nécessaire influence le temps d'intervention et donc le tarif.",
+          "La formule d'abonnement choisie — un usage résidentiel standard coûte moins cher qu'un abonnement professionnel ou prioritaire à plus haut débit garanti.",
+          "Les options de secours — ajouter Starlink comme connexion de secours à une ligne existante peut nécessiter une configuration réseau supplémentaire.",
+          "Le [À COMPLÉTER : préciser une éventuelle remise, un forfait installation ou un tarif de référence] peut faire varier le montant final de votre projet."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Quel est le prix exact d'un kit Starlink V4 à Abidjan ?",
+        a: "Le prix du matériel varie selon les offres et promotions en cours chez le fournisseur. Contactez-nous pour connaître le tarif actualisé du kit Standard V4 ainsi que les options d'abonnement disponibles en Côte d'Ivoire."
+      },
+      {
+        q: "L'abonnement Starlink est-il obligatoire en plus du matériel ?",
+        a: "Oui. Le kit Starlink nécessite un abonnement mensuel actif pour fonctionner, en plus de l'achat initial du matériel. Le montant dépend de la formule choisie (résidentielle, professionnelle, prioritaire)."
+      },
+      {
+        q: "L'installation professionnelle est-elle incluse dans le prix du kit ?",
+        a: "Non, l'installation est un service optionnel distinct du matériel. Elle garantit un positionnement optimal de l'antenne (étude d'obstruction, fixation sécurisée) et des tests de performance à la mise en service."
+      },
+      {
+        q: "Peut-on payer l'abonnement Starlink en Côte d'Ivoire ?",
+        a: "L'abonnement se règle directement via l'application Starlink liée à votre compte, généralement par carte bancaire internationale ou solution de carte virtuelle disponible en Côte d'Ivoire."
+      },
+      {
+        q: "Comment obtenir un devis précis pour mon projet ?",
+        a: "Contactez-nous avec votre lieu d'installation et votre usage prévu (résidentiel, professionnel, secours réseau) : nous vous communiquons un devis détaillé incluant matériel, abonnement et installation."
+      }
+    ]
+  },
+  {
+    label: "Sourcing Informatique",
+    pageTitle: "Sourcing & Procurement Informatique à Angré Star 14, Abidjan",
+    href: "/services/sourcing-informatique-cote-divoire",
+    icon: Package,
+    desc: "Sourcing et achat en volume de matériel informatique pour entreprises en Côte d'Ivoire.",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80",
+    alt: "sourcing procurement informatique cote d'ivoire",
+    seoTitle: "Sourcing Informatique pour Entreprise Abidjan | Devis",
+    seoDesc: "Sourcing et achat de matériel informatique en volume pour entreprises à Abidjan, Côte d'Ivoire. Fournisseurs fiables, prix négociés. Devis gratuit !",
+    longDesc: "Équiper ou renouveler un parc informatique à grande échelle demande un accès fiable à des fournisseurs sérieux et des prix maîtrisés. Spécialiste du sourcing informatique à Angré Star 14, Abidjan, Entreprise informatique accompagne les entreprises de Côte d'Ivoire dans l'approvisionnement de leur matériel, du cahier des charges à la livraison.",
+    contentIntro: "Le sourcing informatique va au-delà d'un simple achat ponctuel : il s'agit d'identifier les bons fournisseurs, de négocier des conditions avantageuses sur des volumes importants et de sécuriser les délais de livraison pour des projets d'équipement ou de renouvellement de parc à l'échelle d'une entreprise.",
+    features: [
+      "Cahier des charges technique — définition précise de vos besoins (postes, serveurs, réseau) avant toute consultation fournisseur.",
+      "Sélection de fournisseurs fiables — mise en concurrence et vérification de la fiabilité des partenaires pour sécuriser votre approvisionnement.",
+      "Négociation de prix en volume — conditions tarifaires optimisées pour les commandes importantes ou les renouvellements de parc complets.",
+      "Suivi logistique — coordination des délais de livraison et de la disponibilité du matériel jusqu'à la réception sur site."
+    ],
+    sections: [
+      {
+        h2: "Pourquoi passer par un service de sourcing plutôt qu'acheter directement ?",
+        bullets: [
+          "Un sourcing structuré évite les ruptures de stock et les délais imprévus sur des projets à échéance serrée.",
+          "La mise en concurrence de plusieurs fournisseurs permet d'obtenir des conditions tarifaires souvent meilleures qu'un achat isolé.",
+          "Un accompagnement technique garantit que le matériel sourcé correspond réellement à vos besoins, sans sur- ni sous-dimensionnement.",
+          "Le [À COMPLÉTER : préciser un volume minimum, une durée de contrat ou un périmètre de garantie] peut être défini selon votre projet."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Qu'est-ce que le sourcing informatique ?",
+        a: "Le sourcing informatique consiste à identifier, sélectionner et négocier avec des fournisseurs de matériel ou de solutions IT pour le compte d'une entreprise, au-delà d'un simple achat ponctuel chez un seul revendeur."
+      },
+      {
+        q: "Quelle est la différence entre sourcing et vente de matériel informatique ?",
+        a: "La vente de matériel répond à un besoin ponctuel sur catalogue. Le sourcing structure un approvisionnement récurrent ou en volume, avec mise en concurrence des fournisseurs et négociation des conditions, pour des projets d'équipement plus importants."
+      },
+      {
+        q: "Travaillez-vous avec des fournisseurs locaux ou internationaux ?",
+        a: "Nous travaillons avec un réseau de fournisseurs sélectionnés, locaux et internationaux, selon la disponibilité, les délais et le meilleur rapport qualité-prix pour votre projet en Côte d'Ivoire."
+      },
+      {
+        q: "Quel volume minimum pour bénéficier d'un sourcing dédié ?",
+        a: "Le sourcing dédié s'adresse principalement aux projets de renouvellement ou d'équipement à l'échelle d'une entreprise. [À COMPLÉTER : préciser un seuil de volume si votre entreprise en définit un]."
+      },
+      {
+        q: "Proposez-vous un suivi après la livraison du matériel ?",
+        a: "Oui. Nous pouvons assurer l'installation, la configuration et la maintenance du matériel sourcé, afin de vous accompagner au-delà de la seule phase d'approvisionnement."
+      }
+    ]
+  },
+  {
+    label: "Maintenance de Site Web",
+    pageTitle: "Maintenance de Site Web à Angré Star 14, Abidjan",
+    href: "/services/maintenance-site-web-abidjan",
+    icon: RefreshCw,
+    desc: "Mises à jour, sécurité et suivi technique mensuel de votre site web d'entreprise.",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+    alt: "maintenance site web abidjan",
+    seoTitle: "Maintenance de Site Web Abidjan | Devis Gratuit 24h",
+    seoDesc: "Mises à jour, sécurité et disponibilité de votre site web à Abidjan, Côte d'Ivoire. Suivi technique mensuel (TMA). Demandez votre devis gratuit !",
+    longDesc: "Un site web livré n'est jamais un site terminé : sans suivi, il perd en sécurité, en performance et finit par présenter des bugs visibles de vos clients. Spécialiste de la maintenance de site web à Angré Star 14, Abidjan, Entreprise informatique assure le suivi technique de votre site dans la durée, pour qu'il reste rapide, sécurisé et disponible.",
+    contentIntro: "Mises à jour de sécurité oubliées, plugin obsolète, certificat SSL expiré, ou simple coupure électrique ayant interrompu une sauvegarde : un site web non maintenu accumule des risques invisibles jusqu'au jour où ils deviennent un incident. Nous assurons une maintenance technique régulière (TMA) pour anticiper ces problèmes avant qu'ils n'affectent vos visiteurs.",
+    features: [
+      "Mises à jour régulières — CMS, extensions et dépendances maintenus à jour pour corriger les failles de sécurité connues.",
+      "Surveillance de la disponibilité — contrôle régulier que votre site reste accessible, avec alerte en cas d'incident ou de panne.",
+      "Sauvegardes automatisées — copies régulières de votre site et de sa base de données, pour une restauration rapide en cas de problème.",
+      "Corrections et petites évolutions — correction de bugs mineurs et ajustements de contenu inclus selon la formule choisie."
+    ],
+    sections: [
+      {
+        h2: "Ce qu'inclut un contrat de maintenance de site web (TMA)",
+        bullets: [
+          "Maintenance corrective — correction des bugs et dysfonctionnements signalés, pour un site qui fonctionne comme prévu au quotidien.",
+          "Maintenance préventive — mises à jour de sécurité et vérifications régulières pour anticiper les problèmes avant qu'ils ne surviennent.",
+          "Suivi des performances — vérification du temps de chargement et des bonnes pratiques techniques pour garder un site rapide.",
+          "Le [À COMPLÉTER : préciser le nombre d'heures incluses ou la fréquence des interventions] définit le périmètre exact de votre formule."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Pourquoi mon site a-t-il besoin d'une maintenance après sa mise en ligne ?",
+        a: "Un site web repose sur des technologies qui évoluent (CMS, plugins, certificats de sécurité). Sans suivi, des failles de sécurité apparaissent, des fonctionnalités cassent avec le temps, et le site peut devenir plus lent ou vulnérable."
+      },
+      {
+        q: "Que se passe-t-il si mon site n'est pas maintenu ?",
+        a: "Les risques s'accumulent progressivement : faille de sécurité exploitée, piratage, perte de données sans sauvegarde récente, ou simplement un site qui cesse de fonctionner correctement après une mise à jour non appliquée à temps."
+      },
+      {
+        q: "La maintenance inclut-elle des modifications de contenu ?",
+        a: "Selon la formule choisie, de petites modifications de contenu (textes, images, mises à jour de pages) peuvent être incluses. Les évolutions plus importantes relèvent généralement d'un projet de développement spécifique."
+      },
+      {
+        q: "Que faire si mon site a été créé par un autre prestataire ?",
+        a: "Nous pouvons reprendre la maintenance d'un site existant après un audit technique de son état actuel (CMS, hébergement, sécurité), même s'il n'a pas été développé par nos équipes."
+      },
+      {
+        q: "À quelle fréquence les sauvegardes sont-elles réalisées ?",
+        a: "La fréquence dépend de votre contrat et de l'activité de votre site. [À COMPLÉTER : préciser la fréquence proposée dans vos formules], avec conservation de plusieurs versions pour pouvoir revenir en arrière si nécessaire."
+      }
+    ]
+  },
+  {
+    label: "Réparation Ordinateur Portable",
+    pageTitle: "Réparation d'Ordinateur Portable à Angré Star 14, Abidjan",
+    href: "/services/reparation-ordinateur-portable-abidjan",
+    icon: Laptop,
+    desc: "Réparation d'écran, de batterie, de clavier et de carte mère pour ordinateurs portables.",
+    image: "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=800&q=80",
+    alt: "reparation ordinateur portable abidjan",
+    seoTitle: "Réparation Ordinateur Portable Abidjan | Intervention",
+    seoDesc: "Écran cassé, batterie HS, surchauffe ou dégât des eaux sur votre PC portable à Abidjan ? Diagnostic rapide et devis gratuit. Contactez-nous !",
+    longDesc: "Écran fissuré, batterie qui ne tient plus la charge, surchauffe après une coupure de climatisation, ou liquide renversé sur le clavier : votre ordinateur portable mérite un diagnostic rapide avant d'envisager son remplacement. Spécialiste de la réparation d'ordinateurs portables à Angré Star 14, Abidjan, Entreprise informatique répare la majorité des pannes courantes, toutes marques confondues.",
+    contentIntro: "Entre les coupures de courant fréquentes, la poussière et la chaleur du climat ivoirien, les ordinateurs portables professionnels subissent une usure particulière. Avant de racheter un appareil neuf, un diagnostic précis permet souvent de réparer à moindre coût et de prolonger sa durée de vie de plusieurs années.",
+    features: [
+      "Remplacement d'écran — dalles LCD et LED pour la plupart des marques et modèles, avec pose soignée.",
+      "Changement de batterie — remplacement des batteries qui ne tiennent plus la charge ou gonflent avec le temps.",
+      "Réparation après dégât des eaux — nettoyage et traitement en urgence pour limiter les dégâts après un liquide renversé.",
+      "Résolution de surchauffe — nettoyage interne, remplacement de pâte thermique et vérification de la ventilation."
+    ],
+    sections: [
+      {
+        h2: "Les pannes les plus fréquentes sur ordinateur portable à Abidjan",
+        bullets: [
+          "Surchauffe et coupures intempestives — souvent liées à l'accumulation de poussière et à un environnement chaud, fréquent en Côte d'Ivoire.",
+          "Batterie qui se décharge trop vite ou ne charge plus — usure naturelle ou composant défectueux à diagnostiquer précisément.",
+          "Écran cassé ou qui affiche des lignes colorées — remplacement de la dalle, sans toujours nécessiter un changement complet de l'appareil.",
+          "Clavier ou touchpad qui ne répond plus — souvent causé par un liquide renversé ou de la poussière accumulée sous les touches."
+        ]
+      },
+      {
+        h2: "Notre méthode de réparation en 4 étapes",
+        bullets: [
+          "1. Diagnostic gratuit — identification précise de la panne avant toute intervention facturée.",
+          "2. Devis clair — un prix communiqué avant réparation, sans surprise à la remise de l'appareil.",
+          "3. Réparation — intervention sur l'écran, la batterie, le clavier ou les composants internes selon le diagnostic.",
+          "4. Tests et restitution — vérification du bon fonctionnement complet avant de vous remettre votre ordinateur."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Combien coûte la réparation d'un ordinateur portable à Abidjan ?",
+        a: "Le prix dépend de la panne (écran, batterie, carte mère) et du modèle de l'appareil. Nous réalisons systématiquement un diagnostic gratuit avant de vous communiquer un devis précis."
+      },
+      {
+        q: "Mon ordinateur portable est tombé dans l'eau, peut-il encore être réparé ?",
+        a: "Dans de nombreux cas, oui, à condition d'agir vite : n'allumez surtout pas l'appareil et apportez-le nous rapidement. Un nettoyage et un diagnostic en urgence permettent souvent de limiter les dégâts et de sauver les composants."
+      },
+      {
+        q: "Réparez-vous toutes les marques d'ordinateurs portables ?",
+        a: "Oui, nous intervenons sur la majorité des marques courantes (HP, Dell, Lenovo, Asus, Apple, etc.), sous réserve de disponibilité des pièces détachées compatibles."
+      },
+      {
+        q: "Combien de temps dure une réparation ?",
+        a: "Pour une panne courante (écran, batterie) avec pièce disponible, la réparation se fait généralement en quelques jours. Les pannes plus complexes de carte mère peuvent demander davantage de temps."
+      },
+      {
+        q: "Pourquoi mon ordinateur portable surchauffe-t-il souvent ?",
+        a: "La chaleur et la poussière du climat ivoirien accélèrent l'encrassement des systèmes de ventilation. Un nettoyage interne régulier et le remplacement de la pâte thermique permettent souvent de résoudre ce problème durablement."
       }
     ]
   }
