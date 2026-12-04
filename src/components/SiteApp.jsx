@@ -944,6 +944,47 @@ export const services = [
         a: "Oui. Basés à Angré Star 14, Abidjan, nous installons et configurons des solutions d'internet par satellite pour des particuliers et des entreprises partout en Côte d'Ivoire, y compris les sites les plus isolés."
       }
     ]
+  },
+  {
+    label: "Récupération de Données",
+    pageTitle: "Récupération de Données Disque Dur à Angré Star 14, Abidjan",
+    href: "/services/recuperation-donnees-disque-dur",
+    icon: HardDrive,
+    desc: "Récupération de fichiers sur disque dur, SSD, clé USB ou carte mémoire endommagés.",
+    image: "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=800&q=80",
+    alt: "recuperation de donnees disque dur abidjan",
+    seoTitle: "Récupération de Données Disque Dur Abidjan | Devis Gratuit",
+    seoDesc: "Disque dur HS, SSD endommagé ou fichiers supprimés à Abidjan ? Nos experts récupèrent vos données en toute confidentialité. Devis gratuit sous 24h !",
+    longDesc: "Une panne de disque dur, une suppression accidentelle ou une attaque par ransomware peut faire disparaître des années de travail en quelques secondes. Spécialiste de la récupération de données à Angré Star 14, Abidjan, Entreprise informatique intervient sur tout type de support pour récupérer vos fichiers, en toute confidentialité, partout en Côte d'Ivoire.",
+    contentIntro: "Disque dur qui cliquète, SSD non détecté, clé USB illisible, fichiers supprimés ou partition effacée par erreur : nous diagnostiquons gratuitement votre support avant toute intervention, pour vous dire honnêtement si vos données sont récupérables et à quel coût, sans mauvaise surprise.",
+    features: [
+      "Diagnostic gratuit et sans engagement — évaluation de votre support avant tout devis, pour connaître vos chances réelles de récupération.",
+      "Tous types de supports — disques durs HDD, SSD, clés USB, cartes mémoire, serveurs RAID et supports endommagés physiquement ou logiquement.",
+      "Confidentialité totale — vos données ne sont jamais consultées au-delà du strict nécessaire à la récupération, avec engagement de discrétion.",
+      "Restitution sécurisée — vos fichiers récupérés vous sont remis sur un support neuf ou via transfert sécurisé, avec vérification de l'intégrité."
+    ],
+    faq: [
+      {
+        q: "Mon disque dur fait un bruit de clic, puis-je encore récupérer mes données ?",
+        a: "Un bruit de clic indique souvent une panne mécanique interne. Il ne faut surtout pas continuer à l'allumer ni tenter une récupération soi-même, au risque d'aggraver les dommages. Apportez-le nous rapidement : plus l'intervention est précoce, meilleures sont les chances de récupération."
+      },
+      {
+        q: "Peut-on récupérer des fichiers supprimés ou une partition formatée par erreur ?",
+        a: "Dans la majorité des cas, oui, à condition de ne plus utiliser le support après l'incident : écrire de nouvelles données dessus risque d'écraser les fichiers encore présents physiquement sur le disque, même après suppression ou formatage."
+      },
+      {
+        q: "Combien coûte une récupération de données ?",
+        a: "Le coût dépend du type de panne (logique ou physique), du support concerné et du volume de données à récupérer. Nous réalisons systématiquement un diagnostic gratuit avant de vous communiquer un devis précis et sans surprise."
+      },
+      {
+        q: "Combien de temps dure une récupération de données ?",
+        a: "Une panne logique (suppression, formatage) se traite généralement en quelques jours. Une panne physique (disque qui clique, composants endommagés) peut demander davantage de temps selon la complexité de l'intervention."
+      },
+      {
+        q: "Mes données récupérées restent-elles confidentielles ?",
+        a: "Oui. Nous nous engageons à ne consulter vos fichiers que dans la stricte mesure nécessaire à leur récupération et à leur vérification, et à ne jamais les divulguer ni les conserver au-delà de la restitution."
+      }
+    ]
   }
 ];
 
