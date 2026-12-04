@@ -961,7 +961,30 @@ export const services = [
       "Diagnostic gratuit et sans engagement — évaluation de votre support avant tout devis, pour connaître vos chances réelles de récupération.",
       "Tous types de supports — disques durs HDD, SSD, clés USB, cartes mémoire, serveurs RAID et supports endommagés physiquement ou logiquement.",
       "Confidentialité totale — vos données ne sont jamais consultées au-delà du strict nécessaire à la récupération, avec engagement de discrétion.",
-      "Restitution sécurisée — vos fichiers récupérés vous sont remis sur un support neuf ou via transfert sécurisé, avec vérification de l'intégrité."
+      "Restitution sécurisée — vos fichiers récupérés vous sont remis sur un support neuf ou via transfert sécurisé, avec vérification de l'intégrité.",
+      "Intervention sur panne logique et physique — suppression accidentelle, formatage, corruption de fichiers, mais aussi composants électroniques ou mécaniques défaillants.",
+      "Accompagnement après récupération — conseils et mise en place d'une sauvegarde pour éviter qu'un tel incident ne se reproduise."
+    ],
+    sections: [
+      {
+        h2: "Quels types de pannes traitons-nous ?",
+        bullets: [
+          "Panne logique — suppression accidentelle, formatage, partition effacée, système de fichiers corrompu : les données existent encore physiquement, il faut les extraire avant qu'elles ne soient écrasées.",
+          "Panne physique — disque qui clique, qui ne démarre plus, chute, exposition à l'eau ou à la chaleur, composants électroniques grillés : une intervention spécialisée est nécessaire, parfois en salle contrôlée.",
+          "Panne de serveur ou de baie RAID — défaillance d'un ou plusieurs disques dans un système RAID d'entreprise, avec reconstruction de l'agencement pour restituer les données.",
+          "Attaque par ransomware — fichiers chiffrés par un logiciel malveillant : nous évaluons les options de restauration selon la variante et vos sauvegardes existantes."
+        ]
+      },
+      {
+        h2: "Comment se déroule une récupération de données chez nous ?",
+        bullets: [
+          "1. Dépôt ou enlèvement du support — vous nous apportez le disque, la clé USB ou le serveur concerné, ou nous intervenons directement dans vos locaux à Abidjan.",
+          "2. Diagnostic gratuit — analyse du support pour identifier le type de panne et évaluer précisément les chances de récupération.",
+          "3. Devis transparent — nous vous communiquons un prix clair avant toute intervention technique, sans surprise à la facturation.",
+          "4. Récupération et vérification — extraction des données puis contrôle de leur intégrité avant restitution.",
+          "5. Restitution sécurisée — remise de vos fichiers sur un support neuf ou via transfert chiffré, avec conseils pour sécuriser vos données à l'avenir."
+        ]
+      }
     ],
     faq: [
       {
@@ -983,6 +1006,18 @@ export const services = [
       {
         q: "Mes données récupérées restent-elles confidentielles ?",
         a: "Oui. Nous nous engageons à ne consulter vos fichiers que dans la stricte mesure nécessaire à leur récupération et à leur vérification, et à ne jamais les divulguer ni les conserver au-delà de la restitution."
+      },
+      {
+        q: "Peut-on récupérer des données sur une baie RAID d'entreprise ?",
+        a: "Oui. La récupération sur RAID est plus complexe car elle nécessite souvent de reconstruire l'agencement exact des disques avant de pouvoir accéder aux données. Nous disposons de l'expertise nécessaire pour intervenir sur les configurations RAID 0, 1, 5 et 10 les plus courantes en entreprise."
+      },
+      {
+        q: "Que faire si mes fichiers ont été chiffrés par un ransomware ?",
+        a: "Ne payez pas la rançon et ne tentez pas de manipulation hasardeuse sur le support : contactez-nous rapidement. Selon la variante du ransomware et l'existence d'une sauvegarde saine, plusieurs options de restauration peuvent être envisagées."
+      },
+      {
+        q: "Puis-je utiliser mon disque normalement en attendant votre intervention ?",
+        a: "Non, c'est fortement déconseillé. Continuer à utiliser un support en panne (surtout en cas de panne logique) risque d'écraser définitivement les données encore présentes. Éteignez l'appareil et apportez-le nous au plus vite pour maximiser les chances de récupération."
       }
     ]
   }
