@@ -61,7 +61,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?auto=format&fit=crop&w=800&q=80", 
     alt: "support informatique abidjan",
     seoTitle: "Support & Dépannage Informatique Abidjan | Intervention",
-    seoDesc: "Panne ou lenteur informatique à Abidjan ? Notre support technique intervient vite, sur site ou à distance. Appelez-nous pour une intervention rapide !",
+    seoDesc: "Panne, lenteur ou besoin d'assistance informatique à Abidjan ? Nos informaticiens interviennent vite, sur site ou à distance. Appelez-nous maintenant !",
     longDesc: "Dans un environnement professionnel connecté, la moindre panne informatique bloque vos collaborateurs et ralentit votre activité. Spécialiste du support technique et helpdesk basé à Angré Star 14, Abidjan, Entreprise informatique assure une assistance réactive et sur-mesure pour les PME, PMI et grands comptes en Côte d'Ivoire.",
     contentIntro: "Notre centre de services informatique (Helpdesk externalisé) s'appuie sur des outils de ticketing certifiés ITIL et des techniciens hautement qualifiés pour résoudre vos incidents le plus rapidement possible — que vos équipes soient au bureau, en télétravail ou sur plusieurs sites.",
     features: [
@@ -102,7 +102,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=800&q=80", 
     alt: "maintenance informatique abidjan",
     seoTitle: "Maintenance Informatique Entreprise Abidjan | Devis Gratuit",
-    seoDesc: "Entretien préventif et dépannage matériel pour entreprises à Abidjan, Côte d'Ivoire. Évitez la panne avant qu'elle n'arrive. Demandez votre devis gratuit !",
+    seoDesc: "Entretien préventif, réparation d'ordinateur et maintenance informatique pour entreprises à Abidjan, Côte d'Ivoire. Évitez la panne. Devis gratuit !",
     longDesc: "Dans un environnement professionnel exigeant, la défaillance d'un serveur ou la panne d'un ordinateur peut paralyser l'ensemble de votre activité en quelques minutes. Spécialiste de la maintenance informatique basé à Angré Star 14, Abidjan, Entreprise informatique assure la pérennité et la disponibilité de vos équipements.",
     contentIntro: "Nos techniciens mobiles interviennent directement dans vos locaux à Abidjan et partout en Côte d'Ivoire pour entretenir votre parc matériel et résoudre vos urgences techniques, avant qu'une simple usure ne se transforme en panne critique.",
     features: [
@@ -184,7 +184,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80", 
     alt: "cybersecurite pme abidjan",
     seoTitle: "Cybersécurité pour Entreprise Abidjan | Audit Gratuit",
-    seoDesc: "Protégez votre entreprise à Abidjan contre les ransomwares : pare-feu, EDR, pentest et conformité ARTCI. Demandez votre audit de sécurité gratuit !",
+    seoDesc: "Notre entreprise de cybersécurité protège votre activité à Abidjan contre les ransomwares : pare-feu, EDR, pentest, conformité ARTCI. Audit gratuit !",
     longDesc: "À l'ère de la numérisation accélérée en Côte d'Ivoire, les cybermenaces sont une réalité quotidienne. Spécialiste de la cybersécurité basé à Angré Star 14, Abidjan, Entreprise informatique déploie des stratégies de défense proactives pour protéger les PME contre le piratage informatique, les ransomwares et le vol d'informations.",
     contentIntro: "Nous combinons pare-feu de nouvelle génération, antivirus EDR et mise en conformité avec les exigences de l'ARTCI pour sécuriser l'ensemble de votre écosystème informatique face aux menaces les plus avancées, y compris les attaques par ransomware.",
     features: [
@@ -849,7 +849,7 @@ export const services = [
     image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
     alt: "serveurs et systemes entreprise cote d'ivoire",
     seoTitle: "Installation Serveurs & Systèmes Entreprise Abidjan | Devis",
-    seoDesc: "Serveurs, virtualisation et sauvegarde pour une infrastructure IT fiable à Abidjan, Côte d'Ivoire. Installation rapide. Demandez votre devis gratuit !",
+    seoDesc: "Serveurs, système informatique et virtualisation pour une infrastructure IT fiable à Abidjan, Côte d'Ivoire. Installation rapide. Devis gratuit !",
     longDesc: "Vos serveurs et systèmes hébergent vos applications, vos données et vos échanges critiques : leur fiabilité conditionne toute votre activité. Spécialiste des serveurs et systèmes à Angré Star 14, Abidjan, Entreprise informatique installe, administre et sécurise votre infrastructure pour les entreprises de Côte d'Ivoire.",
     contentIntro: "Du choix du serveur à sa virtualisation, de la sauvegarde quotidienne à la protection par pare-feu, nous bâtissons une infrastructure de serveurs et systèmes robuste, administrée dans la durée et adaptée à votre budget.",
     features: [
