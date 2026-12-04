@@ -953,8 +953,8 @@ export const services = [
     desc: "Récupération de fichiers sur disque dur, SSD, clé USB ou carte mémoire endommagés.",
     image: "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=800&q=80",
     alt: "recuperation de donnees disque dur abidjan",
-    seoTitle: "Récupération de Données Disque Dur Abidjan | Devis Gratuit",
-    seoDesc: "Disque dur HS, SSD endommagé ou fichiers supprimés à Abidjan ? Nos experts récupèrent vos données en toute confidentialité. Devis gratuit sous 24h !",
+    seoTitle: "Récupération de Données Abidjan | Entreprise informatique",
+    seoDesc: "Perte de fichiers sur disque dur, SSD ou clé USB à Abidjan ? Entreprise informatique récupère vos données en toute confidentialité. Contactez-nous !",
     longDesc: "Une panne de disque dur, une suppression accidentelle ou une attaque par ransomware peut faire disparaître des années de travail en quelques secondes. Spécialiste de la récupération de données à Angré Star 14, Abidjan, Entreprise informatique intervient sur tout type de support pour récupérer vos fichiers, en toute confidentialité, partout en Côte d'Ivoire.",
     contentIntro: "Disque dur qui cliquète, SSD non détecté, clé USB illisible, fichiers supprimés ou partition effacée par erreur : nous diagnostiquons gratuitement votre support avant toute intervention, pour vous dire honnêtement si vos données sont récupérables et à quel coût, sans mauvaise surprise.",
     features: [
