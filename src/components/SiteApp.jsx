@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
+import { renderBoutiquePage, getBoutiqueSeoData } from './BoutiquePages.jsx';
 import { seasonalTheme } from '../lib/seasonalTheme';
 import ChristmasSnow from './christmas/ChristmasSnow';
 import ChristmasBanner from './christmas/ChristmasBanner';
@@ -1291,6 +1292,7 @@ export const articles = [
 
 export const mainNav = [
   { label: "Accueil", href: "/" },
+  { label: "Boutique", href: "/boutique-informatique" },
   { label: "Nos Offres", href: "/abonnements" },
   { label: "Nos services", href: "/services" },
   { label: "L'entreprise", href: "/a-propos" },
@@ -1660,6 +1662,12 @@ export default function App() {
     } else if (pathName === "/abonnements") {
       title = "Contrat Maintenance Informatique PME Abidjan | Abonnement";
       metaDesc = "Abonnement de maintenance et d'infogérance pour PME à Abidjan : supervision, sécurité, support et sauvegarde dans un seul contrat. Devis personnalisé !";
+    } else if (pathName === "/boutique-informatique" || pathName.startsWith("/boutique-informatique/")) {
+      const seo = getBoutiqueSeoData(pathName);
+      if (seo) {
+        title = seo.title;
+        metaDesc = seo.description;
+      }
     }
 
     document.title = title;
@@ -2591,6 +2599,11 @@ export default function App() {
     }
 
 
+
+    if (pathName === "/boutique-informatique" || pathName.startsWith("/boutique-informatique/")) {
+      const boutiquePage = renderBoutiquePage(pathName, setCurrentPath);
+      if (boutiquePage) return boutiquePage;
+    }
 
     return (
       <div className="py-24 text-center min-h-[50vh] flex flex-col items-center justify-center px-4">

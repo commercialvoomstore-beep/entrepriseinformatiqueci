@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#fff"/>
+  <rect x="60" y="100" width="280" height="200" rx="20" fill="#DA291C"/>
+  <text x="200" y="185" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="28" fill="#fff">FortiGate</text><text x="200" y="230" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="36" fill="#FFB8B4">71F</text>
+</svg>

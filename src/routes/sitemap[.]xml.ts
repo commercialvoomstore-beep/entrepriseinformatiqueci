@@ -4,6 +4,8 @@ import type {} from "@tanstack/react-start";
 import { services, articles } from "../components/SiteApp.jsx";
 // @ts-expect-error - JS source file without types
 import { extraServices } from "../components/extraServices.js";
+// @ts-expect-error - JS source file without types
+import { BOUTIQUE_PRODUCTS, BOUTIQUE_CATEGORIES } from "../components/boutiqueData.js";
 
 const BASE_URL = "https://www.entrepriseinformatique.ci";
 
@@ -35,6 +37,17 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
           ...(articles as Array<{ href: string }>).map((a) => ({
             path: a.href,
+            changefreq: "weekly" as const,
+            priority: "0.7",
+          })),
+          { path: "/boutique-informatique", changefreq: "weekly" as const, priority: "0.9" },
+          ...(BOUTIQUE_CATEGORIES as Array<{ slug: string }>).map((c) => ({
+            path: `/boutique-informatique/${c.slug}`,
+            changefreq: "weekly" as const,
+            priority: "0.8",
+          })),
+          ...(BOUTIQUE_PRODUCTS as Array<{ slug: string; category: string }>).map((p) => ({
+            path: `/boutique-informatique/${p.category}/${p.slug}`,
             changefreq: "weekly" as const,
             priority: "0.7",
           })),
