@@ -1,15 +1,20 @@
 import React, { useState, useEffect } from 'react';
-import { 
-  Menu, X, ChevronRight, CheckCircle2, Shield, Monitor, 
-  Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin, 
-  MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw, 
+import {
+  Menu, X, ChevronRight, CheckCircle2, Shield, Monitor,
+  Server, Cloud, Wrench, Phone, ArrowRight, Mail, MapPin,
+  MessageCircle, Video, PhoneCall, Code, Brain, RefreshCw,
   Database, HardDrive, Briefcase, Star, Zap, ShieldCheck,
   Activity, Search, Award, Users, Check, Target, Camera, Waypoints,
-  Fingerprint, Siren, Flame, Cpu, SatelliteDish, Laptop, Package, Tag
+  Fingerprint, Siren, Flame, Cpu, SatelliteDish, Laptop, Package, Tag,
+  Snowflake
 } from 'lucide-react';
 import logoEi from '../assets/ei.png';
 import { extraServices, serviceCategories, categoryHrefs, getSubServiceCrumb } from './extraServices.js';
 import { renderBoutiquePage, getBoutiqueSeoData } from './BoutiquePages.jsx';
+import { seasonalTheme } from '../lib/seasonalTheme';
+import ChristmasSnow from './christmas/ChristmasSnow';
+import ChristmasBanner from './christmas/ChristmasBanner';
+import ChristmasLogo from './christmas/ChristmasLogo';
 
 export const services = [
   { 
@@ -1721,6 +1726,8 @@ export default function App() {
             </div>
           </div>
 
+          {seasonalTheme.enabled && <ChristmasBanner navigate={setCurrentPath} />}
+
           <div className="py-16 sm:py-20 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6">
               <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -2624,27 +2631,34 @@ export default function App() {
         }
       `}</style>
       <div className="fixed top-0 left-0 right-0 z-[60] bg-slate-900 text-white text-[15px] sm:text-sm py-3 px-4 sm:px-6">
-        <div className="max-w-7xl mx-auto flex items-center justify-center sm:justify-end gap-4 sm:gap-6">
-          <a 
-            href="tel:+2250501667171" 
-            className="inline-flex items-center font-medium hover:text-red-400 transition-colors"
+        <div className="max-w-7xl mx-auto flex items-center justify-center md:justify-between gap-4 sm:gap-6">
+          {seasonalTheme.enabled && (
+            <span className="hidden md:flex items-center gap-2 text-amber-300 font-medium truncate">
+              <Snowflake className="w-4 h-4 shrink-0 animate-pulse" />
+              <span className="truncate">{seasonalTheme.topBarMessage}</span>
+            </span>
+          )}
+          <a
+            href="tel:+2250501667171"
+            className="inline-flex items-center font-medium hover:text-red-400 transition-colors shrink-0"
             aria-label="Appeler +225 05 01 66 7171"
           >
             <Phone className="w-3.5 h-3.5 mr-1.5 sm:w-4 sm:h-4 sm:mr-2 shrink-0" /> +225 05 01 66 7171
           </a>
         </div>
       </div>
+      <ChristmasSnow enabled={seasonalTheme.enabled && seasonalTheme.snowEffect} />
       <header className="fixed top-10 sm:top-11 lg:top-12 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative" onMouseLeave={() => { setIsServicesMenuOpen(false); setHoveredCategory(null); }}>
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 h-24 sm:h-28 lg:h-32 lg:flex lg:justify-between">
             <div className="flex items-center shrink-0 cursor-pointer group" onClick={() => setCurrentPath("/")}>
-              <img
+              <ChristmasLogo
                 src={logoEi}
                 alt="Entreprise informatique"
                 className="h-16 sm:h-20 lg:h-24 w-auto mr-2 sm:mr-3 shrink-0 rounded-lg shadow-sm bg-white p-1 object-contain group-hover:scale-105 transition-transform duration-300"
                 width="512"
                 height="512"
-
+                enabled={seasonalTheme.enabled && seasonalTheme.christmasLogo}
               />
               <span className="shrink-0 leading-tight text-[13px] min-[380px]:text-base sm:text-base lg:text-base xl:text-xl font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Entreprise<span className="text-red-600"> informatique</span></span>
             </div>
@@ -2933,13 +2947,13 @@ export default function App() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
             <div className="space-y-6">
               <div className="flex items-center">
-                <img
+                <ChristmasLogo
                   src={logoEi}
                   alt="Entreprise informatique"
                   className="h-16 sm:h-20 w-auto mr-3 rounded-lg shadow-sm bg-white p-1 object-contain"
                   width="512"
                   height="512"
-
+                  enabled={seasonalTheme.enabled && seasonalTheme.christmasLogo}
                 />
                 <span className="text-xl font-extrabold tracking-tight text-white">Entreprise<span className="text-red-600"> informatique</span></span>
               </div>
@@ -2974,7 +2988,12 @@ export default function App() {
             </div>
           </div>
           
-          <div className="border-t border-slate-800/50 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-medium space-y-4 sm:space-y-0 text-center sm:text-left">
+          {seasonalTheme.enabled && (
+            <div className="border-t border-slate-800/50 pt-6 mb-6 text-center">
+              <p className="text-sm text-amber-300 font-semibold">🎄 Toute l'équipe Entreprise informatique vous souhaite de joyeuses fêtes depuis Angré Star 14, Abidjan !</p>
+            </div>
+          )}
+          <div className={`${seasonalTheme.enabled ? '' : 'border-t border-slate-800/50 pt-8'} flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-medium space-y-4 sm:space-y-0 text-center sm:text-left`}>
             <p>&copy; {new Date().getFullYear()} Entreprise informatique. Tous droits réservés. Angré Star 14, Abidjan.</p>
           </div>
         </div>
