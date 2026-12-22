@@ -2,6 +2,8 @@
 import { services, articles } from "../components/SiteApp.jsx";
 // @ts-expect-error - JS source file without types
 import { extraServices } from "../components/extraServices.js";
+// @ts-expect-error - JSX source file without types
+import { getBoutiqueSeoData } from "../components/BoutiquePages.jsx";
 
 export const BASE_URL = "https://www.entrepriseinformatique.ci";
 
@@ -94,6 +96,13 @@ export function getPageSeo(pathname: string): PageSeo {
     };
   }
 
+  if (path === "/boutique-informatique" || path.startsWith("/boutique-informatique/")) {
+    const seo = getBoutiqueSeoData(path);
+    if (seo) {
+      return { title: seo.title, description: seo.description, type: "website" };
+    }
+  }
+
   return {
     title: "Page Introuvable Abidjan, Côte d'Ivoire",
     description:
@@ -104,6 +113,9 @@ export function getPageSeo(pathname: string): PageSeo {
 
 export function isKnownPath(pathname: string): boolean {
   const path = pathname.replace(/\/+$/, "") || "/";
+  if (path === "/boutique-informatique" || path.startsWith("/boutique-informatique/")) {
+    return getBoutiqueSeoData(path) !== null;
+  }
   return (
     Boolean(STATIC_PAGES[path]) ||
     serviceList.some((s) => s.href === path) ||

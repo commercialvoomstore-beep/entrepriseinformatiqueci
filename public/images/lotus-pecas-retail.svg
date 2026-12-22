@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#fff"/>
+  <rect x="80" y="100" width="240" height="200" rx="20" fill="#16A34A"/>
+  <text x="200" y="175" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="28" fill="#fff">Lotus Pecas</text><text x="200" y="220" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="30" fill="#fff">Retail</text><text x="200" y="265" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="22" fill="#BBF7D0">Commerce</text>
+</svg>
