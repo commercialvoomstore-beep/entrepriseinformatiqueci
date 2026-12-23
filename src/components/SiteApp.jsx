@@ -333,10 +333,19 @@ const AuditSection = ({ navigate }) => {
   );
 };
 
+// useSearchParams() makes everything up to the nearest <Suspense> render only in
+// the browser, so it lives alone here: the rest of the page stays in the server
+// HTML that search engines and AI crawlers read.
+function QueryWatcher({ onChange }) {
+  const searchParams = useSearchParams();
+  useEffect(() => { onChange(searchParams.toString()); }, [searchParams, onChange]);
+  return null;
+}
+
 export default function App() {
   const router = useRouter();
   const pathName = usePathname();
-  const searchParams = useSearchParams();
+  const [query, setQuery] = useState("");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesMenuOpen, setIsServicesMenuOpen] = useState(false);
   const [hoveredCategory, setHoveredCategory] = useState(null);
@@ -353,7 +362,7 @@ export default function App() {
     window.scrollTo(0, 0);
   }, [pathName]);
 
-  const currentPath = searchParams.toString() ? `${pathName}?${searchParams.toString()}` : pathName;
+  const currentPath = query ? `${pathName}?${query}` : pathName;
 
   const handleWhatsAppClick = () => {
     window.open("https://wa.me/2250501667171?text=Bonjour,%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services.", "_blank");
@@ -781,7 +790,7 @@ export default function App() {
         const [isSubmitted, setIsSubmitted] = useState(false);
         const [isSending, setIsSending] = useState(false);
         const [errorMsg, setErrorMsg] = useState('');
-        const defaultSubject = searchParams.get('subject') || "Demande d'information générale";
+        const defaultSubject = new URLSearchParams(query).get('subject') || "Demande d'information générale";
         const [formData, setFormData] = useState({
           firstName: '',
           lastName: '',
@@ -1266,6 +1275,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-red-200 selection:text-red-950 overflow-x-hidden">
+      <Suspense fallback={null}><QueryWatcher onChange={setQuery} /></Suspense>
       <style>{`
         @keyframes marquee {
           0% { transform: translateX(0%); }
