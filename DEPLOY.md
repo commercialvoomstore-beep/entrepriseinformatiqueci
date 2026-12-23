@@ -43,6 +43,15 @@ Chaque push sur la branche surveillée déclenche automatiquement un nouveau
 build + déploiement dans Coolify (webhook Git standard), sans configuration
 supplémentaire.
 
+## 5. Healthcheck Coolify
+
+L'image inclut `curl`, requis par le healthcheck par défaut de Coolify
+(`GET http://localhost:3000/`). Vous pouvez donc activer le healthcheck dans
+les réglages du service sans configuration supplémentaire — Coolify
+détectera correctement un conteneur bloqué ou planté, et annulera un
+déploiement défaillant au lieu de laisser passer un conteneur qui ne répond
+plus.
+
 ## Notes techniques
 
 - Le build (`bun run build`) produit une sortie Next.js `standalone` : le

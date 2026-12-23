@@ -25,6 +25,11 @@ FROM base AS runner
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
 
+# curl is required for Coolify's (and most PaaS') container healthcheck,
+# which runs `curl`/`wget` against the app from inside the container — the
+# base bun:alpine image doesn't ship it.
+RUN apk add --no-cache curl
+
 RUN addgroup --system --gid 1001 nodejs \
   && adduser --system --uid 1001 nextjs
 
