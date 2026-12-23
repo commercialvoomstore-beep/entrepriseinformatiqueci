@@ -66,6 +66,12 @@ celui de la boîte dans Microsoft 365. Sans ces variables, le site fonctionne
 mais le formulaire renvoie une erreur au visiteur. Les anciennes variables
 `SMTP_*` ne sont plus lues.
 
+Si `contact@entrepriseinformatique.ci` est un **alias** d'une autre boîte,
+mettez l'adresse **principale** de cette boîte dans `MS_SENDER` et dans le
+filtre `PrimarySmtpAddress` ci-dessus. Pour classer les demandes du site,
+créez dans Outlook une règle « l'objet contient `[Entreprise informatique]` »
+→ déplacer dans un dossier ou appliquer une catégorie.
+
 ## 3. Domaine
 
 Pointez votre domaine `www.entrepriseinformatique.ci` vers le service Coolify
