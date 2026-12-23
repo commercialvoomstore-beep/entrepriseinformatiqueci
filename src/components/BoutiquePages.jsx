@@ -4,9 +4,43 @@ import React from 'react';
 import { ChevronRight, CheckCircle2, ShoppingCart, Tag, Star, Package, ArrowRight, MessageCircle } from 'lucide-react';
 import { BOUTIQUE_PRODUCTS, BOUTIQUE_CATEGORIES, getProductsForCategory, getProductBySlug, getCategoryBySlug, getBoutiqueSeoData } from './boutiqueData.js';
 
+import { getShopContent } from './boutiqueContent.js';
+
 export { getBoutiqueSeoData };
 
 const WHATSAPP = "https://wa.me/2250501667171";
+
+function ShopText({ categorySlug }) {
+  const content = getShopContent(categorySlug);
+  if (!content) return null;
+
+  return (
+    <section className="border-t border-slate-200 py-12 sm:py-16">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6">
+        <h2 className="text-2xl font-extrabold text-slate-900 mb-4">{content.heading}</h2>
+        <p className="text-slate-600 leading-relaxed mb-8">{content.intro}</p>
+
+        <h3 className="text-lg font-extrabold text-slate-900 mb-3">Tarifs</h3>
+        <ul className="divide-y divide-slate-200 border-y border-slate-200 mb-10">
+          {content.prices.map(item => (
+            <li key={item.name} className="flex justify-between gap-4 py-2 text-sm">
+              <span className="text-slate-700">{item.name}</span>
+              <span className="font-bold text-slate-900 text-right shrink-0">{item.price}</span>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className="text-lg font-extrabold text-slate-900 mb-3">Questions fréquentes</h3>
+        {content.faq.map(item => (
+          <div key={item.q} className="mb-5">
+            <h4 className="font-bold text-slate-900 mb-1">{item.q}</h4>
+            <p className="text-slate-600 text-sm leading-relaxed">{item.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 function BoutiqueHub({ navigate }) {
   return (
@@ -91,6 +125,8 @@ function BoutiqueHub({ navigate }) {
         })}
       </div>
 
+      <ShopText />
+
       <section className="bg-red-50 border-t border-red-100 py-12 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">Besoin d'un devis personnalisé ?</h2>
@@ -174,6 +210,8 @@ function BoutiqueCategory({ categorySlug, navigate }) {
           ))}
         </div>
       </div>
+
+      <ShopText categorySlug={categorySlug} />
 
       <section className="bg-red-50 border-t border-red-100 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
