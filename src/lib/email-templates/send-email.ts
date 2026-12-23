@@ -1,5 +1,6 @@
 import * as React from 'react'
 import { render } from '@react-email/render'
+import { LOGO_CONTENT_ID, LOGO_PNG_BASE64 } from './logo'
 import { TEMPLATES } from './registry'
 
 // Server-only: reads MS_* env vars. Never import from client components.
@@ -106,6 +107,16 @@ export async function sendTemplateEmail(
           subject,
           body: { contentType: 'HTML', content: html },
           toRecipients: [{ emailAddress: { address: recipient } }],
+          attachments: [
+            {
+              '@odata.type': '#microsoft.graph.fileAttachment',
+              name: 'logo.png',
+              contentType: 'image/png',
+              contentBytes: LOGO_PNG_BASE64,
+              contentId: LOGO_CONTENT_ID,
+              isInline: true,
+            },
+          ],
           ...(options.replyTo ? { replyTo: [{ emailAddress: { address: options.replyTo } }] } : {}),
         },
       }),
