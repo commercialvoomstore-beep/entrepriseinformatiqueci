@@ -17,7 +17,7 @@ dist-ssr
 out/
 next-env.d.ts
 
-# Environment variables (SMTP credentials, etc.)
+# Environment variables (mail credentials, etc.)
 .env
 .env.local
 .env.*.local

@@ -13,23 +13,58 @@ prête à être déployée comme n'importe quel service Docker dans Coolify.
    `oven/bun:1-alpine`).
 3. Port exposé : **3000** (défini par `EXPOSE 3000` dans le Dockerfile).
 
-## 2. Variables d'environnement
+## 2. Envoi des e-mails (Microsoft 365)
 
-Le formulaire de contact envoie ses e-mails via SMTP (voir
-`src/lib/email-templates/send-email.ts`). Renseignez dans Coolify :
+Le formulaire de contact envoie ses e-mails avec l'API Microsoft Graph (voir
+`src/lib/email-templates/send-email.ts`). Un administrateur Microsoft 365 doit
+faire la configuration une seule fois.
 
-| Variable    | Exemple                        | Obligatoire |
-|-------------|---------------------------------|-------------|
-| `SMTP_HOST` | `smtp.votre-fournisseur.com`    | Oui |
-| `SMTP_PORT` | `587`                           | Oui |
-| `SMTP_USER` | `contact@entrepriseinformatique.ci` | Oui |
-| `SMTP_PASS` | (mot de passe / clé API SMTP)   | Oui |
-| `SMTP_FROM` | `Entreprise informatique <noreply@entrepriseinformatique.ci>` | Non (valeur par défaut déjà correcte) |
+### a. Créer l'application dans Microsoft Entra
 
-Sans ces variables, le site fonctionne normalement mais le formulaire de
-contact renverra une erreur claire au visiteur plutôt que de planter.
+1. https://entra.microsoft.com → **Inscriptions d'applications** → **Nouvelle
+   inscription** (ex. « Site web - formulaire de contact », locataire unique,
+   sans URI de redirection).
+2. Sur la page **Vue d'ensemble**, notez l'**ID d'application (client)** et
+   l'**ID de l'annuaire (locataire)**.
+3. **Certificats et secrets** → **Nouveau secret client**. Copiez la **Valeur**
+   (pas l'ID du secret) : elle n'est affichée qu'une fois. Notez sa date
+   d'expiration : après cette date le formulaire n'envoie plus rien.
 
-Voir `.env.example` pour la liste complète.
+### b. Autoriser l'envoi depuis la seule boîte du site
+
+La permission `Mail.Send` accordée dans Entra permet à l'application d'envoyer
+au nom de **toutes** les boîtes du locataire. Pour la limiter à une boîte,
+n'ajoutez **aucune** permission dans Entra et attribuez le droit dans Exchange
+Online (PowerShell). L'« ID d'objet » demandé est celui visible dans
+**Applications d'entreprise** (et non dans Inscriptions d'applications).
+
+```powershell
+Install-Module ExchangeOnlineManagement -Scope CurrentUser
+Connect-ExchangeOnline
+
+New-ServicePrincipal -AppId "<ID client>" -ObjectId "<ID objet (Applications d'entreprise)>" -DisplayName "Site web contact"
+New-ManagementScope -Name "Boite contact du site" -RecipientRestrictionFilter "PrimarySmtpAddress -eq 'contact@entrepriseinformatique.ci'"
+New-ManagementRoleAssignment -App "<ID client>" -Role "Application Mail.Send" -CustomResourceScope "Boite contact du site"
+
+# Vérification : InScope doit valoir True
+Test-ServicePrincipalAuthorization -Identity "<ID client>" -Resource contact@entrepriseinformatique.ci
+```
+
+La prise en compte peut prendre de 30 minutes à 2 heures.
+
+### c. Variables à renseigner dans Coolify (runtime uniquement)
+
+| Variable           | Valeur |
+|--------------------|--------|
+| `MS_TENANT_ID`     | ID de l'annuaire (locataire) |
+| `MS_CLIENT_ID`     | ID d'application (client) |
+| `MS_CLIENT_SECRET` | Valeur du secret client |
+| `MS_SENDER`        | `contact@entrepriseinformatique.ci` |
+
+`MS_SENDER` peut être une boîte partagée. Le nom affiché aux destinataires est
+celui de la boîte dans Microsoft 365. Sans ces variables, le site fonctionne
+mais le formulaire renvoie une erreur au visiteur. Les anciennes variables
+`SMTP_*` ne sont plus lues.
 
 ## 3. Domaine
 

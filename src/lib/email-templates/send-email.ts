@@ -1,18 +1,12 @@
 import * as React from 'react'
 import { render } from '@react-email/render'
-import nodemailer from 'nodemailer'
 import { TEMPLATES } from './registry'
 
-// Server-only: reads SMTP_* env vars. Never import from client components.
+// Server-only: reads MS_* env vars. Never import from client components.
 //
-// Replaces the Lovable-managed email API (@lovable.dev/email-js), which only
-// works when the site is hosted through Lovable. This project is deployed
-// standalone (Coolify / self-hosted VPS), so emails go out over plain SMTP
-// instead — point SMTP_HOST/PORT/USER/PASS at any provider (your hosting's
-// own mailbox, Brevo, Mailgun, Resend's SMTP endpoint, etc).
-
-const SITE_NAME = 'Entreprise informatique'
-const FROM_DOMAIN = 'entrepriseinformatique.ci'
+// Sends through Microsoft Graph with app-only OAuth (client credentials), since
+// the domain's mail is hosted on Microsoft 365. See DEPLOY.md for the Entra and
+// Exchange setup.
 
 export type SendTemplateEmailResult =
   | { sent: true }
@@ -20,39 +14,61 @@ export type SendTemplateEmailResult =
 
 export interface SendTemplateEmailOptions {
   templateData?: Record<string, any>
-  /** Dedupes retries of the same logical send; unused by the SMTP transport, kept for API compatibility. */
+  /** Unused by Graph, kept for API compatibility. */
   idempotencyKey?: string
   replyTo?: string
 }
 
-let cachedTransporter: ReturnType<typeof nodemailer.createTransport> | undefined
+const TIMEOUT_MS = 15_000
 
-function getTransporter() {
-  if (cachedTransporter) return cachedTransporter
+let cachedToken: { value: string; expiresAt: number } | undefined
 
-  const host = process.env['SMTP_HOST']
-  const port = Number(process.env['SMTP_PORT'] ?? 587)
-  const user = process.env['SMTP_USER']
-  const pass = process.env['SMTP_PASS']
+function getConfig() {
+  const tenantId = process.env['MS_TENANT_ID']
+  const clientId = process.env['MS_CLIENT_ID']
+  const clientSecret = process.env['MS_CLIENT_SECRET']
+  const sender = process.env['MS_SENDER']
 
-  if (!host || !user || !pass) {
+  if (!tenantId || !clientId || !clientSecret || !sender) {
     throw new Error(
-      'SMTP is not configured (SMTP_HOST, SMTP_USER, SMTP_PASS are required). ' +
-        'Set these environment variables to enable the contact form emails.',
+      'Microsoft Graph is not configured (MS_TENANT_ID, MS_CLIENT_ID, MS_CLIENT_SECRET ' +
+        'and MS_SENDER are required to send the contact form emails).',
     )
   }
+  return { tenantId, clientId, clientSecret, sender }
+}
 
-  cachedTransporter = nodemailer.createTransport({
-    host,
-    port,
-    secure: port === 465,
-    auth: { user, pass },
-  })
-  return cachedTransporter
+async function getAccessToken({ tenantId, clientId, clientSecret }: ReturnType<typeof getConfig>) {
+  if (cachedToken && Date.now() < cachedToken.expiresAt) return cachedToken.value
+
+  const response = await fetch(
+    `https://login.microsoftonline.com/${encodeURIComponent(tenantId)}/oauth2/v2.0/token`,
+    {
+      method: 'POST',
+      body: new URLSearchParams({
+        client_id: clientId,
+        client_secret: clientSecret,
+        scope: 'https://graph.microsoft.com/.default',
+        grant_type: 'client_credentials',
+      }),
+      cache: 'no-store',
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    },
+  )
+  if (!response.ok) {
+    throw new Error(`Microsoft token request failed (${response.status}): ${await response.text()}`)
+  }
+
+  const data = (await response.json()) as { access_token: string; expires_in: number }
+  cachedToken = {
+    value: data.access_token,
+    expiresAt: Date.now() + (data.expires_in - 60) * 1000,
+  }
+  return cachedToken.value
 }
 
 /**
- * Renders a registered React Email template and sends it over SMTP.
+ * Renders a registered React Email template and sends it through Microsoft Graph.
  */
 export async function sendTemplateEmail(
   templateName: string,
@@ -74,21 +90,32 @@ export async function sendTemplateEmail(
   }
 
   const templateData = options.templateData ?? {}
-  const element = React.createElement(template.component, templateData)
-  const html = await render(element)
-  const text = await render(element, { plainText: true })
+  const html = await render(React.createElement(template.component, templateData))
   const subject =
     typeof template.subject === 'function' ? template.subject(templateData) : template.subject
 
-  const transporter = getTransporter()
-  await transporter.sendMail({
-    to: recipient,
-    from: `${SITE_NAME} <${process.env['SMTP_FROM'] ?? `noreply@${FROM_DOMAIN}`}>`,
-    subject,
-    html,
-    text,
-    ...(options.replyTo ? { replyTo: options.replyTo } : {}),
-  })
+  const config = getConfig()
+  const token = await getAccessToken(config)
+  const response = await fetch(
+    `https://graph.microsoft.com/v1.0/users/${encodeURIComponent(config.sender)}/sendMail`,
+    {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: {
+          subject,
+          body: { contentType: 'HTML', content: html },
+          toRecipients: [{ emailAddress: { address: recipient } }],
+          ...(options.replyTo ? { replyTo: [{ emailAddress: { address: options.replyTo } }] } : {}),
+        },
+      }),
+      cache: 'no-store',
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    },
+  )
+  if (!response.ok) {
+    throw new Error(`Microsoft Graph sendMail failed (${response.status}): ${await response.text()}`)
+  }
 
   return { sent: true }
 }
