@@ -10,15 +10,17 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-.output
-.vinxi
-.tanstack/**
-.nitro
 *.local
 
-# Wrangler / Cloudflare
-.wrangler/
-.dev.vars
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Environment variables (SMTP credentials, etc.)
+.env
+.env.local
+.env.*.local
 
 # Editor directories and files
 .vscode/*

@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 
 export default function ChristmasLogo({ src, alt, className = '', width, height, enabled = true, hatSize = 'w-7 h-7 sm:w-9 sm:h-9' }) {
