@@ -1,18 +1,18 @@
 import * as React from 'react'
 import { render } from '@react-email/render'
-import { EmailAPIError, sendLovableEmail } from '@lovable.dev/email-js'
+import nodemailer from 'nodemailer'
 import { TEMPLATES } from './registry'
 
-// Server-only: reads LOVABLE_API_KEY. Never import from client components.
+// Server-only: reads SMTP_* env vars. Never import from client components.
+//
+// Replaces the Lovable-managed email API (@lovable.dev/email-js), which only
+// works when the site is hosted through Lovable. This project is deployed
+// standalone (Coolify / self-hosted VPS), so emails go out over plain SMTP
+// instead — point SMTP_HOST/PORT/USER/PASS at any provider (your hosting's
+// own mailbox, Brevo, Mailgun, Resend's SMTP endpoint, etc).
 
-// Configuration baked in at scaffold time
-const SITE_NAME = "Entreprise informatique"
-// SENDER_DOMAIN is the verified sender subdomain FQDN (e.g., "notify.example.com").
-// It MUST match the subdomain delegated to Lovable's nameservers. NEVER use the root domain.
-const SENDER_DOMAIN = "notify.entrepriseinformatique.ci"
-// FROM_DOMAIN is the domain shown in the From: header (e.g., "example.com").
-// Can be the root domain when display_from_root is enabled — this is cosmetic only.
-const FROM_DOMAIN = "entrepriseinformatique.ci"
+const SITE_NAME = 'Entreprise informatique'
+const FROM_DOMAIN = 'entrepriseinformatique.ci'
 
 export type SendTemplateEmailResult =
   | { sent: true }
@@ -20,32 +20,49 @@ export type SendTemplateEmailResult =
 
 export interface SendTemplateEmailOptions {
   templateData?: Record<string, any>
-  /** Dedupes retries of the same logical send; defaults to a random UUID (no dedupe). */
+  /** Dedupes retries of the same logical send; unused by the SMTP transport, kept for API compatibility. */
   idempotencyKey?: string
   replyTo?: string
 }
 
+let cachedTransporter: ReturnType<typeof nodemailer.createTransport> | undefined
+
+function getTransporter() {
+  if (cachedTransporter) return cachedTransporter
+
+  const host = process.env['SMTP_HOST']
+  const port = Number(process.env['SMTP_PORT'] ?? 587)
+  const user = process.env['SMTP_USER']
+  const pass = process.env['SMTP_PASS']
+
+  if (!host || !user || !pass) {
+    throw new Error(
+      'SMTP is not configured (SMTP_HOST, SMTP_USER, SMTP_PASS are required). ' +
+        'Set these environment variables to enable the contact form emails.',
+    )
+  }
+
+  cachedTransporter = nodemailer.createTransport({
+    host,
+    port,
+    secure: port === 465,
+    auth: { user, pass },
+  })
+  return cachedTransporter
+}
+
 /**
- * Renders a registered template and sends it through Lovable's managed email
- * API. Suppression, retries, and rate limits are enforced by Lovable
- * server-side. A suppressed recipient is an expected outcome
- * ({ sent: false }); any other failure throws — EmailAPIError exposes
- * .code and .status for branching.
+ * Renders a registered React Email template and sends it over SMTP.
  */
 export async function sendTemplateEmail(
   templateName: string,
   to: string,
-  options: SendTemplateEmailOptions = {}
+  options: SendTemplateEmailOptions = {},
 ): Promise<SendTemplateEmailResult> {
-  const apiKey = process.env['LOVABLE_API_KEY']
-  if (!apiKey) {
-    throw new Error('LOVABLE_API_KEY is not configured')
-  }
-
   const template = TEMPLATES[templateName]
   if (!template) {
     throw new Error(
-      `Template '${templateName}' not found. Available: ${Object.keys(TEMPLATES).join(', ')}`
+      `Template '${templateName}' not found. Available: ${Object.keys(TEMPLATES).join(', ')}`,
     )
   }
 
@@ -61,32 +78,17 @@ export async function sendTemplateEmail(
   const html = await render(element)
   const text = await render(element, { plainText: true })
   const subject =
-    typeof template.subject === 'function'
-      ? template.subject(templateData)
-      : template.subject
+    typeof template.subject === 'function' ? template.subject(templateData) : template.subject
 
-  try {
-    await sendLovableEmail(
-      {
-        to: recipient,
-        from: `${SITE_NAME} <noreply@${FROM_DOMAIN}>`,
-        sender_domain: SENDER_DOMAIN,
-        subject,
-        html,
-        text,
-        purpose: 'transactional',
-        label: templateName,
-        idempotency_key: options.idempotencyKey || crypto.randomUUID(),
-        ...(options.replyTo ? { reply_to: options.replyTo } : {}),
-      },
-      { apiKey, sendUrl: process.env['LOVABLE_SEND_URL'] }
-    )
-  } catch (error) {
-    if (error instanceof EmailAPIError && error.code === 'recipient_suppressed') {
-      return { sent: false, reason: 'recipient_suppressed' }
-    }
-    throw error
-  }
+  const transporter = getTransporter()
+  await transporter.sendMail({
+    to: recipient,
+    from: `${SITE_NAME} <${process.env['SMTP_FROM'] ?? `noreply@${FROM_DOMAIN}`}>`,
+    subject,
+    html,
+    text,
+    ...(options.replyTo ? { replyTo: options.replyTo } : {}),
+  })
 
   return { sent: true }
 }

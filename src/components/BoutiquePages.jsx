@@ -1,6 +1,10 @@
-import React, { useState } from 'react';
+'use client';
+
+import React from 'react';
 import { ChevronRight, CheckCircle2, ShoppingCart, Tag, Star, Package, ArrowRight, MessageCircle } from 'lucide-react';
-import { BOUTIQUE_PRODUCTS, BOUTIQUE_CATEGORIES, getProductsForCategory, getProductBySlug, getCategoryBySlug } from './boutiqueData.js';
+import { BOUTIQUE_PRODUCTS, BOUTIQUE_CATEGORIES, getProductsForCategory, getProductBySlug, getCategoryBySlug, getBoutiqueSeoData } from './boutiqueData.js';
+
+export { getBoutiqueSeoData };
 
 const WHATSAPP = "https://wa.me/2250501667171";
 
@@ -318,41 +322,6 @@ export function renderBoutiquePage(pathName, navigate) {
 
   if (categorySlug) {
     return <BoutiqueCategory categorySlug={categorySlug} navigate={navigate} />;
-  }
-
-  return null;
-}
-
-export function getBoutiqueSeoData(pathName) {
-  if (pathName === "/boutique-informatique") {
-    return {
-      title: "Boutique Licences & Logiciels Abidjan | Prix dès 29 000 F CFA",
-      description: "Achetez vos licences Windows, Office, Microsoft 365, Autodesk, Fortinet et logiciels de caisse à Abidjan. Prix compétitifs, activation immédiate."
-    };
-  }
-
-  const parts = pathName.replace("/boutique-informatique/", "").split("/");
-  const categorySlug = parts[0];
-  const productSlug = parts[1];
-
-  if (productSlug) {
-    const product = getProductBySlug(productSlug);
-    if (product) {
-      return {
-        title: `${product.name} - ${product.price} F CFA | Abidjan`,
-        description: product.description
-      };
-    }
-  }
-
-  if (categorySlug) {
-    const category = getCategoryBySlug(categorySlug);
-    if (category) {
-      return {
-        title: category.metaTitle,
-        description: category.metaDescription
-      };
-    }
   }
 
   return null;

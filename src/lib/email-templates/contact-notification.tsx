@@ -62,7 +62,7 @@ export const template = {
   previewData: {
     firstName: 'Jean',
     lastName: 'Kouassi',
-    company: 'Voomnet',
+    company: 'Acme SARL',
     email: 'jean@example.com',
     subject: 'Infogérance',
     message: 'Bonjour, je souhaite un audit informatique pour 25 postes.',

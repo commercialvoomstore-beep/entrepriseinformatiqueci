@@ -99,3 +99,38 @@ export function getProductBySlug(slug) {
 export function getCategoryBySlug(slug) {
   return BOUTIQUE_CATEGORIES.find(c => c.slug === slug);
 }
+
+export function getBoutiqueSeoData(pathName) {
+  if (pathName === "/boutique-informatique") {
+    return {
+      title: "Boutique Licences & Logiciels Abidjan | Prix dès 29 000 F CFA",
+      description: "Achetez vos licences Windows, Office, Microsoft 365, Autodesk, Fortinet et logiciels de caisse à Abidjan. Prix compétitifs, activation immédiate."
+    };
+  }
+
+  const parts = pathName.replace("/boutique-informatique/", "").split("/");
+  const categorySlug = parts[0];
+  const productSlug = parts[1];
+
+  if (productSlug) {
+    const product = getProductBySlug(productSlug);
+    if (product) {
+      return {
+        title: `${product.name} - ${product.price} F CFA | Abidjan`,
+        description: product.description
+      };
+    }
+  }
+
+  if (categorySlug) {
+    const category = getCategoryBySlug(categorySlug);
+    if (category) {
+      return {
+        title: category.metaTitle,
+        description: category.metaDescription
+      };
+    }
+  }
+
+  return null;
+}

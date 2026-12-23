@@ -16,6 +16,5 @@ Allow: /
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /lovable/
 
 Sitemap: https://www.entrepriseinformatique.ci/sitemap.xml

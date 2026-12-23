@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useEffect, useState } from 'react';
 import { seasonalTheme, getCountdownState } from '../../lib/seasonalTheme';
 
@@ -12,14 +14,36 @@ function formatDuration(ms) {
 }
 
 export default function ChristmasCountdown({ className = '' }) {
-  const [now, setNow] = useState(() => new Date());
+  // `now` starts null so server and first client render match exactly
+  // (new Date() would otherwise differ by a few seconds between the two
+  // and trigger a hydration mismatch); the real clock starts after mount.
+  const [now, setNow] = useState(null);
 
   useEffect(() => {
+    setNow(new Date());
     const id = setInterval(() => setNow(new Date()), 1000);
     return () => clearInterval(id);
   }, []);
 
   if (!seasonalTheme.enabled) return null;
+
+  if (!now) {
+    return (
+      <div className={className}>
+        <p className="text-center text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-300 mb-3">
+          Compte à rebours avant Noël
+        </p>
+        <div className="flex items-center justify-center gap-3 sm:gap-4">
+          {['jours', 'heures', 'min', 'sec'].map((label) => (
+            <div key={label} className="bg-white/10 backdrop-blur-md border border-white/20 rounded-xl px-3 py-2 sm:px-4 sm:py-3 min-w-[62px] sm:min-w-[76px] text-center">
+              <div className="text-xl sm:text-3xl font-extrabold text-white tabular-nums">--</div>
+              <div className="text-[10px] sm:text-xs uppercase tracking-wider text-slate-300">{label}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
   const { phase, target } = getCountdownState(now);
 

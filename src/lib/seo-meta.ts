@@ -1,9 +1,7 @@
-// @ts-expect-error - JSX source file without types
-import { services, articles } from "../components/SiteApp.jsx";
-// @ts-expect-error - JS source file without types
+import type { Metadata } from "next";
+import { services, articles } from "./data/catalog.js";
 import { extraServices } from "../components/extraServices.js";
-// @ts-expect-error - JSX source file without types
-import { getBoutiqueSeoData } from "../components/BoutiquePages.jsx";
+import { getBoutiqueSeoData } from "../components/boutiqueData.js";
 
 export const BASE_URL = "https://www.entrepriseinformatique.ci";
 
@@ -265,96 +263,99 @@ export const SEO_KEYWORDS: string[] = [
 
 export const SEO_KEYWORDS_CONTENT = SEO_KEYWORDS.join(", ");
 
-export function buildHeadForPath(pathname: string) {
+/**
+ * Métadonnées Next.js (balises <head>) pour un chemin donné — consommé par
+ * generateMetadata() dans app/page.tsx et app/[...slug]/page.tsx.
+ */
+export function buildMetadata(pathname: string): Metadata {
   const seo = getPageSeo(pathname);
   const url = `${BASE_URL}${pathname === "/" ? "/" : pathname}`;
   const known = isKnownPath(pathname);
-  const faq = getFaq(pathname);
 
-  const meta: Array<Record<string, string>> = [
-    { title: seo.title },
-    { name: "description", content: seo.description },
-    { name: "keywords", content: SEO_KEYWORDS_CONTENT },
-    { property: "og:title", content: seo.title },
-    { property: "og:description", content: seo.description },
-    { property: "og:type", content: seo.type },
-    { property: "og:url", content: url },
-    { property: "og:site_name", content: "Entreprise informatique" },
-    { property: "og:locale", content: "fr_CI" },
-    { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: seo.title },
-    { name: "twitter:description", content: seo.description },
-    {
-      name: "robots",
-      content: known
-        ? "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-        : "noindex, follow",
-    },
-  ];
-
-  if (seo.image?.startsWith("https://")) {
-    meta.push({ property: "og:image", content: seo.image });
-    meta.push({ name: "twitter:image", content: seo.image });
-  }
-
-  const scripts: Array<{ type: string; children: string }> = [];
-
-  if (known) {
-    scripts.push({
-      type: "application/ld+json",
-      children: JSON.stringify(websiteJsonLd),
-    });
-
-    scripts.push({
-      type: "application/ld+json",
-      children: JSON.stringify(
-        pathname === "/"
-          ? organizationJsonLd
-          : {
-              "@context": "https://schema.org",
-              "@type": seo.type === "article" ? "Article" : "Service",
-              name: seo.title,
-              headline: seo.title,
-              description: seo.description,
-              url,
-              provider: organizationJsonLd,
-            },
-      ),
-    });
-
-    if (pathname !== "/") {
-      scripts.push({
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Accueil", item: `${BASE_URL}/` },
-            { "@type": "ListItem", position: 2, name: seo.title, item: url },
-          ],
-        }),
-      });
-    }
-
-    if (faq) {
-      scripts.push({
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faq.map((f) => ({
-            "@type": "Question",
-            name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      });
-    }
-  }
+  const images = seo.image?.startsWith("https://") ? [{ url: seo.image }] : undefined;
 
   return {
-    meta,
-    links: known ? [{ rel: "canonical", href: url }] : [],
-    scripts,
+    title: seo.title,
+    description: seo.description,
+    keywords: SEO_KEYWORDS_CONTENT,
+    alternates: known ? { canonical: url } : undefined,
+    robots: known
+      ? {
+          index: true,
+          follow: true,
+          "max-image-preview": "large" as const,
+          "max-snippet": -1,
+          "max-video-preview": -1,
+        }
+      : { index: false, follow: true },
+    openGraph: {
+      title: seo.title,
+      description: seo.description,
+      type: seo.type,
+      url,
+      siteName: "Entreprise informatique",
+      locale: "fr_CI",
+      images,
+    },
+    twitter: {
+      card: "summary_large_image" as const,
+      title: seo.title,
+      description: seo.description,
+      images: images?.map((i) => i.url),
+    },
   };
+}
+
+/**
+ * Scripts JSON-LD (données structurées) à injecter dans la page via des
+ * balises <script type="application/ld+json">. Next.js n'a pas de champ
+ * Metadata dédié pour le JSON-LD, donc ceci est rendu côté composant de page.
+ */
+export function buildJsonLd(pathname: string): Record<string, unknown>[] {
+  const known = isKnownPath(pathname);
+  if (!known) return [];
+
+  const seo = getPageSeo(pathname);
+  const url = `${BASE_URL}${pathname === "/" ? "/" : pathname}`;
+  const faq = getFaq(pathname);
+
+  const scripts: Record<string, unknown>[] = [
+    websiteJsonLd,
+    pathname === "/"
+      ? organizationJsonLd
+      : {
+          "@context": "https://schema.org",
+          "@type": seo.type === "article" ? "Article" : "Service",
+          name: seo.title,
+          headline: seo.title,
+          description: seo.description,
+          url,
+          provider: organizationJsonLd,
+        },
+  ];
+
+  if (pathname !== "/") {
+    scripts.push({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Accueil", item: `${BASE_URL}/` },
+        { "@type": "ListItem", position: 2, name: seo.title, item: url },
+      ],
+    });
+  }
+
+  if (faq) {
+    scripts.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    });
+  }
+
+  return scripts;
 }
