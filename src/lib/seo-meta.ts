@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import { services, articles } from "./data/catalog.js";
 import { extraServices } from "../components/extraServices.js";
-import { getBoutiqueSeoData } from "../components/boutiqueData.js";
+import {
+  getBoutiqueSeoData,
+  getCategoryBySlug,
+  getProductBySlug,
+  getProductsForCategory,
+  BOUTIQUE_CATEGORIES,
+} from "../components/boutiqueData.js";
+import { getShopContent, priceValue, UNCONFIRMED_PRICES } from "../components/boutiqueContent.js";
 
 export const BASE_URL = "https://www.entrepriseinformatique.ci";
 
@@ -315,6 +322,10 @@ export function buildJsonLd(pathname: string): Record<string, unknown>[] {
   const known = isKnownPath(pathname);
   if (!known) return [];
 
+  if (pathname === "/boutique-informatique" || pathname.startsWith("/boutique-informatique/")) {
+    return buildShopJsonLd(pathname);
+  }
+
   const seo = getPageSeo(pathname);
   const url = `${BASE_URL}${pathname === "/" ? "/" : pathname}`;
   const faq = getFaq(pathname);
@@ -357,5 +368,91 @@ export function buildJsonLd(pathname: string): Record<string, unknown>[] {
     });
   }
 
+  return scripts;
+}
+
+function productJsonLd(product: {
+  name: string;
+  slug: string;
+  image: string;
+  price: string;
+  description: string;
+  category: string;
+}) {
+  const url = `${BASE_URL}/boutique-informatique/${product.category}/${product.slug}`;
+  return {
+    "@type": "Product",
+    name: product.name,
+    description: product.description,
+    image: `${BASE_URL}${product.image}`,
+    url,
+    ...(UNCONFIRMED_PRICES.has(product.category)
+      ? {}
+      : {
+          offers: {
+            "@type": "Offer",
+            price: priceValue(product),
+            priceCurrency: "XOF",
+            url,
+            seller: { "@type": "Organization", name: "Entreprise informatique" },
+          },
+        }),
+  };
+}
+
+function buildShopJsonLd(pathname: string): Record<string, unknown>[] {
+  const [categorySlug, productSlug] = pathname.split("/").slice(2);
+  const category = categorySlug ? getCategoryBySlug(categorySlug) : undefined;
+  const product = productSlug ? getProductBySlug(productSlug) : undefined;
+
+  const crumbs = [
+    { name: "Accueil", item: `${BASE_URL}/` },
+    { name: "Boutique", item: `${BASE_URL}/boutique-informatique` },
+    ...(category
+      ? [{ name: category.name, item: `${BASE_URL}/boutique-informatique/${category.slug}` }]
+      : []),
+    ...(product ? [{ name: product.name, item: `${BASE_URL}${pathname}` }] : []),
+  ];
+
+  const scripts: Record<string, unknown>[] = [
+    websiteJsonLd,
+    organizationJsonLd,
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, ...c })),
+    },
+  ];
+
+  if (product) {
+    scripts.push({ "@context": "https://schema.org", ...productJsonLd(product) });
+    return scripts;
+  }
+
+  const items = category
+    ? getProductsForCategory(category.slug).map(productJsonLd)
+    : BOUTIQUE_CATEGORIES.map((c) => ({
+        "@type": "WebPage",
+        name: c.name,
+        url: `${BASE_URL}/boutique-informatique/${c.slug}`,
+      }));
+  scripts.push({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
+  });
+
+  const content = getShopContent(category?.slug);
+  if (content) {
+    scripts.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: content.faq.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    });
+  }
   return scripts;
 }

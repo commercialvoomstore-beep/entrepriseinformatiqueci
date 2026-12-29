@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
 import App from "@/components/SiteApp.jsx";
 import { buildMetadata, buildJsonLd } from "@/lib/seo-meta";
@@ -19,9 +18,7 @@ export default function Home() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
         />
       ))}
-      <Suspense fallback={null}>
-        <App />
-      </Suspense>
+      <App />
     </>
   );
 }
